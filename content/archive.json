@@ -831,6 +831,32 @@
       "source_label": "Article"
     },
     {
+      "research_id": "longevity-unlocked-2026",
+      "date": "2026-11-12",
+      "date_basis": "Original publisher episode",
+      "title": "EP 128: What the Top Longevity Athletes Actually Do [ft. Adam Ficsor]",
+      "display_title": "What the Top Longevity Athletes Actually Do",
+      "publisher": "Longevity Unlocked",
+      "url": "https://kyleyep.podbean.com/e/what-the-top-longevity-athletes-actually-do-ft-adam-ficsor/",
+      "source": null,
+      "display_note": "Kyle Hulbert and I talk about how the Longevity World Cup ranks athletes using blood tests and what the top competitors have in common.",
+      "category": "spoken_interview",
+      "language": "en",
+      "interviewer": "Kyle Hulbert",
+      "co_guests": [],
+      "evidence": {
+        "summary": "The publisher’s episode notes identify Ádám Ficsór as Kyle Hulbert’s guest and describe the discussion of LWC scoring, competitor habits, and how to enter.",
+        "urls": [
+          "https://kyleyep.podbean.com/e/what-the-top-longevity-athletes-actually-do-ft-adam-ficsor/",
+          "https://feed.podbean.com/kyleyep/feed.xml"
+        ],
+        "confidence": "high",
+        "readback_method": "Original episode notes and publisher RSS."
+      },
+      "date_confidence": "high",
+      "research_date_basis": "Original publisher RSS timestamp"
+    },
+    {
       "research_id": "quality-insights-2026",
       "date": "2026-10-02",
       "date_basis": "Original publisher episode",
