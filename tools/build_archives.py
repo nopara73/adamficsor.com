@@ -59,9 +59,10 @@ def entries(items):
     return '<dl class="entries archive">\n' + '\n'.join(items) + '\n</dl>'
 
 
-def entry(title, text, links="", element_id=""):
+def entry(title, text, links="", element_id="", legacy_id=""):
     ident = f' id="{escape(element_id)}"' if element_id else ''
-    return f'<div{ident}><dt>{title}</dt><dd>{text}' + (f'<br>{links}' if links else '') + '</dd></div>'
+    legacy = f' id="{escape(legacy_id)}"' if legacy_id else ''
+    return f'<div{ident}><dt{legacy}>{title}</dt><dd>{text}' + (f'<br>{links}' if links else '') + '</dd></div>'
 
 
 def grouped(items, render, prefix=''):
@@ -220,7 +221,7 @@ for section in WORK['sections']:
     rows = [entry(link(item['url'], item['title']) if item.get('url') else escape(item['title']),
                   escape(item['description']),
                   ' · '.join(link(source['url'], source['label']) for source in item.get('links', [])),
-                  item.get('id', '')) for item in section['entries']]
+                  item.get('id', ''), item.get('legacy_id', '')) for item in section['entries']]
     body = ('<p class="section-content">' + escape(section['description']) + '</p>' if section.get('description') else '') + entries(rows)
     if section.get('after'):
         after = section['after']

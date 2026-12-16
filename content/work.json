@@ -399,13 +399,14 @@
           "inspected": "Read README, tray Program, clipboard manager, text-cleaning rules and tests. No universal claim to remove every tracker."
         },
         {
-          "id": "nomadic-method",
-          "title": "Nomadic Method",
-          "url": "https://nopara73.github.io/NomadicMethod/",
+          "id": "street-workout",
+          "legacy_id": "nomadic-method",
+          "title": "Street Workout",
+          "url": "https://nopara73.github.io/StreetWorkout/",
           "description": "A workout app that adapts a session to the time you have available.",
           "links": [
             {
-              "url": "https://github.com/nopara73/NomadicMethod",
+              "url": "https://github.com/nopara73/StreetWorkout",
               "label": "Source"
             }
           ],

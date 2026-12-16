@@ -22,7 +22,7 @@ For a local preview, run `python -m http.server 8271 --bind 127.0.0.1 --director
 
 This project uses its own repository and custom domain. The account-level
 `nopara73.github.io` repository retains no custom domain, so existing project
-sites such as `/NomadicMethod/` retain their existing URLs and browser storage.
+sites such as `/StreetWorkout/` retain their GitHub Pages origin and browser storage.
 
 The two alternative domains, `nopara73.com` and `ficsoradam.com`, redirect to
 `adamficsor.com`. Cloudflare handles DNS and those redirects on the Free plan.
@@ -46,7 +46,7 @@ All copy is original; no biography or article content was copied from that site.
 
 Ádám created Wasabi Wallet and ZeroLink. Preserve that distinction when editing
 the biography; a historical contributor list is not a list of co-creators.
-He no longer identifies as a software developer. Nomadic Method is a minor side
+He no longer identifies as a software developer. Street Workout is a minor side
 project, not a main project alongside Wasabi and Longevity World Cup.
 
 There are no analytics, cookies, remote fonts, or third-party scripts.
