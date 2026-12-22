@@ -886,6 +886,35 @@
       "source_label": "Episode page"
     },
     {
+      "research_id": "bab-podcast-15",
+      "date": "2026-12-20",
+      "date_basis": "Video publication, UTC",
+      "date_label": "20\u00a0December\u00a02026 (English) · 21\u00a0December\u00a02026 (Hungarian)",
+      "title": "my journey from bitcoin to longevity",
+      "display_title": "My journey from Bitcoin to longevity",
+      "publisher": "nopara73",
+      "display_publisher": "BAB Podcast #15",
+      "url": "https://www.youtube.com/watch?v=xui42-3T1Lo",
+      "source": "https://www.youtube.com/watch?v=m173Vo8mbc8",
+      "source_label": "Élj a mának és találkozunk 2045-ben!",
+      "display_note": "Anna Büky and I talk about how I went from Wasabi Wallet to the Longevity World Cup and whether you can take health tracking too far.",
+      "category": "spoken_interview",
+      "language": "en",
+      "interviewer": "Anna Büky",
+      "co_guests": [],
+      "evidence": {
+        "summary": "The English recording links to Anna Büky’s sites and lists chapters on Wasabi Wallet, the Longevity World Cup and health tracking. Büky Anna és Barátai identifies Ficsor Ádám as the guest on BAB Podcast #15.",
+        "urls": [
+          "https://www.youtube.com/watch?v=xui42-3T1Lo",
+          "https://www.youtube.com/watch?v=m173Vo8mbc8"
+        ],
+        "confidence": "high",
+        "readback_method": "Both YouTube watch pages, descriptions and publication timestamps."
+      },
+      "date_confidence": "high",
+      "research_notes": "One interview. The English version appeared on nopara73 on 20 December 2026 and the Hungarian version on Büky Anna és Barátai on 21 December 2026."
+    },
+    {
       "research_id": "bitcoin-uncensored",
       "date": null,
       "date_basis": "Unknown original publication date",
