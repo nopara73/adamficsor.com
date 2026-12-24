@@ -1597,6 +1597,14 @@
       "display_guest": "Dave Pascoe"
     },
     {
+      "date": "2025-07-08",
+      "guest": "Max Hillebrand",
+      "title": "Why the Free Market Defends What Seems Indefensible | Max Hillebrand",
+      "description": "Max and I look back on our days building Wasabi Wallet and talk about how to speed up longevity research.",
+      "url": "https://www.youtube.com/watch?v=lRklttdyRiY",
+      "role": "Host"
+    },
+    {
       "date": "2021-06-14",
       "guest": "David Friedman — The World of Strong Privacy",
       "title": "nopara73 & David Friedman - The World of Strong Privacy",
@@ -1627,15 +1635,27 @@
   ],
   "cohosted_podcasts": [
     {
-      "date": "2019-04-17",
       "guest": "Block Digest",
       "id": "block-digest",
-      "title": "Block Digest #172 - Public Kangaroo Court",
       "description": "I co-hosted many episodes of this Bitcoin news and technology podcast.",
       "url": "https://www.youtube.com/channel/UCb53lXz2IzEFT5JNHSbdvPg",
       "role": "Co-host",
-      "example_recording": "https://www.youtube.com/watch?v=1pcKQIXPbec",
-      "date_basis": "Publication of the example recording, not the duration of co-hosting."
+      "examples": [
+        {
+          "date": "2018-10-31",
+          "date_basis": "Live announcement on the tenth anniversary of the Bitcoin white paper.",
+          "title": "Block Digest #136 - The Bitcorn Is Ripe",
+          "label": "Announcing Wasabi 1.0",
+          "url": "https://www.youtube.com/watch?v=77jFw8O82Ik&t=3009s"
+        },
+        {
+          "date": "2019-04-17",
+          "date_basis": "Publication date of the episode.",
+          "title": "Block Digest #172 - Public Kangaroo Court",
+          "label": "Public Kangaroo Court",
+          "url": "https://www.youtube.com/watch?v=1pcKQIXPbec"
+        }
+      ]
     }
   ],
   "early_videos": [

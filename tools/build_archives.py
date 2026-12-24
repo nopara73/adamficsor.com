@@ -189,9 +189,13 @@ podcast_body += '''
 other_rows = [entry(link(item['url'], item.get('display_guest', item['guest'])),
                     f'<span class="record-meta">Published {human_date(item["date"])}</span><br>{escape(item["description"])}')
               for item in DATA['other_conversations']]
-block_rows = [entry(link(item['url'], item['guest']), escape(item['description']),
-                    link(item['example_recording'], 'Example episode (2019)'), item.get('id', ''))
-              for item in DATA['cohosted_podcasts']]
+block_rows = []
+for item in DATA['cohosted_podcasts']:
+    examples = ' · '.join(link(show['url'], f'{show["label"]} ({show["date"][:4]})')
+                          for show in item['examples'])
+    block_rows.append(entry(link(item['url'], item['guest']), escape(item['description']),
+                            examples, item.get('id', '')))
+
 podcast_body += '<section aria-labelledby="other-conversations"><h2 id="other-conversations">Other podcasts and conversations</h2>' + entries(other_rows + block_rows) + '</section>'
 
 early_rows = [entry(link(item['url'], item['title']),
