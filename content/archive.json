@@ -92,6 +92,28 @@
       "event": "UNCHAIN, Berlin"
     },
     {
+      "id": "2IpZWSWUIVE",
+      "date": "2019-09-14",
+      "date_basis": "Day one live broadcast. The opening slide appears at 7:07:45.",
+      "title": "Baltic Honeybadger, Riga — Privacy Visions",
+      "recording": "https://www.youtube.com/watch?v=2IpZWSWUIVE&t=25665s",
+      "slides": null,
+      "display_note": "The recording opens at the start of my talk.",
+      "display_title": "Privacy Visions",
+      "event": "Baltic Honeybadger, Riga"
+    },
+    {
+      "id": "ns_I2LpeAbQ",
+      "date": "2019-09-15",
+      "date_basis": "Day two live broadcast. The organizer lists the panel at 3:52:48.",
+      "title": "Baltic Honeybadger, Riga — Wallets panel",
+      "recording": "https://www.youtube.com/watch?v=ns_I2LpeAbQ&t=13968s",
+      "slides": null,
+      "display_note": "Alena Vranova moderated the panel with Konstantin Gladych, Rodolfo Novak and me.",
+      "display_title": "Wallets panel",
+      "event": "Baltic Honeybadger, Riga"
+    },
+    {
       "id": "btcpay-day-riga",
       "date": "2019-09-16",
       "date_basis": "Event",
@@ -199,7 +221,13 @@
       "slides": null,
       "display_note": "Recording published 5 October 2022.",
       "display_title": "History of Bitcoin Privacy",
-      "event": "Baltic Honeybadger, Riga"
+      "event": "Baltic Honeybadger, Riga",
+      "evidence": [
+        {
+          "label": "Longer version with Max Hillebrand and audience questions",
+          "url": "https://www.youtube.com/watch?v=VObs-SkwaBk&t=476s"
+        }
+      ]
     },
     {
       "id": "xbnva4eJBUI",
