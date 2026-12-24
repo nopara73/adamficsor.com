@@ -1625,11 +1625,35 @@
       "display_guest": "Dave Pascoe"
     },
     {
+      "date": "2025-12-06",
+      "guest": "Vlad Costea",
+      "title": "Bitcoin's Privacy Problem: Wasabi vs Zcash vs Samurai",
+      "description": "Vlad has interviewed me for Bitcoin Takeover a few times. I ask him what I missed in Bitcoin while I was busy with longevity.",
+      "url": "https://www.youtube.com/watch?v=loqP3FDaC1M",
+      "role": "Host"
+    },
+    {
       "date": "2025-07-08",
       "guest": "Max Hillebrand",
       "title": "Why the Free Market Defends What Seems Indefensible | Max Hillebrand",
       "description": "Max and I look back on our days building Wasabi Wallet and talk about how to speed up longevity research.",
       "url": "https://www.youtube.com/watch?v=lRklttdyRiY",
+      "role": "Host"
+    },
+    {
+      "date": "2025-02-18",
+      "guest": "Jonas Schnelli",
+      "title": "Jonas Schnelli, Vegan Bitcoiner",
+      "description": "I invited Jonas to talk about being a vegan Bitcoiner. We got around to a wallet idea I borrowed from him for Wasabi.",
+      "url": "https://www.youtube.com/watch?v=ntPZjII3LUw",
+      "role": "Host"
+    },
+    {
+      "date": "2024-07-24",
+      "guest": "Jameson Lopp",
+      "title": "Jameson Lopp, Bitcoin & Fat Loss",
+      "description": "Jameson wrote about going from fat to fit. I wanted to know how he did it and whether he kept the weight off.",
+      "url": "https://www.youtube.com/watch?v=eEt_StIR-nw",
       "role": "Host"
     },
     {
