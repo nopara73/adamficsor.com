@@ -169,6 +169,17 @@
       "research_notes": "The published recording credits Ficsór, Teinturier and Openoms. The advance programme also listed Peter Todd."
     },
     {
+      "id": "dZg7YvoC60M",
+      "date": "2022-06-15",
+      "date_basis": "Live event. Wasabi Wallet published this cut on 30 June 2022.",
+      "title": "Wasabi Wallet 2.0 - Release Day Live Stream",
+      "recording": "https://www.youtube.com/watch?v=dZg7YvoC60M",
+      "slides": null,
+      "display_note": "Max Hillebrand asks me why we rebuilt the wallet. Dávid Molnár ships the release about 14 minutes in.",
+      "display_title": "Wasabi Wallet 2.0 launch",
+      "event": "Wasabi Wallet"
+    },
+    {
       "id": "-BayL7sBEU0",
       "date": "2022-07",
       "date_basis": "Event month; upload 2022-07-17 UTC",
@@ -1183,6 +1194,14 @@
       "description": "Stem-cell therapy, its evidence, and its risks."
     },
     {
+      "date": "2026-05-23",
+      "guest": "Siim Land",
+      "title": "Siim Land, 1st Place, Longevity World Cup",
+      "url": "https://www.youtube.com/watch?v=ogy7l0nka-Y",
+      "role": "Host",
+      "description": "How he took first place in the Longevity World Cup and what changed since our first interview."
+    },
+    {
       "date": "2026-04-25",
       "guest": "Aubrey de Grey",
       "title": "Why Living to 1000 Isn't Actually Crazy | Aubrey de Grey",
@@ -1536,6 +1555,22 @@
   ],
   "other_conversations": [
     {
+      "date": "2026-12-13",
+      "guest": "Kris Borer",
+      "title": "Radical Life Extension | Kris Borer",
+      "url": "https://www.youtube.com/watch?v=YoCtJNkeCIE",
+      "role": "Host",
+      "description": "We talk about radical life extension, replacing organs and what it would mean to replace parts of the brain."
+    },
+    {
+      "date": "2026-08-03",
+      "guest": "Three days in Singapore",
+      "title": "80 year-old grandma and her family bullies me",
+      "url": "https://www.youtube.com/watch?v=O3BucUuWsrY",
+      "role": "Presenter",
+      "description": "I join the Lim family for a workout and meet Charlotte, better known as Pull-up Grandma. All three episodes in one video."
+    },
+    {
       "date": "2026-05-07",
       "guest": "Matteo Cassese — Agentic Fever",
       "title": "This AI Obsession Is Destroying Developer Identity × Matteo Cassese",
@@ -1543,6 +1578,14 @@
       "url": "https://www.youtube.com/watch?v=Id0DCBsBiis",
       "role": "Host",
       "display_guest": "Matteo Cassese"
+    },
+    {
+      "date": "2026-04-22",
+      "guest": "Lucas Ontivero",
+      "title": "He's Making Bitcoin Impossible to Trace — Here's How",
+      "url": "https://www.youtube.com/watch?v=RM9DNdZKVZY",
+      "role": "Host",
+      "description": "We remember building Wasabi in Lisbon and get into whether the years go by faster as you get older."
     },
     {
       "date": "2026-04-11",
