@@ -69,6 +69,17 @@
       "event": "Understanding Bitcoin, Malta"
     },
     {
+      "id": "WiOm3aedo3g",
+      "date": "2019-04",
+      "date_basis": "Event month. Recording published 7 May 2019 UTC.",
+      "title": "Understanding Bitcoin, Malta — Privacy and Fungibility",
+      "recording": "https://www.youtube.com/watch?v=WiOm3aedo3g",
+      "slides": null,
+      "display_note": "Mir Liponi moderated the panel with Adam Gibson, Jonas Nick and me.",
+      "display_title": "Privacy and fungibility",
+      "event": "Understanding Bitcoin, Malta"
+    },
+    {
       "id": "Zhyy_Ajabfs",
       "date": "2019-06-14–15",
       "date_basis": "Event range",
@@ -137,20 +148,25 @@
     },
     {
       "id": "adopting-bitcoin-2021",
-      "date": "2021",
-      "date_basis": "Conference year",
+      "date": "2021-11-17",
+      "date_basis": "Day two of the 16–18 November conference. Recording published 22 December 2021 UTC.",
       "title": "Adopting Bitcoin, San Salvador — Lightning Privacy Panel",
-      "recording": null,
+      "recording": "https://www.youtube.com/watch?v=_UYdyzCyO0c",
       "slides": null,
-      "display_note": "Panel with Peter Todd, Bastien Teinturier, and Openoms, hosted by Stephan Livera.",
+      "display_note": "Stephan Livera hosted the panel with Bastien Teinturier, Openoms and me.",
       "evidence": [
         {
           "label": "Conference programme",
           "url": "https://sv21.adoptingbitcoin.org/speaker/AdamFicsor/"
+        },
+        {
+          "label": "Conference dates",
+          "url": "https://sv21.adoptingbitcoin.org/"
         }
       ],
       "display_title": "Lightning Privacy Panel",
-      "event": "Adopting Bitcoin, San Salvador"
+      "event": "Adopting Bitcoin, San Salvador",
+      "research_notes": "The published recording credits Ficsór, Teinturier and Openoms. The advance programme also listed Peter Todd."
     },
     {
       "id": "-BayL7sBEU0",
@@ -221,6 +237,32 @@
       "date_confidence": "high",
       "research_date_basis": "Publisher video publication, converted to UTC",
       "research_notes": "Publisher timestamp is 26 May in Pacific time and 27 May in UTC. This predates the Wasabi branding."
+    },
+    {
+      "research_id": "block-digest-5",
+      "date": "2017-08-21",
+      "date_basis": "Live broadcast, UTC",
+      "title": "Block Digest #5: Enigma ICO Hack - Over The Horizon with Bitcoin Fungibility",
+      "display_title": "Bitcoin fungibility with the CEO of Samourai Wallet",
+      "publisher": "Block Digest #5",
+      "url": "https://www.youtube.com/watch?v=_ieIOY7zmcM",
+      "source": null,
+      "display_note": "I joined as a TumbleBit developer, before I became a co-host.",
+      "category": "guest_conversation",
+      "language": "en",
+      "interviewer": "Shinobius, Chris Ellis and Aknix",
+      "co_guests": [
+        "Samourai Wallet CEO"
+      ],
+      "evidence": {
+        "summary": "The guest credits separately list Samourai Wallet’s CEO and Adam, the TumbleBit developer, with the nopara73 handle.",
+        "urls": [
+          "https://www.youtube.com/watch?v=_ieIOY7zmcM"
+        ],
+        "confidence": "high",
+        "readback_method": "Public stream archive, broadcast timestamp and episode credits."
+      },
+      "date_confidence": "high"
     },
     {
       "date": "2018-09-27",
@@ -356,6 +398,37 @@
       "source": "https://www.youtube.com/watch?v=W3CQ2vAixI8",
       "display_note": "",
       "display_title": "Wasabi Wallet, Bitcoin Privacy and Fungibility"
+    },
+    {
+      "research_id": "hardware-wallet-interface",
+      "date": "2019-04-22",
+      "date_basis": "Live broadcast, UTC",
+      "title": "Bitcoin Hardware Wallet Interface ~ Andrew Chow, Nopara, Stepan Snigirev, NVK",
+      "display_title": "Bitcoin Hardware Wallet Interface",
+      "publisher": "World Crypto Network",
+      "url": "https://www.youtube.com/watch?v=1NcQUehNpAE",
+      "source": "https://www.spreaker.com/episode/bitcoin-hardware-wallet-interface-andrew-chow-nopara-stepan-snigirev-nvk--17737516",
+      "display_note": "With Andrew Chow, Stepan Snigirev and NVK.",
+      "category": "guest_conversation",
+      "language": "en",
+      "interviewer": "Max Hillebrand",
+      "co_guests": [
+        "Andrew Chow",
+        "Stepan Snigirev",
+        "NVK"
+      ],
+      "evidence": {
+        "summary": "The broadcast and the podcast feed name Nopara alongside the other guests. The audio edition followed on 24 April.",
+        "urls": [
+          "https://www.youtube.com/watch?v=1NcQUehNpAE",
+          "https://www.spreaker.com/episode/bitcoin-hardware-wallet-interface-andrew-chow-nopara-stepan-snigirev-nvk--17737516",
+          "https://www.spreaker.com/show/3478703/episodes/feed"
+        ],
+        "confidence": "high",
+        "readback_method": "Live broadcast timestamp and the network’s published audio episode."
+      },
+      "date_confidence": "high",
+      "source_label": "Audio"
     },
     {
       "date": "2019-05-03",
@@ -660,10 +733,11 @@
       "title": "Living on Blockchain — Adam, co-founder of Wasabi Wallet",
       "publisher": "Living On Blockchain",
       "url": "https://livingonblockchain.com/podcast/adam-co-founder-of-wasabi-wallet/",
+      "full_video": "https://www.youtube.com/watch?v=4uAPSTpCG04",
       "source": "https://www.youtube.com/watch?v=bge8rXwLQWE",
       "display_note": "",
       "display_title": "Wasabi Wallet",
-      "date_note": "Full episode on the publisher’s website. The YouTube link is an excerpt."
+      "date_note": "The publisher released the audio on 26 August 2022, an excerpt on 31 August and the full video on 30 November."
     },
     {
       "date": "2023-02-03",
@@ -688,6 +762,31 @@
       "display_title": "Wasabi Wallet at Mallorca Blockchain Days",
       "display_publisher": "Mallorca Blockchain Days",
       "date_note": "Recorded at the 2022 Mallorca conference; published in 2023."
+    },
+    {
+      "research_id": "juan-galt-2023",
+      "date": "2023-05-02",
+      "date_basis": "Original publisher episode",
+      "title": "Nopara73 on Samurai and Chain Analysis Filtering by Wasabi Coordinator",
+      "display_title": "Should Wasabi filter coins?",
+      "publisher": "The Juan Galt Show",
+      "url": "https://blog.juangalt.com/p/nopara73-on-samurai-and-chain-analysis",
+      "source": null,
+      "display_note": "Juan Galt and I discuss what happens when a CoinJoin coordinator turns coins away. Free preview.",
+      "category": "spoken_interview",
+      "language": "en",
+      "interviewer": "Juan Galt",
+      "co_guests": [],
+      "evidence": {
+        "summary": "The episode identifies nopara73 as Juan Galt’s guest. The publisher labels the recording as a preview of a paid episode.",
+        "urls": [
+          "https://blog.juangalt.com/p/nopara73-on-samurai-and-chain-analysis",
+          "https://api.substack.com/feed/podcast/1320757.rss"
+        ],
+        "confidence": "high",
+        "readback_method": "Publisher episode page and RSS feed."
+      },
+      "date_confidence": "high"
     },
     {
       "date": "2024-01-12",
@@ -771,6 +870,33 @@
       "date_note": "RSS release dated 24 August 2024; the show website labels the episode 17 August."
     },
     {
+      "research_id": "i-am-stupid-49x",
+      "date": "2025-01-16",
+      "date_basis": "Podcast archive release",
+      "title": "49.X Bitcoin Privacy: Wasabi Wallet - nopara + kruw",
+      "display_title": "Bitcoin privacy and Wasabi Wallet",
+      "publisher": "I am Stupid #49.X",
+      "url": "https://www.ivoox.com/en/49-x-bitcoin-privacy-wasabi-wallet-nopara-audios-mp3_rf_137832926_1.html",
+      "source": null,
+      "display_note": "Kruw and I joined River M Kanies on X Spaces.",
+      "category": "guest_conversation",
+      "language": "en",
+      "interviewer": "River M Kanies",
+      "co_guests": [
+        "Kruw"
+      ],
+      "evidence": {
+        "summary": "The archived episode names nopara73 and Kruw as guests and links the original X Space.",
+        "urls": [
+          "https://www.ivoox.com/en/49-x-bitcoin-privacy-wasabi-wallet-nopara-audios-mp3_rf_137832926_1.html",
+          "https://x.com/IamStupidPod/status/1879649296074920051"
+        ],
+        "confidence": "high",
+        "readback_method": "The iVoox episode page lists the show, both guests, publication date and a duration of 1 hour 56 minutes."
+      },
+      "date_confidence": "high"
+    },
+    {
       "date": "2025-06-20",
       "date_basis": "Video publication, UTC",
       "title": "Bitcoin, Anonymity, and the Biological Clock",
@@ -790,6 +916,37 @@
       "display_title": "Longevity as a Sport",
       "display_publisher": "LongevityDxTx",
       "date_label": "Reposted 5 August 2025"
+    },
+    {
+      "research_id": "siim-land-488",
+      "date": "2026-01-18",
+      "date_basis": "Original publisher episode",
+      "title": "#488 Health Testing Panel with Dave Pascoe, Dr Joy Kong, Inka land and Adam Ficsor",
+      "display_title": "A week of health tests at AIWO",
+      "publisher": "Siim Land Podcast #488",
+      "url": "https://www.youtube.com/watch?v=Xp91YTrIC4o",
+      "source": "https://podcasts.apple.com/us/podcast/488-health-testing-panel-with-dave-pascoe-dr-joy-kong/id1294115422?i=1000745652572",
+      "display_note": "Siim Land, Dave Pascoe, Dr. Joy Kong, Inka Land and I compare notes on our tests and discuss the Longevity World Cup.",
+      "category": "guest_conversation",
+      "language": "en",
+      "interviewer": "Siim Land",
+      "co_guests": [
+        "Dave Pascoe",
+        "Dr. Joy Kong",
+        "Inka Land"
+      ],
+      "evidence": {
+        "summary": "The publisher names all four guests and gives chapter times for the week at AIWO and the Longevity World Cup discussion.",
+        "urls": [
+          "https://www.youtube.com/watch?v=Xp91YTrIC4o",
+          "https://podcasts.apple.com/us/podcast/488-health-testing-panel-with-dave-pascoe-dr-joy-kong/id1294115422?i=1000745652572",
+          "https://anchor.fm/s/17abb14/podcast/rss"
+        ],
+        "confidence": "high",
+        "readback_method": "Publisher RSS, podcast episode and chapter list."
+      },
+      "date_confidence": "high",
+      "source_label": "Audio"
     },
     {
       "date": "2026-04-28",
@@ -831,6 +988,61 @@
       "source_label": "Article"
     },
     {
+      "research_id": "over-40-fitness-hacks-605",
+      "date": "2026-08-05",
+      "date_basis": "Original publisher episode",
+      "title": "605: Adam - The Longevity World Cup: Competing to Stay Young",
+      "display_title": "The Longevity World Cup",
+      "publisher": "Over 40 Fitness Hacks #605",
+      "url": "https://www.youtube.com/watch?v=GzqxAnlp4ug",
+      "source": "https://podcasts.apple.com/us/podcast/605-adam-the-longevity-world-cup-competing-to-stay-young/id1524359208?i=1000780038083",
+      "display_note": "Brad Williams asks how I check the blood tests and what keeps competitors honest.",
+      "category": "spoken_interview",
+      "language": "en",
+      "interviewer": "Brad Williams",
+      "co_guests": [],
+      "evidence": {
+        "summary": "The publisher describes Brad Williams interviewing Adam, the creator of the Longevity World Cup.",
+        "urls": [
+          "https://www.youtube.com/watch?v=GzqxAnlp4ug",
+          "https://podcasts.apple.com/us/podcast/605-adam-the-longevity-world-cup-competing-to-stay-young/id1524359208?i=1000780038083",
+          "https://anchor.fm/s/be57c88/podcast/rss"
+        ],
+        "confidence": "high",
+        "readback_method": "Publisher RSS, original interview audio and episode description."
+      },
+      "date_confidence": "high",
+      "source_label": "Audio",
+      "research_notes": "The video was posted on 4 August 2026 UTC. The podcast release followed on 5 August."
+    },
+    {
+      "research_id": "quality-insights-2026",
+      "date": "2026-10-02",
+      "date_basis": "Original publisher episode",
+      "title": "Gamifying Aging: How Adam Ficsor Transforms Longevity Into Competition",
+      "display_title": "Gamifying aging",
+      "publisher": "Quality Insights — Taking Healthcare by Storm",
+      "url": "https://qualityinsights.buzzsprout.com/1758119/episodes/19896052-gamifying-aging-how-adam-ficsor-transforms-longevity-into-competition",
+      "source": null,
+      "display_note": "",
+      "category": "spoken_interview",
+      "language": "en",
+      "interviewer": "Dr. Jean Storm",
+      "co_guests": [],
+      "evidence": {
+        "summary": "The publisher describes Dr. Jean Storm talking with Adam Ficsor about Longevity World Cup and competitive longevity.",
+        "urls": [
+          "https://feeds.buzzsprout.com/1758119.rss",
+          "https://qualityinsights.buzzsprout.com/1758119/episodes/19896052-gamifying-aging-how-adam-ficsor-transforms-longevity-into-competition"
+        ],
+        "confidence": "high",
+        "readback_method": "Publisher episode page, transcript and RSS."
+      },
+      "date_confidence": "high",
+      "research_date_basis": "Publisher RSS timestamp and episode page",
+      "research_notes": "The original video became private. The publisher hosts the recording and transcript."
+    },
+    {
       "research_id": "longevity-unlocked-2026",
       "date": "2026-11-12",
       "date_basis": "Original publisher episode",
@@ -857,39 +1069,10 @@
       "research_date_basis": "Original publisher RSS timestamp"
     },
     {
-      "research_id": "quality-insights-2026",
-      "date": "2026-10-02",
-      "date_basis": "Original publisher episode",
-      "title": "Gamifying Aging: How Adam Ficsor Transforms Longevity Into Competition",
-      "display_title": "Gamifying aging",
-      "publisher": "Quality Insights — Taking Healthcare by Storm",
-      "url": "https://www.youtube.com/watch?v=H87GUPWswWI",
-      "source": "https://qualityinsights.buzzsprout.com/1758119/episodes/19896052-gamifying-aging-how-adam-ficsor-transforms-longevity-into-competition",
-      "display_note": "",
-      "category": "spoken_interview",
-      "language": "en",
-      "interviewer": "Dr. Jean Storm",
-      "co_guests": [],
-      "evidence": {
-        "summary": "The publisher describes Dr. Jean Storm talking with Adam Ficsor about Longevity World Cup and competitive longevity.",
-        "urls": [
-          "https://feeds.buzzsprout.com/1758119.rss",
-          "https://www.youtube.com/watch?v=H87GUPWswWI",
-          "https://qualityinsights.buzzsprout.com/1758119/episodes/19896052-gamifying-aging-how-adam-ficsor-transforms-longevity-into-competition"
-        ],
-        "confidence": "high",
-        "readback_method": "Publisher text, description, RSS, or surviving recording; see notes for restricted or indexed sources."
-      },
-      "date_confidence": "high",
-      "research_date_basis": "Original publisher RSS timestamp and official video",
-      "research_notes": "",
-      "source_label": "Episode page"
-    },
-    {
       "research_id": "bab-podcast-15",
       "date": "2026-12-20",
       "date_basis": "Video publication, UTC",
-      "date_label": "20\u00a0December\u00a02026 (English) · 21\u00a0December\u00a02026 (Hungarian)",
+      "date_label": "20 December 2026 (English) · 21 December 2026 (Hungarian)",
       "title": "my journey from bitcoin to longevity",
       "display_title": "My journey from Bitcoin to longevity",
       "publisher": "nopara73",

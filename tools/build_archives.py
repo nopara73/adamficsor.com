@@ -122,6 +122,8 @@ def interview(item):
     if item.get('display_note'):
         text += '<br>' + escape(item['display_note'])
     links = []
+    if item.get('full_video'):
+        links.append(link(item['full_video'], 'Full video'))
     if item.get('source') and item['source'] != item['url']:
         label = item.get('source_label', 'Excerpt' if item['source'].startswith('https://www.youtube.com/') else 'Episode page')
         links.append(link(item['source'], label))
