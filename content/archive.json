@@ -1742,6 +1742,15 @@
   ],
   "other_conversations": [
     {
+      "date": "2026-12-28",
+      "guest": "Lucas Ontivero",
+      "display_guest": "Wasabi’s first employee",
+      "title": "Awaiting Other Participants · Wasabi’s first employee",
+      "url": "memoir/podcast/",
+      "role": "Host",
+      "description": "I thought the project would take two weeks. Lucas thought he was too late to find the bitcoin I’d hidden in an article. We were both wrong."
+    },
+    {
       "date": "2026-12-13",
       "guest": "Kris Borer",
       "title": "Radical Life Extension | Kris Borer",

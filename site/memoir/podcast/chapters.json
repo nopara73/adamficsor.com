@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "A month, right?",
+      "startTime": 0,
+      "url": "https://adamficsor.com/memoir/#t=44.744"
+    },
+    {
+      "title": "The man at the cash machine",
+      "startTime": 42.51,
+      "url": "https://adamficsor.com/memoir/#t=106.58"
+    },
+    {
+      "title": "A two-week job",
+      "startTime": 172.622,
+      "url": "https://adamficsor.com/memoir/#t=260.764"
+    },
+    {
+      "title": "A volunteer in Argentina",
+      "startTime": 413.841,
+      "url": "https://adamficsor.com/memoir/#t=618.14"
+    },
+    {
+      "title": "A ticket to Lisbon",
+      "startTime": 893.25,
+      "url": "https://adamficsor.com/memoir/#t=1100.987"
+    },
+    {
+      "title": "When your intern hires you",
+      "startTime": 1156.212,
+      "url": "https://adamficsor.com/memoir/#t=1381.649"
+    },
+    {
+      "title": "Paying the developers",
+      "startTime": 1255.939,
+      "url": "https://adamficsor.com/memoir/#t=1488.264"
+    },
+    {
+      "title": "A company for dreamers",
+      "startTime": 1432.547,
+      "url": "https://adamficsor.com/memoir/#t=1702.042"
+    }
+  ]
+}

@@ -1,0 +1,1389 @@
+WEBVTT
+
+00:00:00.540 --> 00:00:02.900
+<v Narrator>Awaiting Other Participants.</v>
+
+00:00:03.230 --> 00:00:08.520
+<v Narrator>I’m an AI narrator.
+The interviews are the original recordings.</v>
+
+00:00:08.850 --> 00:00:15.127
+<v Narrator>[Music: Rush]
+In April of 2026, Ádám was talking
+with his very first hire, Lucas Ontivero.</v>
+
+00:00:15.466 --> 00:00:21.630
+<v Lucas Ontivero>And of course, the first CoinJoin
+was a massive, massive success.</v>
+
+00:00:21.658 --> 00:00:23.390
+<v Lucas Ontivero>It was something crazy.</v>
+
+00:00:23.418 --> 00:00:26.186
+<v Ádám Ficsór>And now it’s $3 billion every day.</v>
+
+00:00:26.978 --> 00:00:28.926
+<v Lucas Ontivero>It fluctuates a bit.</v>
+
+00:00:29.858 --> 00:00:32.695
+<v Ádám Ficsór>Wait, wait. $3 billion
+every month, right?</v>
+
+00:00:33.436 --> 00:00:39.177
+<v Narrator>A month. That April, the figure for just
+one service was over a billion dollars.</v>
+
+00:00:39.205 --> 00:00:41.700
+<v Narrator>Some of the coins went
+through more than once.</v>
+
+00:00:42.510 --> 00:00:45.807
+<v Narrator>It started with a stranger
+at a cash machine in Hungary.</v>
+
+00:00:46.056 --> 00:00:50.320
+<v Ádám Ficsór>I remember I was trying to sell
+some bitcoin or buy some bitcoin</v>
+
+00:00:50.348 --> 00:00:54.660
+<v Ádám Ficsór>at a Bitcoin ATM, but I wasn’t
+going to use the Bitcoin ATM.</v>
+
+00:00:54.688 --> 00:00:58.920
+<v Ádám Ficsór>I was just waiting for someone
+to come and use the Bitcoin ATM,</v>
+
+00:00:58.948 --> 00:01:03.856
+<v Ádám Ficsór>so we can make the peer-to-peer trade,
+right? And we made the peer-to-peer trade.</v>
+
+00:01:04.268 --> 00:01:07.200
+<v Ádám Ficsór>And then the guy was saying,
+“Oh, look at that.</v>
+
+00:01:07.228 --> 00:01:11.700
+<v Ádám Ficsór>You already did 0.6 bitcoin,”
+whatever previous transaction.</v>
+
+00:01:11.728 --> 00:01:17.418
+<v Ádám Ficsór>And I was like, “Oh, that’s not okay.
+That’s not good. He can see that.” Yeah.</v>
+
+00:01:17.446 --> 00:01:21.946
+<v Ádám Ficsór>I knew that he can see that, but it never
+hit me. That’s uncomfortable, you know?</v>
+
+00:01:22.498 --> 00:01:26.721
+<v Vlad Costea>So that’s when you knew that you have
+to do something about Bitcoin privacy.</v>
+
+00:01:26.749 --> 00:01:30.612
+<v Ádám Ficsór>Yeah, I didn’t know,
+but that was the first spark, yes.</v>
+
+00:01:31.051 --> 00:01:33.631
+<v Narrator>Ádám’s wallet had given him one address.</v>
+
+00:01:34.003 --> 00:01:37.202
+<v Narrator>He gave that same address
+to everybody he dealt with.</v>
+
+00:01:37.521 --> 00:01:39.441
+<v Narrator>In October 2008,</v>
+
+00:01:39.733 --> 00:01:44.041
+<v Narrator>the paper that introduced Bitcoin
+devoted a whole section to privacy.</v>
+
+00:01:44.673 --> 00:01:46.465
+<v Narrator>Anyone could see the payments.</v>
+
+00:01:46.493 --> 00:01:49.972
+<v Narrator>The trick was to keep people
+from knowing whose they were.</v>
+
+00:01:50.461 --> 00:01:52.961
+<v Ádám Ficsór>How much money do you have?</v>
+
+00:01:53.833 --> 00:01:58.965
+<v Ádám Ficsór>Could you tell me exactly
+what did you buy the last two weeks?</v>
+
+00:01:58.993 --> 00:02:01.701
+<v Ádám Ficsór>Do you feel intimidated
+by these questions?</v>
+
+00:02:02.233 --> 00:02:06.925
+<v Ádám Ficsór>Because without privacy,
+if Bitcoin would be staying</v>
+
+00:02:06.953 --> 00:02:12.201
+<v Ádám Ficsór>the way it is right now,
+and blockchain analysis is progressing,</v>
+
+00:02:12.473 --> 00:02:16.625
+<v Ádám Ficsór>then I wouldn’t even have to ask
+these questions from you.</v>
+
+00:02:16.653 --> 00:02:18.513
+<v Ádám Ficsór>[Music: Heat]
+I can just look it up.</v>
+
+00:02:19.116 --> 00:02:21.176
+<v Narrator>In February of 2021,</v>
+
+00:02:21.468 --> 00:02:25.636
+<v Narrator>the Russian opposition leader
+Alexei Navalny was in prison.</v>
+
+00:02:25.948 --> 00:02:28.900
+<v Narrator>His supporters could still
+get money to his movement.</v>
+
+00:02:28.928 --> 00:02:30.813
+<v Narrator>They could send bitcoin.</v>
+
+00:02:31.002 --> 00:02:34.726
+<v Narrator>Two reporters at Reuters
+could see individual payments.</v>
+
+00:02:34.754 --> 00:02:38.226
+<v Narrator>One whole bitcoin,
+the day after his arrest.</v>
+
+00:02:38.254 --> 00:02:42.702
+<v Narrator>That June, a Moscow court outlawed the
+regional network that took the donations.</v>
+
+00:02:43.331 --> 00:02:48.035
+<v Narrator>The payments would stay on the record.
+The donors’ names were a different matter.</v>
+
+00:02:48.063 --> 00:02:52.091
+<v Narrator>But Ádám knew how little it could take
+to put a face to the address.</v>
+
+00:02:52.622 --> 00:02:54.922
+[Music: Crew]
+
+00:02:55.022 --> 00:03:00.666
+<v Narrator>Back in 2013, a programmer named
+Greg Maxwell had proposed a way to make</v>
+
+00:03:00.694 --> 00:03:03.366
+<v Narrator>that kind of detective
+work a little harder.</v>
+
+00:03:03.394 --> 00:03:05.242
+<v Narrator>He called it CoinJoin.</v>
+
+00:03:06.042 --> 00:03:10.182
+<v Narrator>Two years later, Ádám spent Christmas
+reading about Bitcoin on Reddit.</v>
+
+00:03:10.494 --> 00:03:12.502
+<v Narrator>People were lining up to try it.</v>
+
+00:03:13.147 --> 00:03:16.211
+<v Narrator>Suppose five of us each
+want to pay somebody.</v>
+
+00:03:16.239 --> 00:03:19.567
+<v Narrator>We can put all five payments
+into a single transaction.</v>
+
+00:03:19.879 --> 00:03:23.471
+<v Narrator>You can see the money going
+in and the money coming out.</v>
+
+00:03:23.499 --> 00:03:26.338
+<v Narrator>Good luck figuring out
+which of us paid whom.</v>
+
+00:03:26.597 --> 00:03:30.653
+<v Narrator>The software that brought these
+strangers together was called JoinMarket.</v>
+
+00:03:30.681 --> 00:03:34.541
+<v Narrator>To use it, you had to know
+what to type into a command line.</v>
+
+00:03:34.569 --> 00:03:37.258
+<v Narrator>Ádám figured he could put
+a few buttons on it.</v>
+
+00:03:37.667 --> 00:03:41.931
+<v Vlad Costea>So how long did it take you to code
+the first version of Wasabi?</v>
+
+00:03:41.959 --> 00:03:43.951
+<v Ádám Ficsór>It took forever, of course.</v>
+
+00:03:43.979 --> 00:03:48.111
+<v Ádám Ficsór>I mean, this was supposed
+to be a two-week project.</v>
+
+00:03:48.139 --> 00:03:52.171
+<v Ádám Ficsór>I just wanted to build a UI
+on top of JoinMarket, right?</v>
+
+00:03:52.199 --> 00:03:55.367
+<v Ádám Ficsór>And that can take longer than two weeks.</v>
+
+00:03:56.066 --> 00:03:57.126
+<v Narrator>The buttons worked.</v>
+
+00:03:57.425 --> 00:04:00.695
+<v Narrator>Connecting them to the software
+underneath was another matter.</v>
+
+00:04:00.723 --> 00:04:03.047
+<v Narrator>The two programs spoke
+different languages.</v>
+
+00:04:03.626 --> 00:04:08.310
+<v Ádám Ficsór>When I realized I’m not going to solve
+the issues that I had with building</v>
+
+00:04:08.338 --> 00:04:11.950
+<v Ádám Ficsór>on JoinMarket, I did not give up.</v>
+
+00:04:11.978 --> 00:04:14.390
+<v Ádám Ficsór>Actually I persisted and I decided</v>
+
+00:04:14.418 --> 00:04:17.930
+<v Ádám Ficsór>that I’m going to rewrite
+JoinMarket from the bottom up</v>
+
+00:04:17.958 --> 00:04:23.056
+<v Ádám Ficsór>in C# because I was stupid, you know,
+young and I thought I can do anything.</v>
+
+00:04:23.348 --> 00:04:25.626
+<v Ádám Ficsór>You know, I didn’t even know how to write</v>
+
+00:04:25.654 --> 00:04:30.906
+<v Ádám Ficsór>bitcoin code at that point
+and I had to learn it somehow.</v>
+
+00:04:31.837 --> 00:04:36.981
+<v Narrator>By May of 2017, Ádám’s two-week
+job had taken a year and a half.</v>
+
+00:04:37.009 --> 00:04:42.297
+<v Narrator>On his birthday, May the fourteenth,
+he put out a test version of HiddenWallet.</v>
+
+00:04:42.941 --> 00:04:46.445
+<v Narrator>The headline on his blog
+called it a TumbleBit wallet.</v>
+
+00:04:46.473 --> 00:04:51.306
+<v Narrator>A few lines down, Ádám explained that
+adding TumbleBit was next on his list.</v>
+
+00:04:51.735 --> 00:04:55.679
+<v Narrator>[Music: Rush]
+As the price of moving bitcoin
+shot up, Ádám did the sums.</v>
+
+00:04:55.707 --> 00:04:59.219
+<v Narrator>In July, he put his two
+options side by side.</v>
+
+00:04:59.247 --> 00:05:01.345
+<v Narrator>TumbleBit or CoinJoin.</v>
+
+00:05:01.804 --> 00:05:04.488
+<v Narrator>There was a catch.
+The version of CoinJoin</v>
+
+00:05:04.516 --> 00:05:09.684
+<v Narrator>that could do it quickly and cheaply,
+for a big crowd, didn’t exist yet.</v>
+
+00:05:09.833 --> 00:05:11.894
+<v Narrator>Somebody would have to build it.</v>
+
+00:05:12.213 --> 00:05:15.253
+<v Narrator>There was already a wallet
+on Android called Samourai.</v>
+
+00:05:15.625 --> 00:05:20.318
+<v Narrator>Years later, Vlad Costea asked
+Ádám about those early days.</v>
+
+00:05:20.607 --> 00:05:26.851
+<v Ádám Ficsór>In the early days, I tried to actually
+deliver Wasabi and this technology and all</v>
+
+00:05:26.879 --> 00:05:31.831
+<v Ádám Ficsór>these tools to Samourai Wallet, because
+they already had existing users, right?</v>
+
+00:05:31.859 --> 00:05:35.567
+<v Ádám Ficsór>So I don’t want
+to do this whole thing alone.</v>
+
+00:05:36.359 --> 00:05:41.231
+<v Ádám Ficsór>They are working in Java,
+but whatever, I could learn that easily.</v>
+
+00:05:41.259 --> 00:05:46.491
+<v Ádám Ficsór>So anyhow, I wanted to do this for them,
+but they were not really responding</v>
+
+00:05:46.519 --> 00:05:51.690
+<v Ádám Ficsór>to my emails later on, and I just
+went ahead and built my own wallet.</v>
+
+00:05:52.259 --> 00:05:55.111
+<v Narrator>His design had to cover the whole wallet.</v>
+
+00:05:55.139 --> 00:05:59.583
+<v Narrator>What good was a private payment on Monday,
+if you gave the game away on Tuesday,</v>
+
+00:05:59.611 --> 00:06:01.907
+<v Narrator>just by checking your balance?</v>
+
+00:06:02.266 --> 00:06:05.430
+<v Narrator>Ádám called it ZeroLink.
+He’d written nearly three</v>
+
+00:06:05.458 --> 00:06:09.112
+<v Narrator>thousand words before anyone
+at Samourai touched the draft.</v>
+
+00:06:09.385 --> 00:06:12.269
+<v Narrator>That August, he put both names on it.</v>
+
+00:06:12.297 --> 00:06:15.473
+<v Narrator>His own, and William Hill’s,
+a founder of Samourai.</v>
+
+00:06:15.825 --> 00:06:20.320
+<v Narrator>Years later Ádám would say he’d given them
+too much credit for reviewing his work.</v>
+
+00:06:20.950 --> 00:06:26.264
+<v Narrator>In November of 2017, Andreas Antonopoulos
+was in Riga, in Latvia.</v>
+
+00:06:26.694 --> 00:06:30.638
+<v Andreas M. Antonopoulos>People ask me, “What do you think
+is the biggest problem with Bitcoin?”</v>
+
+00:06:30.666 --> 00:06:33.014
+<v Andreas M. Antonopoulos>Is it scaling? Is it fraud?</v>
+
+00:06:33.406 --> 00:06:36.558
+<v Andreas M. Antonopoulos>Is it centralization of mining? No.</v>
+
+00:06:36.586 --> 00:06:41.318
+<v Andreas M. Antonopoulos>It’s that we don’t have enough anonymity,
+we don’t have enough privacy,</v>
+
+00:06:41.346 --> 00:06:46.074
+<v Andreas M. Antonopoulos>and we’d better fix that before
+this gets too popular.</v>
+
+00:06:47.130 --> 00:06:52.130
+<v Andreas M. Antonopoulos>If you’re the only one doing anonymous
+transactions, you’re not anonymous.</v>
+
+00:06:53.841 --> 00:06:57.685
+<v Narrator>[Music: Crew]
+In December of 2017,
+Ádám and a programmer named</v>
+
+00:06:57.713 --> 00:07:01.701
+<v Narrator>Matthew Haywood had a prototype
+running inside HiddenWallet.</v>
+
+00:07:01.993 --> 00:07:06.219
+<v Narrator>To test it, Ádám needed
+a hundred people, all at once.</v>
+
+00:07:06.528 --> 00:07:08.592
+<v Narrator>More than a hundred turned up.</v>
+
+00:07:08.620 --> 00:07:10.992
+<v Narrator>The software kept losing touch with them.</v>
+
+00:07:11.020 --> 00:07:14.582
+<v Narrator>The most he got into a single
+transaction was twenty-six.</v>
+
+00:07:14.851 --> 00:07:16.755
+<v Narrator>He called the test a failure.</v>
+
+00:07:16.783 --> 00:07:21.091
+<v Narrator>But in the first paragraph of his report,
+he thanked the volunteers.</v>
+
+00:07:21.503 --> 00:07:26.165
+<v Narrator>The sight of all those people coming
+to help had moved him to tears.</v>
+
+00:07:26.632 --> 00:07:29.896
+<v Narrator>One of the volunteers
+was a programmer in Argentina.</v>
+
+00:07:29.924 --> 00:07:33.436
+<v Narrator>Lucas Ontivero. For Lucas,
+there was one thing about</v>
+
+00:07:33.464 --> 00:07:36.745
+<v Narrator>money that everyone at home
+seemed to take for granted.</v>
+
+00:07:37.004 --> 00:07:40.228
+<v Lucas Ontivero>People here know something is wrong,</v>
+
+00:07:40.256 --> 00:07:45.158
+<v Lucas Ontivero>but they don’t really know what is wrong,
+right? It’s like a natural phenomenon.</v>
+
+00:07:45.186 --> 00:07:48.297
+<v Lucas Ontivero>It’s something that, well,
+God decided that Argentinians</v>
+
+00:07:48.325 --> 00:07:50.424
+<v Lucas Ontivero>have to suffer by inflation, right?</v>
+
+00:07:51.436 --> 00:07:53.004
+<v Lucas Ontivero>What can you do, right?</v>
+
+00:07:53.336 --> 00:07:56.024
+<v Lucas Ontivero>Yes, people, inflation is not natural.</v>
+
+00:07:56.556 --> 00:07:59.804
+<v Lucas Ontivero>God is not punishing us for something.</v>
+
+00:08:00.356 --> 00:08:05.684
+<v Lucas Ontivero>No, this has a clear explanation, right?
+And Bitcoin can be a solution.</v>
+
+00:08:06.578 --> 00:08:11.445
+<v Narrator>Eight years later, Ádám asked
+Lucas what that test had looked like.</v>
+
+00:08:11.754 --> 00:08:15.658
+<v Lucas Ontivero>Honestly, I don’t remember the name
+of the wallet that you created.</v>
+
+00:08:15.686 --> 00:08:16.778
+<v Ádám Ficsór>HiddenWallet.</v>
+
+00:08:16.806 --> 00:08:19.318
+<v Lucas Ontivero>HiddenWallet. Yes, HiddenWallet.</v>
+
+00:08:19.346 --> 00:08:24.858
+<v Lucas Ontivero>Basically, one day,
+you called the community to help</v>
+
+00:08:24.886 --> 00:08:30.558
+<v Lucas Ontivero>you to test the CoinJoin, and I
+was absolutely excited about that.</v>
+
+00:08:30.586 --> 00:08:35.698
+<v Lucas Ontivero>I let it run in my home
+and had to go to work,</v>
+
+00:08:35.726 --> 00:08:39.254
+<v Lucas Ontivero>and I was all the time
+thinking, thinking,</v>
+
+00:08:39.526 --> 00:08:44.378
+<v Lucas Ontivero>I need to go back home and see
+what happened because I was really,</v>
+
+00:08:44.406 --> 00:08:46.858
+<v Lucas Ontivero>really, really excited and it was a huge,</v>
+
+00:08:46.886 --> 00:08:52.638
+<v Lucas Ontivero>huge disappointing when it failed and
+you declared it like a failing experiment.</v>
+
+00:08:52.666 --> 00:08:54.894
+<v Lucas Ontivero>I said, “No, this cannot happen.”</v>
+
+00:08:55.246 --> 00:09:00.038
+<v Lucas Ontivero>And then you call me and say,</v>
+
+00:09:00.066 --> 00:09:04.298
+<v Lucas Ontivero>“Lucas, do you want to know
+how to create a Bitcoin wallet?”</v>
+
+00:09:04.326 --> 00:09:08.760
+<v Lucas Ontivero>I say, “Oh yeah,
+that’s what I want to do.”</v>
+
+00:09:08.869 --> 00:09:13.630
+<v Lucas Ontivero>So I joined you in this adventure,
+let’s say.</v>
+
+00:09:13.687 --> 00:09:15.293
+<v Ádám Ficsór>Wait, wait, wait.</v>
+
+00:09:15.321 --> 00:09:18.013
+<v Ádám Ficsór>I’m pretty sure I created a competition…</v>
+
+00:09:18.041 --> 00:09:23.133
+<v Ádám Ficsór>if someone finds some private
+key, something like that.</v>
+
+00:09:23.161 --> 00:09:25.605
+<v Ádám Ficsór>And you were the winner
+of that competition.</v>
+
+00:09:25.881 --> 00:09:30.873
+<v Lucas Ontivero>Yes, that was funny, because
+you created that challenge, right?</v>
+
+00:09:30.901 --> 00:09:35.089
+<v Lucas Ontivero>How can I find the hidden
+bitcoins in this article?</v>
+
+00:09:36.061 --> 00:09:39.689
+<v Lucas Ontivero>And I was just, you know,
+scrolling on Twitter.</v>
+
+00:09:40.221 --> 00:09:42.669
+<v Lucas Ontivero>And when I saw that, I said, “Oh no,</v>
+
+00:09:43.781 --> 00:09:48.473
+<v Lucas Ontivero>I’m late,” you know? Because
+I believed thousands of people</v>
+
+00:09:48.501 --> 00:09:51.973
+<v Lucas Ontivero>could be trying to get that, right?</v>
+
+00:09:52.001 --> 00:09:56.253
+<v Lucas Ontivero>But I was the first one.
+But in my mind, I was competing with…</v>
+
+00:09:56.281 --> 00:09:59.669
+<v Lucas Ontivero>I don’t know, a million
+people at the same time.</v>
+
+00:10:00.279 --> 00:10:03.563
+<v Ádám Ficsór>All right, so then
+you came to the company.</v>
+
+00:10:03.591 --> 00:10:07.359
+<v Ádám Ficsór>No, there wasn’t even a company
+at that point. It was only me.</v>
+
+00:10:07.631 --> 00:10:09.599
+<v Ádám Ficsór>So what happened after?</v>
+
+00:10:10.111 --> 00:10:14.343
+<v Lucas Ontivero>Oh, well, you called me.
+You offered me that. I agreed.</v>
+
+00:10:14.371 --> 00:10:16.543
+<v Lucas Ontivero>And I was then officially the first</v>
+
+00:10:16.571 --> 00:10:20.103
+<v Lucas Ontivero>employee of this thing
+that was not a company.</v>
+
+00:10:20.131 --> 00:10:23.519
+<v Lucas Ontivero>But at the beginning,
+it was only you and me.</v>
+
+00:10:24.030 --> 00:10:30.694
+<v Lucas Ontivero>And I remember, I asked you, okay,
+how do you want to synchronize the wallet?</v>
+
+00:10:30.722 --> 00:10:33.814
+<v Lucas Ontivero>And you said, okay,
+I want to implement this.</v>
+
+00:10:33.842 --> 00:10:36.214
+<v Lucas Ontivero>And it was basically Neutrino filters.</v>
+
+00:10:36.242 --> 00:10:41.234
+<v Lucas Ontivero>And it was a draft.
+The discussion was new.</v>
+
+00:10:41.262 --> 00:10:43.450
+<v Lucas Ontivero>So I said, okay, I can implement this.</v>
+
+00:10:44.142 --> 00:10:46.614
+<v Lucas Ontivero>And I did it. I said, wow,</v>
+
+00:10:46.642 --> 00:10:52.079
+<v Lucas Ontivero>this will be cool because we are working
+with technology that doesn’t exist.</v>
+
+00:10:52.107 --> 00:10:55.274
+<v Lucas Ontivero>I mean we are… we are not
+creating the technology itself,</v>
+
+00:10:55.302 --> 00:10:58.541
+<v Lucas Ontivero>but we are pioneering
+the technology, right?</v>
+
+00:10:59.240 --> 00:11:01.744
+<v Narrator>Five years before that conversation,</v>
+
+00:11:01.772 --> 00:11:05.231
+<v Narrator>Ádám had described the same
+moment to Max Hillebrand.</v>
+
+00:11:05.600 --> 00:11:10.250
+<v Ádám Ficsór>When Lucas joined,
+that was a huge change.</v>
+
+00:11:10.278 --> 00:11:13.834
+<v Ádám Ficsór>For two years you were working
+with no one and then you suddenly</v>
+
+00:11:13.862 --> 00:11:16.084
+<v Ádám Ficsór>started working with another person.</v>
+
+00:11:16.112 --> 00:11:18.000
+<v Ádám Ficsór>That was an important milestone.</v>
+
+00:11:19.039 --> 00:11:24.860
+<v Narrator>In 2018, Ádám and two partners
+set up a company called zkSNACKs.</v>
+
+00:11:24.979 --> 00:11:27.763
+<v Narrator>One of his partners was Gergely Hajdu.</v>
+
+00:11:27.791 --> 00:11:32.360
+<v Narrator>Here he is in 2022, remembering
+how the three of them met.</v>
+
+00:11:32.709 --> 00:11:35.409
+<v Interviewer>What about you, Ádám,
+and Bálint together?</v>
+
+00:11:35.701 --> 00:11:39.973
+<v Gergely Hajdu>Oh, in 2014, I taught corporate law</v>
+
+00:11:40.001 --> 00:11:42.989
+<v Gergely Hajdu>at a Hungarian university of Economics.</v>
+
+00:11:43.401 --> 00:11:46.593
+<v Gergely Hajdu>Ádám was my student at the time.</v>
+
+00:11:46.621 --> 00:11:49.289
+<v Gergely Hajdu>He asked a lot about Bitcoin,</v>
+
+00:11:49.741 --> 00:11:53.513
+<v Gergely Hajdu>which piqued my interest in this sector.</v>
+
+00:11:53.541 --> 00:11:59.009
+<v Gergely Hajdu>I asked him a few years later
+if he knows some exciting project.</v>
+
+00:12:00.001 --> 00:12:04.949
+<v Gergely Hajdu>This is when we first
+talked about Wasabi Wallet.</v>
+
+00:12:05.741 --> 00:12:09.513
+<v Gergely Hajdu>Since I thought putting
+this together would be a big task,</v>
+
+00:12:09.541 --> 00:12:14.273
+<v Gergely Hajdu>so I asked my current
+business partner to join us.</v>
+
+00:12:14.301 --> 00:12:17.189
+<v Gergely Hajdu>He was Bálint. The rest is history.</v>
+
+00:12:17.718 --> 00:12:20.634
+<v Narrator>The third partner was Bálint Harmat.</v>
+
+00:12:21.393 --> 00:12:24.837
+<v Narrator>Ádám tells the story of that
+partnership a little differently.</v>
+
+00:12:24.865 --> 00:12:29.873
+<v Narrator>It starts at the American border, on his
+way to a conference at Stanford in 2017.</v>
+
+00:12:30.713 --> 00:12:35.197
+<v Ádám Ficsór>In the U.S. they stopped
+me in the immigration.</v>
+
+00:12:35.225 --> 00:12:37.877
+<v Ádám Ficsór>They asked me why did I come to the U.S.</v>
+
+00:12:37.905 --> 00:12:43.457
+<v Ádám Ficsór>and I said I’m coming for a bitcoin
+conference and because they heard the word</v>
+
+00:12:43.485 --> 00:12:49.853
+<v Ádám Ficsór>bitcoin they took me to another
+room and kept there for 12 hours.</v>
+
+00:12:50.145 --> 00:12:55.677
+<v Ádám Ficsór>And in the 12 hours I wasn’t allowed to
+use any electronic technology or anything.</v>
+
+00:12:55.705 --> 00:12:59.477
+<v Ádám Ficsór>I was just there sitting
+in my own thoughts.</v>
+
+00:12:59.505 --> 00:13:03.857
+<v Ádám Ficsór>I was thinking about a lot of things,
+I became a little paranoid that, hey,</v>
+
+00:13:03.885 --> 00:13:07.777
+<v Ádám Ficsór>did they figure out that I’m working
+on privacy and stuff like that?</v>
+
+00:13:07.805 --> 00:13:10.977
+<v Ádám Ficsór>Are they keeping me there
+because I’m working on privacy?</v>
+
+00:13:11.005 --> 00:13:12.870
+<v Ádám Ficsór>What’s going to happen now?</v>
+
+00:13:13.199 --> 00:13:18.563
+<v Ádám Ficsór>I got really afraid and I decided to delay
+the software release as long as I can.</v>
+
+00:13:18.591 --> 00:13:23.937
+<v Ádám Ficsór>And then I figured out, all right, let’s
+bring it to a completely legal field.</v>
+
+00:13:24.506 --> 00:13:25.930
+<v Narrator>Ádám never did find out</v>
+
+00:13:25.958 --> 00:13:29.546
+<v Narrator>whether his work had anything
+to do with those twelve hours.</v>
+
+00:13:30.206 --> 00:13:33.570
+<v Ádám Ficsór>I contacted my law teacher
+from university back then,</v>
+
+00:13:33.598 --> 00:13:37.370
+<v Ádám Ficsór>and he had a company and he
+was running it with another</v>
+
+00:13:37.398 --> 00:13:42.770
+<v Ádám Ficsór>guy who was an economist,
+but I thought he’s a lawyer because</v>
+
+00:13:42.798 --> 00:13:46.626
+<v Ádám Ficsór>I had no idea what the difference
+between an economist and a lawyer.</v>
+
+00:13:46.938 --> 00:13:49.146
+<v Ádám Ficsór>I was that ignorant at that point.</v>
+
+00:13:49.838 --> 00:13:52.830
+<v Ádám Ficsór>So anyhow, I showed them
+my product, HiddenWallet,</v>
+
+00:13:52.858 --> 00:13:55.590
+<v Ádám Ficsór>and they said, this is crazy.</v>
+
+00:13:55.618 --> 00:13:59.430
+<v Ádám Ficsór>It’s never going to work.
+You cannot build privacy.</v>
+
+00:13:59.458 --> 00:14:05.510
+<v Ádám Ficsór>So, I left their office and went
+ahead alone, but a month later,</v>
+
+00:14:05.538 --> 00:14:11.190
+<v Ádám Ficsór>they called me back that they actually
+looked around that, well, you know,</v>
+
+00:14:11.218 --> 00:14:15.770
+<v Ádám Ficsór>privacy is not a crime and there
+is really no reason to be afraid</v>
+
+00:14:15.798 --> 00:14:19.790
+<v Ádám Ficsór>of regulatory crackdown because of that.</v>
+
+00:14:19.818 --> 00:14:22.106
+<v Ádám Ficsór>So I think we can do this.</v>
+
+00:14:22.598 --> 00:14:24.303
+<v Ádám Ficsór>And so we did.</v>
+
+00:14:24.971 --> 00:14:27.035
+<v Lucas Ontivero>It was not called Wasabi by the way.</v>
+
+00:14:27.063 --> 00:14:30.872
+<v Lucas Ontivero>It had some ridiculous name
+like Magical Crypto Wallet.</v>
+
+00:14:31.661 --> 00:14:36.039
+<v Ádám Ficsór>We want to have some friendly name for it,
+and we had to name the wallet somehow,</v>
+
+00:14:36.067 --> 00:14:38.234
+<v Ádám Ficsór>and we called it Magical Crypto Wallet.</v>
+
+00:14:39.487 --> 00:14:45.465
+<v Ádám Ficsór>But there are people called Magical Crypto
+Friends, and they thought it might be not</v>
+
+00:14:45.493 --> 00:14:50.701
+<v Ádám Ficsór>a good idea for us to call it like that,
+so then we ended up with Wasabi Wallet.</v>
+
+00:14:51.235 --> 00:14:53.168
+[Music: Heat]
+
+00:14:53.250 --> 00:14:54.870
+<v Narrator>Then came an invitation.</v>
+
+00:14:55.162 --> 00:14:59.950
+<v Narrator>In that same April conversation with Ádám,
+Lucas remembered the summer of 2018.</v>
+
+00:15:00.544 --> 00:15:05.568
+<v Lucas Ontivero>I remember you said, “Lucas,
+come to Portugal,” and we were there</v>
+
+00:15:05.596 --> 00:15:11.943
+<v Lucas Ontivero>for almost three weeks, two weeks,
+three weeks, coding like crazy.</v>
+
+00:15:12.052 --> 00:15:16.173
+[Music: Rush]
+
+00:15:16.273 --> 00:15:20.693
+<v Narrator>In July 2018, Ádám
+was due on stage in Lisbon.</v>
+
+00:15:21.025 --> 00:15:23.333
+<v Narrator>The event was called Building on Bitcoin.</v>
+
+00:15:23.605 --> 00:15:25.894
+<v Narrator>He was going to demonstrate the wallet.</v>
+
+00:15:26.263 --> 00:15:29.727
+<v Ádám Ficsór>And I went there and Lucas,
+who was working with me</v>
+
+00:15:29.755 --> 00:15:33.027
+<v Ádám Ficsór>at the time already, came there too.</v>
+
+00:15:33.055 --> 00:15:36.107
+<v Ádám Ficsór>That’s where we are going
+to announce Wasabi Wallet,</v>
+
+00:15:36.135 --> 00:15:39.847
+<v Ádám Ficsór>which is funny because the UI
+wasn’t ready at that point.</v>
+
+00:15:39.875 --> 00:15:44.407
+<v Ádám Ficsór>So we had a lot of work to do,
+but it turned out Dan Walmsley</v>
+
+00:15:44.435 --> 00:15:50.047
+<v Ádám Ficsór>was having a vacation right
+there in Lisbon at that point.</v>
+
+00:15:50.075 --> 00:15:55.987
+<v Ádám Ficsór>I don’t think his wife was very
+happy about that, but he spent coding</v>
+
+00:15:56.015 --> 00:15:59.763
+<v Ádám Ficsór>Wasabi Wallet with us on his vacation.</v>
+
+00:16:02.061 --> 00:16:05.430
+[Music: Exit]
+
+00:16:05.541 --> 00:16:08.126
+<v Narrator>Wasabi version one went
+live on October 31, 2018.</v>
+
+00:16:09.648 --> 00:16:13.636
+<v Narrator>Ten years to the day since
+the Bitcoin paper first appeared.</v>
+
+00:16:14.136 --> 00:16:16.525
+<v Narrator>It had a little message
+on the screen while</v>
+
+00:16:16.553 --> 00:16:18.837
+<v Narrator>you waited for a transaction to start.</v>
+
+00:16:19.016 --> 00:16:20.856
+<v Narrator>Awaiting other participants.</v>
+
+00:16:21.868 --> 00:16:25.696
+<v Narrator>It’s an odd thing about
+this particular way of being left alone.</v>
+
+00:16:26.048 --> 00:16:29.897
+<v Narrator>You have to get a whole lot
+of people to agree to do it with you.</v>
+
+00:16:30.526 --> 00:16:34.250
+<v Ádám Ficsór>Well, you know, everything
+was coming together except the users,</v>
+
+00:16:34.278 --> 00:16:38.626
+<v Ádám Ficsór>which was very important.
+I was very naive.</v>
+
+00:16:38.654 --> 00:16:42.265
+<v Ádám Ficsór>I felt like I’m gonna announce
+it and everyone's gonna use Wasabi</v>
+
+00:16:42.293 --> 00:16:46.960
+<v Ádám Ficsór>right away because it’s such a great tool
+that why would you use even anything else?</v>
+
+00:16:46.988 --> 00:16:48.770
+<v Ádám Ficsór>But that’s not how it happened.</v>
+
+00:16:48.798 --> 00:16:51.706
+<v Ádám Ficsór>It takes more time
+for people to switch wallets.</v>
+
+00:16:52.325 --> 00:16:58.465
+<v Narrator>In 2022, Vlad Costea asked Lucas
+about the early days of Wasabi.</v>
+
+00:16:59.331 --> 00:17:05.315
+<v Vlad Costea>You’re the first employee that Ádám,
+nopara73, hired for the Wasabi project.</v>
+
+00:17:05.343 --> 00:17:09.775
+<v Vlad Costea>What was the project like along
+the years because you have seen it grow?</v>
+
+00:17:09.803 --> 00:17:14.071
+<v Lucas Ontivero>We had some really, really modest goals.</v>
+
+00:17:14.343 --> 00:17:18.955
+<v Lucas Ontivero>Sometimes I don’t remember the exact
+goals, but at the beginning it was,</v>
+
+00:17:18.983 --> 00:17:24.395
+<v Lucas Ontivero>okay, what if we have one CoinJoin
+a week, then one CoinJoin a day,</v>
+
+00:17:24.423 --> 00:17:29.271
+<v Lucas Ontivero>then our goal was to have 20
+participants in a CoinJoin.</v>
+
+00:17:30.145 --> 00:17:34.502
+<v Narrator>In February of 2021,
+Max had a question for Ádám.</v>
+
+00:17:34.761 --> 00:17:38.279
+<v Max Hillebrand>So what were your initial plans
+for adopting more and more users?</v>
+
+00:17:38.518 --> 00:17:41.282
+<v Ádám Ficsór>That’s actually a very good point.</v>
+
+00:17:41.310 --> 00:17:46.998
+<v Ádám Ficsór>There was even a research paper about that
+that’s called Anonymity Loves Company.</v>
+
+00:17:47.350 --> 00:17:53.322
+<v Ádám Ficsór>And the idea there is that even though
+it’s possible that an anonymity system</v>
+
+00:17:53.350 --> 00:17:57.662
+<v Ádám Ficsór>is much better on the technical
+level than another anonymity system,</v>
+
+00:17:57.690 --> 00:18:01.538
+<v Ádám Ficsór>but if the other anonymity
+system is more usable,</v>
+
+00:18:01.830 --> 00:18:05.142
+<v Ádám Ficsór>it will have much more users and end up</v>
+
+00:18:05.170 --> 00:18:10.458
+<v Ádám Ficsór>providing much more privacy than
+the better anonymity system would.</v>
+
+00:18:11.230 --> 00:18:14.558
+<v Ádám Ficsór>And I’m not quite sure
+what was your question.</v>
+
+00:18:15.258 --> 00:18:18.822
+<v Max Hillebrand>As you said, the size of the anonymity
+set is important, right?</v>
+
+00:18:18.850 --> 00:18:23.022
+<v Max Hillebrand>The larger the crowd, the more
+you disappear inside of it.</v>
+
+00:18:23.050 --> 00:18:28.182
+<v Max Hillebrand>So the question is, you started
+out with almost no anonymity set.</v>
+
+00:18:28.210 --> 00:18:32.458
+<v Max Hillebrand>There was basically only you using
+the software, maybe Lucas and Dan,</v>
+
+00:18:32.850 --> 00:18:36.367
+<v Max Hillebrand>and eventually me,
+but not many other people.</v>
+
+00:18:36.496 --> 00:18:38.760
+<v Max Hillebrand>So what were your original plans</v>
+
+00:18:38.788 --> 00:18:43.432
+<v Max Hillebrand>to increase that anonymity set
+size and to onboard more users?</v>
+
+00:18:43.711 --> 00:18:49.475
+<v Ádám Ficsór>To be honest, there were people
+from the beginning, and I have no</v>
+
+00:18:49.503 --> 00:18:54.755
+<v Ádám Ficsór>idea how, but a few people, five or six
+from the beginning of Wasabi Wallet,</v>
+
+00:18:54.783 --> 00:19:00.435
+<v Ádám Ficsór>not HiddenWallet, Wasabi Wallet,
+and that number steadily started rising.</v>
+
+00:19:00.463 --> 00:19:04.555
+<v Ádám Ficsór>We had a CoinJoin with five
+people every day, every second day,</v>
+
+00:19:04.583 --> 00:19:09.331
+<v Ádám Ficsór>and then it slowly started
+to raise that now it’s about</v>
+
+00:19:10.643 --> 00:19:15.406
+<v Ádám Ficsór>70–100 people CoinJoins every
+hour or so, which is awesome.</v>
+
+00:19:16.212 --> 00:19:19.768
+<v Narrator>Back in Hungary, there was someone
+else Ádám wanted on the team.</v>
+
+00:19:19.796 --> 00:19:22.176
+<v Narrator>His old boss, Dávid Molnár.</v>
+
+00:19:22.204 --> 00:19:25.530
+<v Narrator>Years before, Ádám had tried
+to get him to buy bitcoin.</v>
+
+00:19:25.781 --> 00:19:27.585
+<v Dávid Molnár>And he was my intern.</v>
+
+00:19:27.613 --> 00:19:32.685
+<v Dávid Molnár>And that time he mentioned that he
+started to research Bitcoin,</v>
+
+00:19:32.713 --> 00:19:38.225
+<v Dávid Molnár>to put some money in it,
+and also agitated me to join.</v>
+
+00:19:38.253 --> 00:19:43.275
+<v Dávid Molnár>But honestly, I didn’t
+care at all at that time.</v>
+
+00:19:43.303 --> 00:19:48.325
+<v Dávid Molnár>One thing that I strictly
+remember that Ádám told me,</v>
+
+00:19:48.353 --> 00:19:53.965
+<v Dávid Molnár>“Buy now bitcoin, because the price
+will never be that low again.”</v>
+
+00:19:53.993 --> 00:20:00.126
+<v Dávid Molnár>Which was 160 USD. And I didn’t.</v>
+
+00:20:00.622 --> 00:20:05.306
+<v Dávid Molnár>Later on he went to Asia,
+and after eight years he got back</v>
+
+00:20:05.334 --> 00:20:08.460
+<v Dávid Molnár>to Hungary and offered the job at Wasabi.</v>
+
+00:20:09.039 --> 00:20:11.923
+<v Dávid Molnár>They brought the first release into life</v>
+
+00:20:11.951 --> 00:20:16.705
+<v Dávid Molnár>and I just joined right
+on the day of the release.</v>
+
+00:20:16.986 --> 00:20:20.160
+<v Dávid Molnár>And I get my first salary in Bitcoin.</v>
+
+00:20:20.799 --> 00:20:22.907
+<v Narrator>As for the other people on the payroll,</v>
+
+00:20:23.232 --> 00:20:26.120
+<v Narrator>even Dávid couldn’t have picked
+all of them out of a crowd.</v>
+
+00:20:26.369 --> 00:20:30.053
+<v Dávid Molnár>One of the team members,
+we just know his nickname.</v>
+
+00:20:30.081 --> 00:20:33.953
+<v Dávid Molnár>Nothing else, because we
+are a privacy company, right?</v>
+
+00:20:33.981 --> 00:20:37.093
+<v Dávid Molnár>So you can work for us
+only with a nickname.</v>
+
+00:20:37.121 --> 00:20:40.269
+<v Dávid Molnár>And that’s it. We don’t
+even know what he looks like.</v>
+
+00:20:40.901 --> 00:20:42.170
+<v Karo Zagorus>That’s quite cool.</v>
+
+00:20:42.380 --> 00:20:44.413
+<v Dávid Molnár>Yeah, it’s not a problem.</v>
+
+00:20:44.441 --> 00:20:50.393
+<v Dávid Molnár>And because the salary is in bitcoin, we
+don’t even know his bank account, nothing.</v>
+
+00:20:50.421 --> 00:20:52.179
+<v Dávid Molnár>So it’s not required.</v>
+
+00:20:52.549 --> 00:20:55.880
+[Music: Crew]
+
+00:20:55.939 --> 00:20:58.390
+<v Narrator>Anyone could download
+the wallet for free.</v>
+
+00:20:58.418 --> 00:21:02.140
+<v Narrator>There was still the small matter
+of paying the people who wrote it.</v>
+
+00:21:02.609 --> 00:21:08.173
+<v Ádám Ficsór>For a good amount of time, a number
+of months, our income was very low.</v>
+
+00:21:08.201 --> 00:21:13.633
+<v Ádám Ficsór>As people were joining to us, I was paying
+the developers from my own pocket, right?</v>
+
+00:21:13.661 --> 00:21:18.093
+<v Ádám Ficsór>We had a problem because the months
+were passing and I was paying more</v>
+
+00:21:18.121 --> 00:21:22.813
+<v Ádám Ficsór>and more developers from my pocket
+and my money was running out.</v>
+
+00:21:22.841 --> 00:21:27.173
+<v Ádám Ficsór>We were really afraid that I’m
+going to run out of funds, right?</v>
+
+00:21:27.201 --> 00:21:29.633
+<v Ádám Ficsór>And the project is dead. But happily,</v>
+
+00:21:29.661 --> 00:21:34.105
+<v Ádám Ficsór>we started to make income and finally
+we were able to pay all the developers.</v>
+
+00:21:34.684 --> 00:21:36.795
+<v Narrator>The company made its money by charging</v>
+
+00:21:36.823 --> 00:21:40.224
+<v Narrator>a small fee for putting those
+joint transactions together.</v>
+
+00:21:40.934 --> 00:21:44.656
+<v Narrator>Ádám later told a reporter how much
+the company had earned in fees.</v>
+
+00:21:44.684 --> 00:21:46.878
+<v Narrator>Eight bitcoin in May of 2019.</v>
+
+00:21:46.906 --> 00:21:51.054
+<v Narrator>Ten in June. Fourteen in July.</v>
+
+00:21:52.294 --> 00:21:54.518
+<v Narrator>In September of 2020,</v>
+
+00:21:54.546 --> 00:21:58.838
+<v Narrator>Vlad Costea and Max Hillebrand
+got to talking about Ádám.</v>
+
+00:21:58.866 --> 00:22:01.990
+<v Narrator>They knew him by his online name, Nopara.</v>
+
+00:22:02.349 --> 00:22:03.613
+<v Vlad Costea>I saw your excitement.</v>
+
+00:22:03.641 --> 00:22:07.673
+<v Vlad Costea>I just saw it in your eyes while
+you were hanging out with nopara.</v>
+
+00:22:07.701 --> 00:22:12.629
+<v Vlad Costea>He’s a great guy, and he’s the kind of guy
+who is very bad at promoting his own work.</v>
+
+00:22:12.657 --> 00:22:17.213
+<v Vlad Costea>So if you ask him to compliment his own
+project, he’s going to go like, yeah, it’s</v>
+
+00:22:17.241 --> 00:22:22.045
+<v Vlad Costea>pretty good, but I still need to do that,
+and I still need to manage that.</v>
+
+00:22:22.073 --> 00:22:26.073
+<v Vlad Costea>And he’s very modest, and that’s
+something that’s rare in this industry.</v>
+
+00:22:26.101 --> 00:22:30.101
+<v Vlad Costea>A lot of people brag about their projects
+and say, oh, mine is the best,</v>
+
+00:22:30.129 --> 00:22:32.921
+<v Vlad Costea>and everyone else just sucks.
+He’s not like that.</v>
+
+00:22:32.929 --> 00:22:33.704
+<v Max Hillebrand>He’s really not.</v>
+
+00:22:33.732 --> 00:22:37.399
+<v Max Hillebrand>And that’s both a great benefit
+as well as a bit of a hindrance.</v>
+
+00:22:37.427 --> 00:22:40.704
+<v Max Hillebrand>So this is why it’s fantastic
+to work with him because it’s</v>
+
+00:22:40.732 --> 00:22:45.453
+<v Max Hillebrand>such a spontaneous burst of energy
+that in a short period of focused time,</v>
+
+00:22:45.481 --> 00:22:47.540
+<v Max Hillebrand>he manifests like crazy things.</v>
+
+00:22:47.568 --> 00:22:50.957
+<v Max Hillebrand>And then to build upon
+that and to polish it up is fantastic.</v>
+
+00:22:51.433 --> 00:22:55.077
+<v Max Hillebrand>When using the software,
+any type of software actually,</v>
+
+00:22:55.105 --> 00:22:59.037
+<v Max Hillebrand>of course you stumble upon
+little bugs and quirks,</v>
+
+00:22:59.065 --> 00:23:01.437
+<v Max Hillebrand>things that don’t work as expected.</v>
+
+00:23:01.465 --> 00:23:04.317
+<v Max Hillebrand>And of course, there
+are also other feature</v>
+
+00:23:04.345 --> 00:23:07.217
+<v Max Hillebrand>improvements that you would like to see.</v>
+
+00:23:07.245 --> 00:23:10.377
+<v Max Hillebrand>And I am not a coder,
+I’m not a developer.</v>
+
+00:23:10.405 --> 00:23:12.217
+<v Max Hillebrand>Not at all, actually.</v>
+
+00:23:12.245 --> 00:23:18.277
+<v Max Hillebrand>So for me, if I want to get these
+features in the tool that I use myself,</v>
+
+00:23:18.305 --> 00:23:22.597
+<v Max Hillebrand>I need to be active in the community
+and suggesting these features,</v>
+
+00:23:22.625 --> 00:23:27.057
+<v Max Hillebrand>and helping developers
+prioritize different</v>
+
+00:23:27.085 --> 00:23:31.373
+<v Max Hillebrand>tasks that they are working on,
+basically giving user feedback.</v>
+
+00:23:31.665 --> 00:23:35.317
+<v Max Hillebrand>And I am just baffled by the amount</v>
+
+00:23:35.345 --> 00:23:40.477
+<v Max Hillebrand>of energy and passion that sparks in me
+and how I can bring this into a project</v>
+
+00:23:40.505 --> 00:23:43.453
+<v Max Hillebrand>and actually make it better and greater.</v>
+
+00:23:43.765 --> 00:23:45.353
+<v Max Hillebrand>So that is fantastic.</v>
+
+00:23:46.433 --> 00:23:50.273
+<v Narrator>Ádám had wanted to write software
+that lots of people would use.</v>
+
+00:23:50.625 --> 00:23:51.763
+<v Narrator>He’d got his wish.</v>
+
+00:23:52.547 --> 00:23:58.247
+<v Narrator>In that conversation in April of 2026,
+Ádám had another question for Lucas.</v>
+
+00:23:58.827 --> 00:24:03.551
+<v Ádám Ficsór>How was being in a fast-growing
+company from basically zero?</v>
+
+00:24:03.579 --> 00:24:05.471
+<v Lucas Ontivero>It was great, but you know,</v>
+
+00:24:05.499 --> 00:24:09.951
+<v Lucas Ontivero>I have experience working on companies,
+because basically it’s the only way</v>
+
+00:24:09.979 --> 00:24:13.047
+<v Lucas Ontivero>to create something meaningful
+is to work in companies.</v>
+
+00:24:14.199 --> 00:24:16.607
+<v Lucas Ontivero>And I don’t like companies.</v>
+
+00:24:17.679 --> 00:24:22.427
+<v Lucas Ontivero>Even when zkSNACKs was really,
+really the most</v>
+
+00:24:22.979 --> 00:24:28.631
+<v Lucas Ontivero>open-minded company, it respected
+the opinions of everybody, right?</v>
+
+00:24:28.659 --> 00:24:32.691
+<v Lucas Ontivero>It was very, very, very good.
+But you know, if you do that,</v>
+
+00:24:32.719 --> 00:24:36.991
+<v Lucas Ontivero>a company doesn’t work
+as it should, right?</v>
+
+00:24:37.019 --> 00:24:40.051
+<v Lucas Ontivero>I mean, companies work better with order,</v>
+
+00:24:40.079 --> 00:24:45.211
+<v Lucas Ontivero>with command and control,
+with strict policies and all.</v>
+
+00:24:45.239 --> 00:24:51.271
+<v Lucas Ontivero>So it was great, but I knew</v>
+
+00:24:51.299 --> 00:24:57.411
+<v Lucas Ontivero>I was living a dream and that dream
+one day had to end because</v>
+
+00:24:57.439 --> 00:25:02.663
+<v Lucas Ontivero>companies are not for dreamers,
+companies are for business.</v>

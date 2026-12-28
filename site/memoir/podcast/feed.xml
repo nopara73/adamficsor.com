@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <atom:link href="https://adamficsor.com/memoir/podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <title>Awaiting Other Participants</title>
+    <link>https://adamficsor.com/memoir/podcast/</link>
+    <language>en</language>
+    <description>I thought I could put a few buttons on some Bitcoin software in two weeks. Years later I sat down with Lucas Ontivero, the first person I hired to help me build Wasabi Wallet. An episode from my audio memoir, told through the recordings we made along the way. The interviews are original recordings. The narrator is an AI voice.</description>
+    <lastBuildDate>Mon, 28 Dec 2026 13:38:29 GMT</lastBuildDate>
+    <itunes:author>Ádám Ficsór</itunes:author>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://adamficsor.com/memoir/podcast/cover.jpg" />
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Personal Journals" />
+    </itunes:category>
+    <itunes:category text="Technology" />
+    <podcast:guid>ef544291-ae41-5e6a-a14f-1e358ec89804</podcast:guid>
+    <image>
+      <url>https://adamficsor.com/memoir/podcast/cover.jpg</url>
+      <title>Awaiting Other Participants</title>
+      <link>https://adamficsor.com/memoir/podcast/</link>
+    </image>
+    <item>
+      <title>Wasabi’s first employee</title>
+      <link>https://adamficsor.com/memoir/podcast/</link>
+      <guid isPermaLink="false">de6409f0-d7e1-5187-b002-075f9acb0cb2</guid>
+      <pubDate>Mon, 28 Dec 2026 13:38:29 GMT</pubDate>
+      <description>I hid some bitcoin in an article. When Lucas saw the tweet he thought he was too late. He was the first to find it. He also became my first employee, before there was a company.
+
+Lucas and I remember the failed test, our trip to Lisbon and the launch. With Dávid Molnár, Gergely Hajdu, Max Hillebrand, Vlad Costea, Andreas M. Antonopoulos and Karo Zagorus.
+
+The interviews are original recordings. The narrator is an AI voice.
+
+Complete audio memoir, 1:17:05
+https://adamficsor.com/memoir/
+
+Transcript and recording credits
+https://adamficsor.com/memoir/podcast/#credits
+
+0:00 A month, right?
+0:42 The man at the cash machine
+2:52 A two-week job
+6:53 A volunteer in Argentina
+14:53 A ticket to Lisbon
+19:16 When your intern hires you
+20:55 Paying the developers
+23:52 A company for dreamers
+
+Recordings shortened and levelled under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+Join the Wasabikas · The History of Wasabi Wallet, with Ádám Ficsór https://www.youtube.com/watch?v=Q1i560q08JE
+Andreas M. Antonopoulos · Worse Than Useless, Baltic Honeybadger, Riga https://www.youtube.com/watch?v=n4F-h4xuXMk
+Join the Wasabikas · Lucas Ontivero https://www.youtube.com/watch?v=3_YWxkeIjXU
+Wasabi Wallet · Interview with the Founders https://www.youtube.com/watch?v=d8q_fiYSfxg
+Join the Wasabikas · Dávid Molnár https://www.youtube.com/watch?v=ksRRjFcssyo</description>
+      <enclosure url="https://adamficsor.com/memoir/podcast/lucas.mp3" length="21870462" type="audio/mpeg" />
+      <itunes:author>Ádám Ficsór</itunes:author>
+      <itunes:duration>1505</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://adamficsor.com/memoir/podcast/transcript.vtt" type="text/vtt" language="en" rel="captions" />
+      <podcast:chapters url="https://adamficsor.com/memoir/podcast/chapters.json" type="application/json+chapters" />
+    </item>
+  </channel>
+</rss>
