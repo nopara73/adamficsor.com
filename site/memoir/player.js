@@ -1,0 +1,307 @@
+// Keep one native audio element for the full recording, including lock-screen playback.
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const audio = $('recording');
+  const seek = $('seek');
+  const duration = Number(seek.max);
+  const play = $('play');
+  const now = $('now');
+  const speed = $('speed');
+  const area = $('wave');
+  const chapters = Array.from(document.querySelectorAll('a.chapter'));
+  const passages = Array.from(document.querySelectorAll('.part a[data-time]'));
+  const title = i => chapters[i].querySelector('strong').textContent;
+  const chapterTime = i => Number(chapters[i].dataset.time);
+  const key = 'aop.memoir.7';
+  const clamp = t => Math.min(duration, Math.max(0, t));
+  const pad = n => String(n).padStart(2, '0');
+  const stamp = t => {
+    const secs = Math.floor(t);
+    const mins = Math.floor(secs / 60);
+    return (mins < 60 ? mins : Math.floor(mins / 60) + ':' + pad(mins % 60)) + ':' + pad(secs % 60);
+  };
+  const queryTime = () => {
+    const match = location.hash.match(/^#t=(\d+(?:\.\d+)?)$/);
+    if (match) return clamp(Number(match[1]));
+    const ch = location.hash.match(/^#chapter-([1-6])$/);
+    return ch ? chapterTime(Number(ch[1]) - 1) : null;
+  };
+
+  // A timestamp shared by a friend takes precedence over the saved position on this device.
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key)) || {}; } catch {}
+  if (Array.from(speed.options).some(o => o.value === saved.rate)) speed.value = saved.rate;
+  const linkTime = queryTime();
+  const resume = Number.isFinite(saved.time) && saved.time > 4 && saved.time < duration - 2;
+  let position = linkTime ?? (resume ? saved.time : 0);
+  let pending = position || null;
+  let current = -1;
+  let passage = -1;
+  let lastSaved = -1;
+  let landing = null;
+  let loadingTimer, feedbackTimer;
+  let scrubbing = false;
+  let session;
+  let playbackRequest = 0;
+  let hasPlayed = false;
+  $('restart').hidden = position < 2;
+  const store = () => {
+    if (!hasPlayed && linkTime !== null) return;
+    lastSaved = position;
+    const time = position >= duration - 1 ? 0 : position;
+    try { localStorage.setItem(key, JSON.stringify({ time, rate: speed.value })); } catch {}
+  };
+  const at = (entries, time) => {
+    let lo = 0, hi = entries.length;
+    while (lo < hi) {
+      const mid = (lo + hi) >> 1;
+      if (Number(entries[mid].dataset.time) <= time + 0.012) lo = mid + 1;
+      else hi = mid;
+    }
+    return Math.max(0, lo - 1);
+  };
+  function mediaTitle() {
+    if (!session || !window.MediaMetadata) return;
+    try {
+      session.metadata = new MediaMetadata({
+        title: title(current), artist: 'Ádám Ficsór', album: 'Awaiting Other Participants',
+        artwork: [{ src: new URL('cover.jpg', location.href).href, sizes: '830x830', type: 'image/jpeg' }]
+      });
+    } catch {}
+  }
+  function draw(t) {
+    position = clamp(t);
+    if (!scrubbing) seek.value = position;
+    const time = stamp(position);
+    $('elapsed').textContent = time;
+    area.style.setProperty('--progress', (100 * position / duration) + '%');
+    const ch = at(chapters, position);
+    if (ch !== current) {
+      if (current >= 0) chapters[current].removeAttribute('aria-current');
+      current = ch;
+      chapters[current].setAttribute('aria-current', 'true');
+      now.textContent = pad(ch + 1) + ' · ' + title(ch);
+      now.href = '#chapter-' + (ch + 1);
+      mediaTitle();
+    }
+    seek.setAttribute('aria-valuetext', time + ' of 1:17:05, ' + title(ch));
+    const cue = at(passages, position);
+    if (cue !== passage) {
+      if (passage >= 0) passages[passage].removeAttribute('aria-current');
+      passage = cue;
+      passages[passage].setAttribute('aria-current', 'true');
+    }
+  }
+
+  // On iOS a start position may need applying again when metadata becomes available.
+  function moveTo(t) {
+    draw(t);
+    pending = position;
+    if (audio.readyState >= 1) {
+      try {
+        landing = { time:position, start:performance.now() };
+        audio.currentTime = position;
+        pending = null;
+      } catch { landing = null; }
+    }
+  }
+  function loading(active) {
+    clearTimeout(loadingTimer);
+    play.classList.remove('loading');
+    if (active) loadingTimer = setTimeout(() => play.classList.toggle('loading', !audio.paused), 340);
+  }
+  function state() {
+    const running = !audio.paused && !audio.ended;
+    play.classList.toggle('running', running);
+    play.title = running ? 'Pause' : position >= duration - 0.1 ? 'Replay' : 'Play';
+    play.setAttribute('aria-label', play.title);
+    if (!running) loading(false);
+    if (session) session.playbackState = running ? 'playing' : 'paused';
+  }
+  function fail() {
+    loading(false);
+    state();
+    $('problem').hidden = false;
+  }
+  function start() {
+    const id = ++playbackRequest;
+    $('problem').hidden = true;
+    $('restart').hidden = true;
+    if (audio.error) { pending = position; audio.load(); }
+    if (position >= duration - 0.1) moveTo(0);
+    audio.playbackRate = Number(speed.value);
+    const promise = audio.play();
+    if (promise) promise.catch(error => {
+      if (id === playbackRequest && error.name !== 'AbortError') fail();
+    });
+  }
+  function pause() { playbackRequest++; audio.pause(); }
+  function toggle() { if (audio.paused) start(); else pause(); }
+  function step(offset) { moveTo(position + offset); }
+  audio.addEventListener('loadedmetadata', () => {
+    if (pending !== null) moveTo(pending);
+    audio.playbackRate = Number(speed.value);
+  });
+  audio.addEventListener('canplay', () => {
+    if (pending !== null) moveTo(pending);
+    loading(false);
+  });
+  audio.addEventListener('play', state);
+  audio.addEventListener('playing', () => {
+    hasPlayed = true;
+    $('problem').hidden = true;
+    loading(false);
+    state();
+  });
+  audio.addEventListener('pause', () => { state(); store(); });
+  audio.addEventListener('waiting', () => loading(true));
+  audio.addEventListener('error', fail);
+  audio.addEventListener('ended', () => { draw(duration); state(); store(); });
+  audio.addEventListener('timeupdate', () => {
+    if (!scrubbing && pending === null && !audio.seeking) {
+      // WebKit can emit a late event at the old position or at zero after a seek.
+      // Keep the selected chapter visible while the new range starts buffering.
+      const clock = audio.currentTime;
+      if (landing) {
+        const delay = (performance.now() - landing.start) / 1000;
+        const offset = clock - landing.time;
+        if (delay < 3 && (offset < -0.012 || offset > delay * audio.playbackRate + 0.1)) return;
+        landing = null;
+      }
+      draw(clock);
+      if (Math.abs(position - lastSaved) > 5) store();
+    }
+  });
+  play.addEventListener('click', toggle);
+  $('back').addEventListener('click', () => step(-15));
+  $('forward').addEventListener('click', () => step(15));
+  $('restart').addEventListener('click', () => {
+    moveTo(0);
+    play.focus({ preventScroll:true });
+    $('restart').hidden = true;
+    store();
+  });
+  speed.addEventListener('change', () => {
+    audio.playbackRate = Number(speed.value);
+    store();
+  });
+  // Only seek once on release, to avoid firing a series of range requests during a drag.
+  seek.addEventListener('input', () => { scrubbing = true; draw(Number(seek.value)); });
+  function finishSeek() {
+    if (!scrubbing) return;
+    scrubbing = false;
+    moveTo(Number(seek.value));
+    store();
+    state();
+  }
+  ['change','blur','pointercancel'].forEach(event => seek.addEventListener(event, finishSeek));
+  seek.addEventListener('keydown', e => {
+    const deltas = { ArrowRight:5, ArrowUp:5, ArrowLeft:-5, ArrowDown:-5, PageUp:60, PageDown:-60 };
+    if (Object.hasOwn(deltas,e.key)) {
+      e.preventDefault(); step(deltas[e.key]);
+    } else if (e.key === 'Home' || e.key === 'End') {
+      e.preventDefault(); moveTo(e.key === 'Home' ? 0 : duration);
+    }
+  });
+  seek.addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse') return;
+    const rect = seek.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    $('hint').hidden = false;
+    $('hint').textContent = stamp(clamp(duration * x / rect.width));
+    $('hint').style.left = Math.min(rect.width - 25,Math.max(25,x)) + 'px';
+  });
+  seek.addEventListener('pointerleave', () => { $('hint').hidden = true; });
+  for (const link of document.querySelectorAll('a[data-time]')) {
+    link.href = '#t=' + link.dataset.time;
+    link.addEventListener('click', event => {
+      if (event.button || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
+      moveTo(Number(link.dataset.time));
+      start();
+    });
+  }
+  // Jumping to the active row should not restart the chapter.
+  now.addEventListener('click', e => {
+    if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    chapters[current].scrollIntoView({block:'center'});
+    chapters[current].focus({preventScroll:true});
+  });
+  window.addEventListener('hashchange', () => {
+    const t = queryTime();
+    if (t !== null) {
+      moveTo(t);
+      if (audio.paused) $('restart').hidden = t < 2;
+      if (location.hash.startsWith('#t=')) $('listen').scrollIntoView({ block:'nearest' });
+    }
+  });
+  window.addEventListener('pagehide', store);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) store(); });
+  $('share').addEventListener('click', async () => {
+    const url = new URL(location.href);
+    const time = position;
+    url.search = '';
+    url.hash = 't=' + Math.round(time * 1000) / 1000;
+    const fallback = $('share-url');
+    try {
+      await navigator.clipboard.writeText(url.href);
+      clearTimeout(feedbackTimer);
+      $('feedback').textContent = 'Link copied · ' + stamp(time);
+      $('feedback').hidden = false;
+      feedbackTimer = setTimeout(() => { $('feedback').hidden = true; }, 2800);
+    } catch {
+      fallback.value = url.href;
+      fallback.hidden = false;
+      fallback.focus();
+      fallback.select();
+    }
+  });
+  $('share-url').addEventListener('blur', () => { $('share-url').hidden = true; });
+  if ('mediaSession' in navigator) {
+    session = navigator.mediaSession;
+    const actions = {
+      play:start, pause, seekbackward: event => step(-(event.seekOffset || 15)),
+      seekforward: event => step(event.seekOffset || 15),
+      seekto: event => moveTo(event.seekTime),
+      previoustrack: () => moveTo(chapterTime(Math.max(0,current - 1))),
+      nexttrack: () => moveTo(chapterTime(Math.min(chapters.length - 1,current + 1)))
+    };
+    for (const [name, fn] of Object.entries(actions)) {
+      try { session.setActionHandler(name,fn); } catch {}
+    }
+  }
+  draw(position);
+  state();
+  audio.hidden = true;
+  $('controls').hidden = false;
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(([entry]) => $('listen').classList.toggle('stuck', !entry.isIntersecting));
+    obs.observe(document.querySelector('.intro'));
+  }
+
+  const pictures = Array.from(document.querySelectorAll('.gallery figure'));
+  const thumbs = Array.from(document.querySelectorAll('.thumbnails button'));
+  let active = 0;
+  function show(index) {
+    active = (index + pictures.length) % pictures.length;
+    pictures.forEach((photo,i) => {
+      photo.hidden = i !== active;
+      thumbs[i].setAttribute('aria-pressed', String(i === active));
+    });
+    $('counter').textContent = (active + 1) + ' / ' + pictures.length;
+  }
+  $('next').addEventListener('click', () => show(active + 1));
+  $('previous').addEventListener('click', () => show(active - 1));
+  thumbs.forEach((button,i) => button.addEventListener('click', () => show(i)));
+  $('photos').addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    show(active + (event.key === 'ArrowRight' ? 1 : -1));
+    if (thumbs.includes(event.target)) thumbs[active].focus();
+  });
+  show(0);
+  $('photos').classList.add('gallery-ready');
+  $('photo-controls').hidden = $('thumbnails').hidden = false;
+})();

@@ -13,6 +13,7 @@ nav span { padding: 0 0.12rem; }
 h2 { font-size: 1rem; line-height: 1.4; margin: 0 0 1rem; text-decoration: underline; text-underline-offset: 0.12em; }
 section + section { margin-top: 1.65rem; }
 p { margin: 0 0 1.05rem; }
+.memoir-title { display: inline-block; max-width: 100%; }
 .section-content, .entries, .writing-list { margin-left: 2.15rem; }
 .entries { margin-top: 0; margin-bottom: 0; }
 .entries > div { margin: 0 0 1.15rem; }

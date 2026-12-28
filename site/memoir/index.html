@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c262a">
+  <title>Awaiting Other Participants — An audio memoir by Ádám Ficsór</title>
+  <meta name="description" content="From Wasabi Wallet to the Longevity World Cup. Listen to Ádám Ficsór’s audio memoir in six chapters, with interviews, live recordings and photographs.">
+  <link rel="canonical" href="https://adamficsor.com/memoir/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adamficsor.com/memoir/">
+  <meta property="og:title" content="Awaiting Other Participants">
+  <meta property="og:description" content="An audio memoir by Ádám Ficsór. From Wasabi Wallet to the Longevity World Cup, told in six chapters and 31 recordings.">
+  <meta property="og:image" content="https://adamficsor.com/memoir/cover.jpg">
+  <meta property="og:image:alt" content="Awaiting Other Participants, an audio memoir by Ádám Ficsór">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@nopara73">
+  <link rel="icon" href="cover.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="memoir.css">
+  <script defer src="player.js"></script>
+</head>
+<body>
+  <a class="skip" href="#listen">Skip to the player</a>
+  <header class="mast">
+    <div class="wrap">
+      <a href="../" class="home"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>Ádám Ficsór</a>
+      <nav aria-label="Memoir"><a href="#chapters">Chapters</a><a href="#photos">Photographs</a><a href="#downloads">Downloads</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <div class="hero wrap">
+        <div class="portrait"><img src="photos/adam.jpg" width="854" height="480" alt="Ádám Ficsór during the Wasabi founders’ interview in 2022" fetchpriority="high"></div>
+        <div class="title">
+          <p class="kicker">An audio memoir <span>·</span> 77 minutes</p>
+          <h1>Awaiting <em>Other</em><br>Participants</h1>
+          <p class="lede">In 2017 I caught myself saying “we” in an interview about my Bitcoin wallet. It was just me. Here’s how I met the others.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="player" id="listen" aria-label="Audio player" tabindex="-1">
+      <div class="wrap">
+        <audio id="recording" controls preload="none" src="audio/awaiting-other-participants.mp3" aria-label="Awaiting Other Participants">
+          <a href="audio/awaiting-other-participants.mp3">Listen to the MP3</a>
+        </audio>
+        <div id="controls" class="controls" hidden>
+          <div class="transport">
+            <button id="play" type="button" aria-label="Play" title="Play">
+              <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path class="play-icon" d="M9 4.8v22.4l19-11.2z"/><path class="pause-icon" d="M6.5 5h6.7v22H6.5zm12.3 0h6.7v22h-6.7z"/></svg>
+            </button>
+            <button type="button" class="jump" id="back" title="Back 15 seconds" aria-label="Back 15 seconds">
+              <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M5.8 9.2A12.4 12.4 0 1 1 3.9 19m1.9-16v6.6h6.6"/></svg><span>15</span>
+            </button>
+            <button type="button" class="jump" id="forward" title="Forward 15 seconds" aria-label="Forward 15 seconds">
+              <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M26.2 9.2A12.4 12.4 0 1 0 28.1 19M26.2 3v6.6h-6.6"/></svg><span>15</span>
+            </button>
+          </div>
+          <div class="position">
+            <div class="track">
+              <a href="#chapter-1" id="now" aria-live="polite">01 · The first person has to wait</a>
+              <span class="clock"><span id="elapsed">0:00</span> <span class="sep">/</span> 1:17:05</span>
+            </div>
+            <div class="wave" id="wave">
+              <div class="played" aria-hidden="true"></div>
+              <input id="seek" type="range" min="0" max="4625.138" step="0.1" value="0" aria-label="Position in memoir" aria-valuetext="0:00 of 1:17:05">
+              <span id="hint" hidden></span>
+            </div>
+          </div>
+          <div class="actions">
+            <button type="button" id="restart" title="Start over" aria-label="Start over" hidden>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5v14M19 5 8 12l11 7z"/></svg>
+            </button>
+            <label class="speed">
+              <select id="speed" title="Playback speed" aria-label="Playback speed">
+                <option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="1.75">1.75×</option><option value="2">2×</option>
+              </select>
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+            </label>
+            <button type="button" id="share" title="Copy link to this moment" aria-label="Copy link to this moment">
+              <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="M10 13.8a4.4 4.4 0 0 0 6.1-.2l4.1-4.1A4.3 4.3 0 0 0 14 3.4l-2.3 2.3M14 10.2a4.4 4.4 0 0 0-6.1.2l-4.1 4.1a4.3 4.3 0 0 0 6.1 6.1l2.3-2.3"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="feedback" id="feedback" role="status" hidden></div>
+        <input id="share-url" readonly aria-label="Link to this moment" hidden>
+        <p id="problem" role="alert" hidden>Playback stopped. Try Play again or <a href="audio/awaiting-other-participants.mp3">open the MP3</a>.</p>
+      </div>
+    </section>
+
+    <div class="wrap paper">
+      <div class="columns">
+        <section id="chapters">
+          <h2>Chapters</h2>
+          <ol class="chapters">
+          <li id="chapter-1">
+            <a href="audio/awaiting-other-participants.mp3#t=0.0" data-time="0.0" class="chapter" aria-label="Play chapter 1, The first person has to wait, at 0:00">
+              <span class="index" aria-hidden="true">01</span>
+              <span class="chapter-copy"><strong>The first person has to wait</strong><span>A programmer in Hungary tries to make a private payment. He needs someone else to show up.</span></span>
+              <span class="timestamp">0:00</span>
+            </a>
+          </li>
+          <li id="chapter-2">
+            <a href="audio/awaiting-other-participants.mp3#t=617.85" data-time="617.85" class="chapter" aria-label="Play chapter 2, A man in Argentina, at 10:17">
+              <span class="index" aria-hidden="true">02</span>
+              <span class="chapter-copy"><strong>A man in Argentina</strong><span>Lucas leaves his computer running at home. My old law teacher asks what I’m working on.</span></span>
+              <span class="timestamp">10:17</span>
+            </a>
+          </li>
+          <li id="chapter-3">
+            <a href="audio/awaiting-other-participants.mp3#t=1773.708" data-time="1773.708" class="chapter" aria-label="Play chapter 3, The freedom to leave, at 29:33">
+              <span class="index" aria-hidden="true">03</span>
+              <span class="chapter-copy"><strong>The freedom to leave</strong><span>A ride through El Salvador, a Monday night reading group and the day Dávid presses the launch button.</span></span>
+              <span class="timestamp">29:33</span>
+            </a>
+          </li>
+          <li id="chapter-4">
+            <a href="audio/awaiting-other-participants.mp3#t=2377.382" data-time="2377.382" class="chapter" aria-label="Play chapter 4, Two answers, fifty minutes apart, at 39:37">
+              <span class="index" aria-hidden="true">04</span>
+              <span class="chapter-copy"><strong>Two answers, fifty minutes apart</strong><span>Doug asks why I left Wasabi. I give him one answer at the start of the interview and another near the end.</span></span>
+              <span class="timestamp">39:37</span>
+            </a>
+          </li>
+          <li id="chapter-5">
+            <a href="audio/awaiting-other-participants.mp3#t=3393.481" data-time="3393.481" class="chapter" aria-label="Play chapter 5, Monday, Wednesday, Friday, at 56:33">
+              <span class="index" aria-hidden="true">05</span>
+              <span class="chapter-copy"><strong>Monday, Wednesday, Friday</strong><span>What would happen if we made aging a competitive sport? A family in Singapore takes the leaderboard seriously.</span></span>
+              <span class="timestamp">56:33</span>
+            </a>
+          </li>
+          <li id="chapter-6">
+            <a href="audio/awaiting-other-participants.mp3#t=4372.239" data-time="4372.239" class="chapter" aria-label="Play chapter 6, What kind of years?, at 1:12:52">
+              <span class="index" aria-hidden="true">06</span>
+              <span class="chapter-copy"><strong>What kind of years?</strong><span>Lucas and I disagree about what five extra years would feel like. I go looking through my old recordings.</span></span>
+              <span class="timestamp">1:12:52</span>
+            </a>
+          </li>
+          </ol>
+        </section>
+        <section class="photos" id="photos" aria-label="Photographs">
+          <div class="gallery-heading">
+            <h2>Photographs</h2>
+            <div id="photo-controls" hidden>
+              <button type="button" id="previous" aria-label="Previous photograph"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+              <span id="counter" aria-hidden="true"></span>
+              <button type="button" id="next" aria-label="Next photograph"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+            </div>
+          </div>
+          <div class="gallery" aria-live="polite" aria-atomic="true">
+          <figure id="photo-1">
+            <div class="frame"><img src="photos/gergely.jpg" alt="Gergely Hajdu in a white shirt, sitting beside a brick wall" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <small>Wasabi Wallet · May 2022</small>
+              <strong>Gergely Hajdu</strong>
+              <p>He taught me corporate law. I kept asking him about Bitcoin. A few years later we started a company together.</p>
+              <a href="audio/awaiting-other-participants.mp3#t=897.008" data-time="897.008" class="photo-link"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4 2v12l10-6z"/></svg> Listen at 14:57</a>
+            </figcaption>
+          </figure>
+          <figure id="photo-2">
+            <div class="frame"><img src="photos/balint.jpg" alt="Bálint Harmat in a Wasabi Wallet polo shirt" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <small>Wasabi Wallet · May 2022</small>
+              <strong>Bálint Harmat</strong>
+              <p>Gergely invited his business partner to join us. Here Bálint answers the last question of our founders’ interview.</p>
+              <a href="audio/awaiting-other-participants.mp3#t=4108.549" data-time="4108.549" class="photo-link"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4 2v12l10-6z"/></svg> Listen at 1:08:28</a>
+            </figcaption>
+          </figure>
+          <figure id="photo-3">
+            <div class="frame"><img src="photos/interview.jpg" alt="Ádám Ficsór laughing during the same interview" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <small>Wasabi Wallet · May 2022</small>
+              <strong>Ádám Ficsór</strong>
+              <p>My turn to explain why I care about privacy while sitting in front of a camera.</p>
+              <a href="audio/awaiting-other-participants.mp3#t=4133.641" data-time="4133.641" class="photo-link"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4 2v12l10-6z"/></svg> Listen at 1:08:53</a>
+            </figcaption>
+          </figure>
+          <figure id="photo-4">
+            <div class="frame"><img src="photos/michael-lustgarten.jpg" alt="Michael Lustgarten holding a barbell overhead by a window" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <small>Longevity World Cup</small>
+              <strong>Michael Lustgarten</strong>
+              <p>Mike introduces himself after the first season of the Longevity World Cup.</p>
+              <a href="audio/awaiting-other-participants.mp3#t=3898.816" data-time="3898.816" class="photo-link"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4 2v12l10-6z"/></svg> Listen at 1:04:58</a>
+            </figcaption>
+          </figure>
+          <figure id="photo-5">
+            <div class="frame"><img src="photos/charlotte-wong.webp" alt="Charlotte Wong gripping a pull-up bar" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <small>Longevity World Cup</small>
+              <strong>Charlotte Wong</strong>
+              <p>Tiat introduces the other competitors in his family, Charlotte and Yan.</p>
+              <a href="audio/awaiting-other-participants.mp3#t=4190.83" data-time="4190.83" class="photo-link"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4 2v12l10-6z"/></svg> Listen at 1:09:50</a>
+            </figcaption>
+          </figure>
+          <figure id="photo-6">
+            <div class="frame pair"><img src="photos/tiat-lim.webp" alt="Tiat Lim flexing in a gym" loading="lazy" decoding="async"><img src="photos/yan-lin.webp" alt="Yan Lin standing at the gym" loading="lazy" decoding="async"></div>
+            <figcaption>
+              <small>Longevity World Cup</small>
+              <strong>Tiat Lim and Yan Lin</strong>
+              <p>Yan has a few ideas about who should be at the top of the leaderboard.</p>
+              <a href="audio/awaiting-other-participants.mp3#t=4221.495" data-time="4221.495" class="photo-link"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4 2v12l10-6z"/></svg> Listen at 1:10:21</a>
+            </figcaption>
+          </figure>
+          </div>
+          <div class="thumbnails" id="thumbnails" hidden>
+            <button type="button" aria-label="Show Gergely Hajdu" aria-controls="photo-1"><img src="photos/gergely.jpg" alt="" loading="lazy"></button>
+            <button type="button" aria-label="Show Bálint Harmat" aria-controls="photo-2"><img src="photos/balint.jpg" alt="" loading="lazy"></button>
+            <button type="button" aria-label="Show Ádám Ficsór" aria-controls="photo-3"><img src="photos/interview.jpg" alt="" loading="lazy"></button>
+            <button type="button" aria-label="Show Michael Lustgarten" aria-controls="photo-4"><img src="photos/michael-lustgarten.jpg" alt="" loading="lazy"></button>
+            <button type="button" aria-label="Show Charlotte Wong" aria-controls="photo-5"><img src="photos/charlotte-wong.webp" alt="" loading="lazy"></button>
+            <button type="button" aria-label="Show Tiat Lim and Yan Lin" aria-controls="photo-6"><img src="photos/yan-lin.webp" alt="" loading="lazy"></button>
+          </div>
+        </section>
+      </div>
+
+      <details class="guide" id="guide">
+        <summary>Listening guide</summary>
+        <p>The narration appears in full. The other entries describe the recordings and identify the speakers. Select any passage to listen from there.</p>
+        <details class="part"><summary>01 &nbsp; The first person has to wait</summary><ol>
+          <li><a href="audio/awaiting-other-participants.mp3#t=0.25" data-time="0.25"><span class="timestamp">0:00</span><span><small>Nov 2017  ·  Andreas M. Antonopoulos in Riga</small>What will we do with this technology?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=13.02" data-time="13.02"><span class="timestamp">0:13</span><span>In November of 2017, Andreas Antonopoulos was in Riga, in Latvia.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=18.644" data-time="18.644"><span class="timestamp">0:18</span><span>Six months earlier, in Hungary, a programmer named Ádám Ficsór had run into a little trouble with the word “we.”</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=25.76" data-time="25.76"><span class="timestamp">0:25</span><span><small>May 2017  ·  Ádám at the Cryptocurrency Virtual Summit</small>“I am alone in HiddenWallet right now.”</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=31.109" data-time="31.109"><span class="timestamp">0:31</span><span><small>May 2017  ·  Cryptocurrency Virtual Summit</small>Would you be open to new contributors?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=38.21" data-time="38.21"><span class="timestamp">0:38</span><span>HiddenWallet grew into Wasabi Wallet. A way to spend bitcoin without telling the world what else you’d bought.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=44.744" data-time="44.744"><span class="timestamp">0:44</span><span>In April of 2026, Ádám was talking with his very first hire, Lucas Ontivero.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=51.36" data-time="51.36"><span class="timestamp">0:51</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>Lucas and Ádám get the units straight</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=69.33" data-time="69.33"><span class="timestamp">1:09</span><span>A month. That April, the figure for just one service was over a billion dollars. Some of the coins went through more than once.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=77.864" data-time="77.864"><span class="timestamp">1:17</span><span>Still, quite a change from the kind of work Ádám was used to.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=82.183" data-time="82.183"><span class="timestamp">1:22</span><span><small>Dec 2020  ·  Ádám on The Unhashed Podcast</small>Six people in a control room</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=103.402" data-time="103.402"><span class="timestamp">1:43</span><span>He already had one customer in mind. Himself. It started with a stranger at a cash machine in Hungary.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=110.126" data-time="110.126"><span class="timestamp">1:50</span><span><small>Feb 2023  ·  Vlad Costea &amp; Ádám</small>The stranger at the cash machine</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=155.121" data-time="155.121"><span class="timestamp">2:35</span><span>Ádám’s wallet had given him one address. He gave that same address to everybody he dealt with.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=161.591" data-time="161.591"><span class="timestamp">2:41</span><span>In October 2008, the paper that introduced Bitcoin devoted a whole section to privacy. Anyone could see the payments. The trick was to keep people from knowing whose they were.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=174.531" data-time="174.531"><span class="timestamp">2:54</span><span><small>Sep 2018  ·  Ádám with Stephan Livera</small>How much money do you have?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=203.186" data-time="203.186"><span class="timestamp">3:23</span><span>In February of 2021, the Russian opposition leader Alexei Navalny was in prison. His supporters could still get money to his movement. They could send bitcoin.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=215.072" data-time="215.072"><span class="timestamp">3:35</span><span>Two reporters at Reuters could see individual payments. One whole bitcoin, the day after his arrest. That June, a Moscow court outlawed the regional network that took the donations.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=227.401" data-time="227.401"><span class="timestamp">3:47</span><span>The payments would stay on the record. The donors’ names were a different matter. But Ádám knew how little it could take to put a face to the address.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=237.032" data-time="237.032"><span class="timestamp">3:57</span><span>Here’s Ádám on The Unhashed Podcast, in December of 2020.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=241.961" data-time="241.961"><span class="timestamp">4:01</span><span><small>Dec 2020  ·  Ádám on The Unhashed Podcast</small>Money and the scale of the revolution</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=263.164" data-time="263.164"><span class="timestamp">4:23</span><span>Back in 2013, a programmer named Greg Maxwell had proposed a way to make that kind of detective work a little harder. He called it CoinJoin.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=274.184" data-time="274.184"><span class="timestamp">4:34</span><span>Two years later, Ádám spent Christmas reading about Bitcoin on Reddit. People were lining up to try it.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=281.289" data-time="281.289"><span class="timestamp">4:41</span><span>Suppose five of us each want to pay somebody. We can put all five payments into a single transaction. You can see the money going in and the money coming out. Good luck figuring out which of us paid whom.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=294.739" data-time="294.739"><span class="timestamp">4:54</span><span>The software that brought these strangers together was called JoinMarket. To use it, you had to know what to type into a command line. Ádám figured he could put a few buttons on it.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=305.809" data-time="305.809"><span class="timestamp">5:05</span><span><small>Feb 2023  ·  Vlad Costea &amp; Ádám</small>The two-week estimate</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=324.208" data-time="324.208"><span class="timestamp">5:24</span><span>The buttons worked. Connecting them to the software underneath was another matter. The two programs spoke different languages.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=331.768" data-time="331.768"><span class="timestamp">5:31</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>The trouble with rewriting it</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=359.739" data-time="359.739"><span class="timestamp">5:59</span><span>He found someone who could teach him.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=362.349" data-time="362.349"><span class="timestamp">6:02</span><span><small>Feb 2026  ·  Matthias Mazur &amp; Ádám</small>An offer of free labor</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=378.084" data-time="378.084"><span class="timestamp">6:18</span><span><small>Feb 2026  ·  Matthias Mazur &amp; Ádám</small>Writing a book to understand it</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=401.239" data-time="401.239"><span class="timestamp">6:41</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>Trying to recruit Nicolas Dorier</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=407.718" data-time="407.718"><span class="timestamp">6:47</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>An obsession with privacy</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=421.464" data-time="421.464"><span class="timestamp">7:01</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>Another project</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=430.389" data-time="430.389"><span class="timestamp">7:10</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>Half a year to read a paper</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=441.056" data-time="441.056"><span class="timestamp">7:21</span><span>By May of 2017, Ádám’s two-week job had taken a year and a half. On his birthday, May the fourteenth, he put out a test version of HiddenWallet.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=452.16" data-time="452.16"><span class="timestamp">7:32</span><span>The headline on his blog called it a TumbleBit wallet. A few lines down, Ádám explained that adding TumbleBit was next on his list.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=460.954" data-time="460.954"><span class="timestamp">7:40</span><span>As the price of moving bitcoin shot up, Ádám did the sums. In July, he put his two options side by side. TumbleBit or CoinJoin.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=471.023" data-time="471.023"><span class="timestamp">7:51</span><span>There was a catch. The version of CoinJoin that could do it quickly and cheaply, for a big crowd, didn’t exist yet.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=479.052" data-time="479.052"><span class="timestamp">7:59</span><span>Somebody would have to build it.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=481.432" data-time="481.432"><span class="timestamp">8:01</span><span>There was already a wallet on Android called Samourai. Years later, Vlad Costea asked Ádám about those early days.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=489.826" data-time="489.826"><span class="timestamp">8:09</span><span><small>Feb 2023  ·  Vlad Costea &amp; Ádám</small>The offer to build it for Samourai</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=521.478" data-time="521.478"><span class="timestamp">8:41</span><span>His design had to cover the whole wallet. What good was a private payment on Monday, if you gave the game away on Tuesday, just by checking your balance?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=531.485" data-time="531.485"><span class="timestamp">8:51</span><span>Ádám called it ZeroLink. He’d written nearly three thousand words before anyone at Samourai touched the draft.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=538.604" data-time="538.604"><span class="timestamp">8:58</span><span>That August, he put both names on it. His own, and William Hill’s, a founder of Samourai. Years later Ádám would say he’d given them too much credit for reviewing his work.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=550.22" data-time="550.22"><span class="timestamp">9:10</span><span>That November, back in that hall in Riga, the same speaker put his finger on a rather awkward problem.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=557.247" data-time="557.247"><span class="timestamp">9:17</span><span><small>Nov 2017  ·  Andreas M. Antonopoulos in Riga</small>What needs fixing before Bitcoin gets too popular?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=577.683" data-time="577.683"><span class="timestamp">9:37</span><span><small>Nov 2017  ·  Andreas M. Antonopoulos in Riga</small>Who can be anonymous on their own?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=583.454" data-time="583.454"><span class="timestamp">9:43</span><span>One of the first people to try the wallet was Max Hillebrand.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=587.594" data-time="587.594"><span class="timestamp">9:47</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>Two out of five</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=611.52" data-time="611.52"><span class="timestamp">10:11</span><span>Six people in a control room were starting to look like quite a crowd.</span></a></li>
+        </ol></details>
+        <details class="part"><summary>02 &nbsp; A man in Argentina</summary><ol>
+          <li><a href="audio/awaiting-other-participants.mp3#t=618.14" data-time="618.14"><span class="timestamp">10:18</span><span>In December of 2017, Ádám and a programmer named Matthew Haywood had a prototype running inside HiddenWallet. To test it, Ádám needed a hundred people, all at once.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=630.827" data-time="630.827"><span class="timestamp">10:30</span><span>More than a hundred turned up. The software kept losing touch with them. The most he got into a single transaction was twenty-six.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=639.15" data-time="639.15"><span class="timestamp">10:39</span><span>He called the test a failure. But in the first paragraph of his report, he thanked the volunteers. The sight of all those people coming to help had moved him to tears.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=650.931" data-time="650.931"><span class="timestamp">10:50</span><span>One of the volunteers was a programmer in Argentina. Lucas Ontivero. For Lucas, there was one thing about money that everyone at home seemed to take for granted.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=661.303" data-time="661.303"><span class="timestamp">11:01</span><span><small>Feb 2021  ·  Lucas Ontivero on inflation</small>Did God decide that Argentinians had to suffer inflation?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=690.877" data-time="690.877"><span class="timestamp">11:30</span><span>Eight years later, Ádám asked Lucas what that test had looked like.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=696.053" data-time="696.053"><span class="timestamp">11:36</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>The computer Lucas left running at home</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=753.168" data-time="753.168"><span class="timestamp">12:33</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>“Wait, wait, wait.” A contest with a million rivals</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=804.578" data-time="804.578"><span class="timestamp">13:24</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>The first employee of a company that didn’t exist</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=828.329" data-time="828.329"><span class="timestamp">13:48</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>Lucas tackles a new way to check the wallet’s balance</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=863.539" data-time="863.539"><span class="timestamp">14:23</span><span>Five years before that conversation, Ádám had described the same moment to Max Hillebrand.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=869.899" data-time="869.899"><span class="timestamp">14:29</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>The day it became “we”</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=883.338" data-time="883.338"><span class="timestamp">14:43</span><span>In 2018, Ádám and two partners set up a company called zkSNACKs.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=889.278" data-time="889.278"><span class="timestamp">14:49</span><span>One of his partners was Gergely Hajdu. Here he is in 2022, remembering how the three of them met.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=897.008" data-time="897.008"><span class="timestamp">14:57</span><span><small>May 2022  ·  Gergely Hajdu</small>A corporate law teacher remembers his student</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=942.017" data-time="942.017"><span class="timestamp">15:42</span><span>The third partner was Bálint Harmat.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=945.692" data-time="945.692"><span class="timestamp">15:45</span><span>Ádám tells the story of that partnership a little differently. It starts at the American border, on his way to a conference at Stanford in 2017.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=955.012" data-time="955.012"><span class="timestamp">15:55</span><span><small>Sep 2018  ·  Ádám with Stephan Livera</small>A question at immigration</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=997.498" data-time="997.498"><span class="timestamp">16:37</span><span><small>Sep 2018  ·  Ádám with Stephan Livera</small>Reasons to put off a release</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1008.805" data-time="1008.805"><span class="timestamp">16:48</span><span>Ádám never did find out whether his work had anything to do with those twelve hours.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1014.505" data-time="1014.505"><span class="timestamp">16:54</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>The advice he got back</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1069.27" data-time="1069.27"><span class="timestamp">17:49</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>What Lucas thought of the name</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1075.96" data-time="1075.96"><span class="timestamp">17:55</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>How the wallet got its name</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1095.439" data-time="1095.439"><span class="timestamp">18:15</span><span><small>Music</small>Anonymized</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1100.987" data-time="1100.987"><span class="timestamp">18:20</span><span>Then came an invitation. In that same April conversation with Ádám, Lucas remembered the summer of 2018.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1108.281" data-time="1108.281"><span class="timestamp">18:28</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>“Lucas, come to Portugal.”</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1124.01" data-time="1124.01"><span class="timestamp">18:44</span><span>In July 2018, Ádám was due on stage in Lisbon. The event was called Building on Bitcoin. He was going to demonstrate the wallet.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1134.0" data-time="1134.0"><span class="timestamp">18:54</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>Dan Walmsley’s holiday</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1169.888" data-time="1169.888"><span class="timestamp">19:29</span><span>Wasabi version one went live on October 31, 2018. Ten years to the day since the Bitcoin paper first appeared.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1183.048" data-time="1183.048"><span class="timestamp">19:43</span><span>It had a little message on the screen while you waited for a transaction to start.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1187.928" data-time="1187.928"><span class="timestamp">19:47</span><span>Awaiting other participants. It’s an odd thing about this particular way of being left alone. You have to get a whole lot of people to agree to do it with you.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1199.438" data-time="1199.438"><span class="timestamp">19:59</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>Everything except the users</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1221.237" data-time="1221.237"><span class="timestamp">20:21</span><span>In 2022, Vlad Costea asked Lucas about the early days of Wasabi.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1228.243" data-time="1228.243"><span class="timestamp">20:28</span><span><small>Jan 2022  ·  Vlad Costea &amp; Lucas Ontivero</small>How many did Lucas dare hope for?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1259.057" data-time="1259.057"><span class="timestamp">20:59</span><span>In February of 2021, Max had a question for Ádám.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1263.673" data-time="1263.673"><span class="timestamp">21:03</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>What were your plans to get more people to use it?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1267.43" data-time="1267.43"><span class="timestamp">21:07</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>Anonymity Loves Company</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1304.17" data-time="1304.17"><span class="timestamp">21:44</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>The larger the crowd, the more you disappear inside it</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1325.408" data-time="1325.408"><span class="timestamp">22:05</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>How do you get more people to show up?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1332.623" data-time="1332.623"><span class="timestamp">22:12</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>The first few users</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1364.905" data-time="1364.905"><span class="timestamp">22:44</span><span>This is Max on the Bitcoin Magazine podcast. He’d figured out a way to get himself a little more privacy.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1371.81" data-time="1371.81"><span class="timestamp">22:51</span><span><small>Oct 2020  ·  Max Hillebrand on Bitcoin Magazine</small>Giving a stranger instructions could help Max, too</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1381.649" data-time="1381.649"><span class="timestamp">23:01</span><span>Back in Hungary, there was someone else Ádám wanted on the team. His old boss, Dávid Molnár. Years before, Ádám had tried to get him to buy bitcoin.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1391.218" data-time="1391.218"><span class="timestamp">23:11</span><span><small>Feb 2021  ·  Dávid Molnár on Bitcoin Rehab</small>The intern and the price of a bitcoin</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1426.059" data-time="1426.059"><span class="timestamp">23:46</span><span><small>Feb 2021  ·  Dávid Molnár on Bitcoin Rehab</small>The former intern offers Dávid a job</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1434.476" data-time="1434.476"><span class="timestamp">23:54</span><span><small>May 2022  ·  Max Hillebrand and Dávid Molnár</small>Dávid starts on release day</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1442.423" data-time="1442.423"><span class="timestamp">24:02</span><span><small>Feb 2021  ·  Dávid Molnár on Bitcoin Rehab</small>Back in Hungary and paid in bitcoin</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1446.236" data-time="1446.236"><span class="timestamp">24:06</span><span>As for the other people on the payroll, even Dávid couldn’t have picked all of them out of a crowd.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1451.806" data-time="1451.806"><span class="timestamp">24:11</span><span><small>Feb 2021  ·  Dávid Molnár on Bitcoin Rehab</small>One colleague was only a nickname</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1488.264" data-time="1488.264"><span class="timestamp">24:48</span><span>Anyone could download the wallet for free. There was still the small matter of paying the people who wrote it.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1494.934" data-time="1494.934"><span class="timestamp">24:54</span><span><small>Feb 2023  ·  Vlad Costea &amp; Ádám</small>Paying salaries out of pocket</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1527.009" data-time="1527.009"><span class="timestamp">25:27</span><span>The company made its money by charging a small fee for putting those joint transactions together.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1533.259" data-time="1533.259"><span class="timestamp">25:33</span><span>Ádám later told a reporter how much the company had earned in fees. Eight bitcoin in May of 2019. Ten in June. Fourteen in July.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1544.619" data-time="1544.619"><span class="timestamp">25:44</span><span>In September of 2020, Vlad Costea and Max Hillebrand got to talking about Ádám. They knew him by his online name, Nopara.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1554.674" data-time="1554.674"><span class="timestamp">25:54</span><span><small>Sep 2020  ·  Vlad Costea &amp; Max Hillebrand</small>What Vlad and Max saw in Ádám</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1603.758" data-time="1603.758"><span class="timestamp">26:43</span><span><small>Sep 2020  ·  Vlad Costea &amp; Max Hillebrand</small>Max on what he could contribute without writing code</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1658.758" data-time="1658.758"><span class="timestamp">27:38</span><span>Ádám had wanted to write software that lots of people would use. He’d got his wish.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1664.518" data-time="1664.518"><span class="timestamp">27:44</span><span><small>Dec 2020  ·  Ádám on The Unhashed Podcast</small>Now he had to talk to them</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1702.042" data-time="1702.042"><span class="timestamp">28:22</span><span>In that conversation in April of 2026, Ádám had another question for Lucas.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1708.322" data-time="1708.322"><span class="timestamp">28:28</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>What it was like to work at zkSNACKs</span></a></li>
+        </ol></details>
+        <details class="part"><summary>03 &nbsp; The freedom to leave</summary><ol>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1774.008" data-time="1774.008"><span class="timestamp">29:34</span><span>There was a time when Ádám had a pretty good working definition of freedom.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1778.243" data-time="1778.243"><span class="timestamp">29:38</span><span><small>Feb 2023  ·  Vlad Costea &amp; Ádám</small>A different country by dinner</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1802.887" data-time="1802.887"><span class="timestamp">30:02</span><span>It’s a lovely arrangement for one person. When Ádám told the story to John Vallis, there were three people to consider. And that was just at home.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1813.077" data-time="1813.077"><span class="timestamp">30:13</span><span><small>Dec 2021  ·  John Vallis &amp; Ádám</small>A change at home</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1844.788" data-time="1844.788"><span class="timestamp">30:44</span><span>Back in February of 2021, Max asked Ádám what he wanted to do next.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1850.879" data-time="1850.879"><span class="timestamp">30:50</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>What to do with this little guy</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1918.218" data-time="1918.218"><span class="timestamp">31:58</span><span>On September 7, 2021, El Salvador became the first country in the world to make Bitcoin legal tender.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1927.869" data-time="1927.869"><span class="timestamp">32:07</span><span>Three months later, Ádám told John Vallis about his trip there.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1932.146" data-time="1932.146"><span class="timestamp">32:12</span><span><small>Dec 2021  ·  John Vallis &amp; Ádám</small>A warning on the plane</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1956.139" data-time="1956.139"><span class="timestamp">32:36</span><span><small>Dec 2021  ·  John Vallis &amp; Ádám</small>Somebody’s watching</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=1997.855" data-time="1997.855"><span class="timestamp">33:17</span><span><small>Dec 2021  ·  John Vallis &amp; Ádám</small>The part he doesn’t like</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2052.909" data-time="2052.909"><span class="timestamp">34:12</span><span>There’s a question people ask about software projects. How many people would have to get hit by a bus before the whole thing was in serious trouble? At Wasabi, for a long time, the answer was one. And Ádám knew the guy.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2066.009" data-time="2066.009"><span class="timestamp">34:26</span><span>In August 2019, he posted a list of things to do. Get the wallet to load faster. Hand over his job as chief technology officer.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2075.409" data-time="2075.409"><span class="timestamp">34:35</span><span>In 2020, Ádám handed the job to Dávid Molnár.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2079.417" data-time="2079.417"><span class="timestamp">34:39</span><span>Here’s Dávid in February of 2021.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2083.151" data-time="2083.151"><span class="timestamp">34:43</span><span><small>Feb 2021  ·  Dávid Molnár on Bitcoin Rehab</small>What the chief technology officer actually does</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2107.841" data-time="2107.841"><span class="timestamp">35:07</span><span>On Monday evenings, the Wasabi Research Club met online to discuss a paper. On April the sixth, 2020, Aviv Milner took them through Ádám’s design for ZeroLink.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2119.206" data-time="2119.206"><span class="timestamp">35:19</span><span><small>Apr 2020  ·  Aviv Milner</small>Privacy is teamwork</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2129.657" data-time="2129.657"><span class="timestamp">35:29</span><span>By December, even one of the men who interviewed Ádám on The Unhashed Podcast had been along.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2135.939" data-time="2135.939"><span class="timestamp">35:35</span><span><small>Dec 2020  ·  The Unhashed Podcast</small>A visitor to the Wasabi Research Club</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2152.084" data-time="2152.084"><span class="timestamp">35:52</span><span>Max was there too. A couple of months later, Ádám reminded him how they’d spent their Mondays.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2158.558" data-time="2158.558"><span class="timestamp">35:58</span><span><small>Feb 2021  ·  Max Hillebrand &amp; Ádám</small>From the Monday reading group to WabiSabi</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2189.679" data-time="2189.679"><span class="timestamp">36:29</span><span>Here’s what that meant if you didn’t have much money. You used to need about a tenth of a bitcoin to take part. Now, if all you had was a hundredth, you could join in too.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2199.836" data-time="2199.836"><span class="timestamp">36:39</span><span>In June 2022, the team held a launch party online for version two of Wasabi. The man with his finger on the button was Dávid.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2210.366" data-time="2210.366"><span class="timestamp">36:50</span><span><small>Jun 2022  ·  Dávid Molnár &amp; the Wasabi team</small>Dávid presses the button</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2268.209" data-time="2268.209"><span class="timestamp">37:48</span><span><small>Jun 2022  ·  Dávid Molnár &amp; the Wasabi team</small>The band they should have hired</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2307.306" data-time="2307.306"><span class="timestamp">38:27</span><span>That same day, June 15, Ádám had an interview booked with Tarusha Mittal. The first question was a formality.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2315.646" data-time="2315.646"><span class="timestamp">38:35</span><span><small>Jun 2022  ·  Tarusha Mittal &amp; Ádám</small>How are you doing today?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2340.323" data-time="2340.323"><span class="timestamp">39:00</span><span>Three days after the launch, enough people had turned up. The payment still wouldn’t go through. Tor, the network that hid their location, was under attack.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2349.937" data-time="2349.937"><span class="timestamp">39:09</span><span>While the attack was going on, the team made it possible to start with fewer people. Two weeks after the launch, they were back up to their original target of a hundred and fifty entries.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2361.758" data-time="2361.758"><span class="timestamp">39:21</span><span>In the two years that followed, the company arranged more than 35,000 CoinJoins with that version of the wallet.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2369.842" data-time="2369.842"><span class="timestamp">39:29</span><span>The strange thing about replacing yourself is that if you do a really good job, you can leave.</span></a></li>
+        </ol></details>
+        <details class="part"><summary>04 &nbsp; Two answers, fifty minutes apart</summary><ol>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2377.712" data-time="2377.712"><span class="timestamp">39:37</span><span>In January 2024, just after leaving Wasabi, Ádám spoke to Douglas Tuman on Monero Talk.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2385.803" data-time="2385.803"><span class="timestamp">39:45</span><span><small>Jan 2024  ·  Douglas Tuman &amp; Ádám</small>What happened?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2449.015" data-time="2449.015"><span class="timestamp">40:49</span><span><small>Jan 2024  ·  Douglas Tuman &amp; Ádám</small>The case for leaving</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2498.731" data-time="2498.731"><span class="timestamp">41:38</span><span>There are two answers to that question in this interview. They come about fifty minutes apart.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2510.07" data-time="2510.07"><span class="timestamp">41:50</span><span>To understand Ádám’s second answer, you have to know a little about two very different fights he’d been in.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2517.33" data-time="2517.33"><span class="timestamp">41:57</span><span>Remember those filters Lucas built in Argentina? They let the wallet check your balance without sending a list of your addresses to a server.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2525.177" data-time="2525.177"><span class="timestamp">42:05</span><span>In the standard setup,</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2526.642" data-time="2526.642"><span class="timestamp">42:06</span><span>Samourai’s phone app sent the company something called an extended public key. It let the company check the balance for you.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2533.765" data-time="2533.765"><span class="timestamp">42:13</span><span>It couldn’t spend a penny of your money. It could follow a whole family of addresses, including ones you hadn’t even used yet. You could avoid that by running your own server.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2543.459" data-time="2543.459"><span class="timestamp">42:23</span><span>By December of 2020, the argument between Ádám and the men at Samourai had turned ugly. On The Unhashed Podcast, one of the hosts tried to explain what it looked like from the outside.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2554.878" data-time="2554.878"><span class="timestamp">42:34</span><span><small>Dec 2020  ·  The Unhashed Podcast</small>Who could independently check the claims?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2576.289" data-time="2576.289"><span class="timestamp">42:56</span><span><small>Dec 2020  ·  Ádám on The Unhashed Podcast</small>The financial history in an extended public key</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2610.868" data-time="2610.868"><span class="timestamp">43:30</span><span>In his own account, years later, Ádám said he’d regretted the way he’d spoken. He’d spent time saving evidence that he’d wanted to spend writing code.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2621.644" data-time="2621.644"><span class="timestamp">43:41</span><span>That argument was about who could see your money. The next one was about what happened when somebody took a look at it and said no.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2630.241" data-time="2630.241"><span class="timestamp">43:50</span><span>Back in Riga in 2017, Andreas Antonopoulos had put it this way.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2635.815" data-time="2635.815"><span class="timestamp">43:55</span><span><small>Nov 2017  ·  Andreas M. Antonopoulos in Riga</small>Anyone, anywhere, anytime</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2657.308" data-time="2657.308"><span class="timestamp">44:17</span><span>Suppose I hand you two twenty dollar bills. Would you take less for one of them because of something its last owner did? The idea that you can spend either one just the same is called fungibility.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2669.862" data-time="2669.862"><span class="timestamp">44:29</span><span>The computer that put the payments together was called the coordinator. The company running it could decide who got in.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2676.624" data-time="2676.624"><span class="timestamp">44:36</span><span>In March 2022, the company announced that it would start turning certain coins away. You could still spend them.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2684.852" data-time="2684.852"><span class="timestamp">44:44</span><span>Here’s Max Hillebrand on Stephan Livera’s podcast, in April of 2022.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2690.58" data-time="2690.58"><span class="timestamp">44:50</span><span><small>Apr 2022  ·  Max Hillebrand &amp; Stephan Livera</small>Max gives a hypothetical case for turning someone away</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2703.482" data-time="2703.482"><span class="timestamp">45:03</span><span>Years later, when Ádám talked about it with Rand Hindi, the word he used was “I.”</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2710.302" data-time="2710.302"><span class="timestamp">45:10</span><span><small>Mar 2026  ·  Ádám with Rand Hindi</small>Who made the decision</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2772.059" data-time="2772.059"><span class="timestamp">46:12</span><span>Here’s Max again.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2773.897" data-time="2773.897"><span class="timestamp">46:13</span><span><small>Apr 2022  ·  Max Hillebrand &amp; Stephan Livera</small>Who gets to say no?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2861.039" data-time="2861.039"><span class="timestamp">47:41</span><span>In August 2023, four months before Ádám left, federal agents in Washington State arrested a software developer named Roman Storm.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2870.809" data-time="2870.809"><span class="timestamp">47:50</span><span>He was one of the founders of Tornado Cash. It was a different privacy service on a different network.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2878.279" data-time="2878.279"><span class="timestamp">47:58</span><span>Now it’s January of 2024. Doug wants to know why the company decided to start turning people away.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2884.944" data-time="2884.944"><span class="timestamp">48:04</span><span><small>Jan 2024  ·  Douglas Tuman &amp; Ádám</small>Back to Doug’s question</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2907.405" data-time="2907.405"><span class="timestamp">48:27</span><span><small>Jan 2024  ·  Douglas Tuman &amp; Ádám</small>Opening the mail</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=2927.278" data-time="2927.278"><span class="timestamp">48:47</span><span><small>Jan 2024  ·  Douglas Tuman &amp; Ádám</small>A change of mind</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3022.506" data-time="3022.506"><span class="timestamp">50:22</span><span><small>Jan 2024  ·  Douglas Tuman &amp; Ádám</small>What he meant by a target</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3136.117" data-time="3136.117"><span class="timestamp">52:16</span><span><small>Jan 2024  ·  Douglas Tuman &amp; Ádám</small>The second answer</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3203.751" data-time="3203.751"><span class="timestamp">53:23</span><span>On April 24, 2024, three months after this conversation, American prosecutors announced the arrest of the two founders of Samourai Wallet.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3214.061" data-time="3214.061"><span class="timestamp">53:34</span><span>The authorities seized the servers, too. In October of 2025, prosecutors told a federal judge what they’d found.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3221.585" data-time="3221.585"><span class="timestamp">53:41</span><span>Samourai had kept the public keys that the phones had sent in.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3225.473" data-time="3225.473"><span class="timestamp">53:45</span><span>The prosecutors said that, with enough work, they could match up the two sides of many of the transactions people tried to make private. The matches alone wouldn’t tell you anybody’s name.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3238.35" data-time="3238.35"><span class="timestamp">53:58</span><span>Eight days after the arrests, on May 2, 2024, the company Ádám had founded with his old law teacher announced a date.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3248.412" data-time="3248.412"><span class="timestamp">54:08</span><span>On the first of June 2024, Ádám’s old company turned off the computer that brought the strangers together.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3256.762" data-time="3256.762"><span class="timestamp">54:16</span><span><small>Music</small>See You Later, Coordinator</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3267.78" data-time="3267.78"><span class="timestamp">54:27</span><span>The wallet went on working. Anyone could run a coordinator. But what was going to happen to the people on the payroll?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3274.835" data-time="3274.835"><span class="timestamp">54:34</span><span>That July, an interviewer caught up with the man who’d signed on as the first employee. Lucas was still there.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3282.445" data-time="3282.445"><span class="timestamp">54:42</span><span><small>Jul 2024  ·  Lucas Ontivero</small>Why Lucas stayed</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3337.221" data-time="3337.221"><span class="timestamp">55:37</span><span>In September 2024, Vlad spoke with a coordinator operator known as Kruw. They were discussing coin control, the option to choose exactly which coins to spend.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3347.867" data-time="3347.867"><span class="timestamp">55:47</span><span><small>Sep 2024  ·  Vlad Costea &amp; Kruw</small>What version two gave up</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3377.154" data-time="3377.154"><span class="timestamp">56:17</span><span>In November of 2026, more than four billion dollars’ worth of bitcoin went through that one service.</span></a></li>
+        </ol></details>
+        <details class="part"><summary>05 &nbsp; Monday, Wednesday, Friday</summary><ol>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3394.037" data-time="3394.037"><span class="timestamp">56:34</span><span>Go back to the beginning of 2024, when Ádám left the company. He had a problem of his own.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3400.527" data-time="3400.527"><span class="timestamp">56:40</span><span>For the first time in eight years, he could spend his time on pretty much anything he wanted.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3406.348" data-time="3406.348"><span class="timestamp">56:46</span><span>A few years earlier, he’d tried a writing exercise. There was a section on his past, one on his present, and one on the future he wanted. When John Vallis asked what had come of all that writing, Ádám gave him his schedule.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3421.808" data-time="3421.808"><span class="timestamp">57:01</span><span><small>Dec 2021  ·  John Vallis &amp; Ádám</small>Fifteen minutes a week</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3440.342" data-time="3440.342"><span class="timestamp">57:20</span><span>That was fine for Monday, Wednesday and Friday. It left him quite a bit of time on his hands. There was an old suggestion from a friend back in Hungary.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3454.324" data-time="3454.324"><span class="timestamp">57:34</span><span><small>Aug 2026  ·  Ádám with Brad Williams</small>How long can scientists keep a mouse alive?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3519.599" data-time="3519.599"><span class="timestamp">58:39</span><span>There was another reason for picking a line of work where looking after yourself was part of the job.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3525.589" data-time="3525.589"><span class="timestamp">58:45</span><span>Two years after he left Wasabi, Ádám explained how the job had followed him home.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3531.092" data-time="3531.092"><span class="timestamp">58:51</span><span><small>Feb 2026  ·  Matthias Mazur &amp; Ádám</small>What reached his family</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3591.092" data-time="3591.092"><span class="timestamp">59:51</span><span><small>Feb 2026  ·  Matthias Mazur &amp; Ádám</small>The wallet without the company</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3602.783" data-time="3602.783"><span class="timestamp">1:00:02</span><span><small>Feb 2026  ·  Matthias Mazur &amp; Ádám</small>A change of profession</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3627.061" data-time="3627.061"><span class="timestamp">1:00:27</span><span>By November 2026, Kyle Hulbert had a question about Ádám’s new competition.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3634.463" data-time="3634.463"><span class="timestamp">1:00:34</span><span><small>Nov 2026  ·  Kyle Hulbert &amp; Ádám</small>Something bigger than money</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3705.281" data-time="3705.281"><span class="timestamp">1:01:45</span><span><small>Nov 2026  ·  Kyle Hulbert &amp; Ádám</small>Where would you even start?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3736.686" data-time="3736.686"><span class="timestamp">1:02:16</span><span>In New Zealand, scientists had been following a thousand people from the same small city since childhood. By 2022, they’d found a way to estimate how fast people were aging from a single blood sample.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3750.534" data-time="3750.534"><span class="timestamp">1:02:30</span><span>In 2023, a group of people began competing to see who could get the lowest score on that test.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3757.594" data-time="3757.594"><span class="timestamp">1:02:37</span><span><small>Apr 2026  ·  Zach Dancel &amp; Ádám</small>An excuse to call a stranger</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3780.618" data-time="3780.618"><span class="timestamp">1:03:00</span><span><small>Nov 2026  ·  Kyle Hulbert &amp; Ádám</small>The Longevity World Cup</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3804.532" data-time="3804.532"><span class="timestamp">1:03:24</span><span>When Ádám was a boy, he wanted to play football alongside David Beckham. There was a more immediate problem. He needed somebody to play with that afternoon.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3815.874" data-time="3815.874"><span class="timestamp">1:03:35</span><span>So he’d go round the neighborhood knocking on doors. They’d play it until dark. The grownups had a name for Ádám and his friends. It meant, the ones who live on the football field.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3828.778" data-time="3828.778"><span class="timestamp">1:03:48</span><span>In March of 2024, Ádám wondered how much of the money and talent that went into sport could be put to work on aging.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3836.942" data-time="3836.942"><span class="timestamp">1:03:56</span><span>In January of 2025, they started testing a website.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3841.601" data-time="3841.601"><span class="timestamp">1:04:01</span><span>The first season ended in January of 2026. In March, Ádám got the three medalists together.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3848.639" data-time="3848.639"><span class="timestamp">1:04:08</span><span><small>Mar 2026  ·  Ádám and the first season’s medalists</small>Third, second and first</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3861.115" data-time="3861.115"><span class="timestamp">1:04:21</span><span>The numbers were estimates, worked out from blood tests.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3864.69" data-time="3864.69"><span class="timestamp">1:04:24</span><span><small>Mar 2026  ·  Wen Z and Ádám</small>Wen’s score and his actual age</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3898.816" data-time="3898.816"><span class="timestamp">1:04:58</span><span><small>Mar 2026  ·  Michael Lustgarten and Ádám</small>Who are you, Mike?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3917.769" data-time="3917.769"><span class="timestamp">1:05:17</span><span>His score put him twenty-two years below his actual age.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3922.084" data-time="3922.084"><span class="timestamp">1:05:22</span><span>That was the result of a calculation. How many extra birthdays he was going to get was still very much an open question.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3930.484" data-time="3930.484"><span class="timestamp">1:05:30</span><span>When the second season began in February, Ádám kept the old scoreboard. But for the new professional league, he changed the formula. That’s why you’ll hear two scores.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3941.065" data-time="3941.065"><span class="timestamp">1:05:41</span><span>In May 2026, Ádám interviewed the new leader.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3946.407" data-time="3946.407"><span class="timestamp">1:05:46</span><span><small>May 2026  ·  Ádám &amp; Siim Land</small>The healthiest man alive?</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3988.567" data-time="3988.567"><span class="timestamp">1:06:28</span><span>Later in the interview, the two men traded places.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=3992.787" data-time="3992.787"><span class="timestamp">1:06:32</span><span><small>May 2026  ·  Ádám &amp; Siim Land</small>Ádám enters Siim’s challenge</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4045.335" data-time="4045.335"><span class="timestamp">1:07:25</span><span>Here’s Ádám in 2026 with Zach Dancel.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4050.784" data-time="4050.784"><span class="timestamp">1:07:30</span><span><small>Apr 2026  ·  Zach Dancel &amp; Ádám</small>What changed for Ádám</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4069.584" data-time="4069.584"><span class="timestamp">1:07:49</span><span>There was one rule about entering Ádám’s new competition that might have surprised the people who used his wallet.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4077.164" data-time="4077.164"><span class="timestamp">1:07:57</span><span><small>Aug 2026  ·  Ádám on Over 40 Fitness Hacks</small>Everybody can look</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4098.732" data-time="4098.732"><span class="timestamp">1:08:18</span><span>In May of 2022, Wasabi put out an interview with its founders. This was the last question, and the first to answer was Bálint Harmat.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4108.549" data-time="4108.549"><span class="timestamp">1:08:28</span><span><small>May 2022  ·  Bálint Harmat</small>What Bálint chose to keep private</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4131.741" data-time="4131.741"><span class="timestamp">1:08:51</span><span>And then it was Ádám’s turn.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4133.641" data-time="4133.641"><span class="timestamp">1:08:53</span><span><small>May 2022  ·  Ádám Ficsór</small>The camera and the choice</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4171.007" data-time="4171.007"><span class="timestamp">1:09:31</span><span>This time, people were volunteering to put their names on the list.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4180.84" data-time="4180.84"><span class="timestamp">1:09:40</span><span>In July of 2026, Siim invited some of his competitors onto his own show. Three of them belonged to the same family in Singapore.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4190.83" data-time="4190.83"><span class="timestamp">1:09:50</span><span><small>Jul 2026  ·  Tiat, Charlotte &amp; Yan</small>Tiat introduces Charlotte and Yan</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4221.495" data-time="4221.495"><span class="timestamp">1:10:21</span><span><small>Jul 2026  ·  Yan with Siim Land</small>Yan has plans for the leaderboard</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4269.729" data-time="4269.729"><span class="timestamp">1:11:09</span><span>In February of 2026, Ádám asked a software developer in New Zealand, Klaus Townsend, where he stood in the competition.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4279.199" data-time="4279.199"><span class="timestamp">1:11:19</span><span><small>Feb 2026  ·  Klaus Townsend with Ádám</small>A congratulatory email and an offer to help</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4306.871" data-time="4306.871"><span class="timestamp">1:11:46</span><span>Nine months later, on Longevity Unlocked, Ádám told Kyle Hulbert what had come of that offer.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4313.204" data-time="4313.204"><span class="timestamp">1:11:53</span><span><small>Nov 2026  ·  Kyle Hulbert &amp; Ádám</small>Klaus finds a job for himself</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4332.346" data-time="4332.346"><span class="timestamp">1:12:12</span><span>In August 2026, Ádám was on a fitness show hosted by Brad Williams. Brad had an idea for getting everybody together.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4341.426" data-time="4341.426"><span class="timestamp">1:12:21</span><span><small>Aug 2026  ·  Brad Williams &amp; Ádám</small>The first game night</span></a></li>
+        </ol></details>
+        <details class="part"><summary>06 &nbsp; What kind of years?</summary><ol>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4372.589" data-time="4372.589"><span class="timestamp">1:12:52</span><span>Back to April 2026 and the conversation with Lucas.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4377.754" data-time="4377.754"><span class="timestamp">1:12:57</span><span>Nearly an hour into their conversation, Lucas came up with a problem for Ádám’s new project.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4385.11" data-time="4385.11"><span class="timestamp">1:13:05</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>“Sorry, in what context?”</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4410.806" data-time="4410.806"><span class="timestamp">1:13:30</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>The shortest five years of your life</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4475.19" data-time="4475.19"><span class="timestamp">1:14:35</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>Lucas isn’t convinced</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4503.174" data-time="4503.174"><span class="timestamp">1:15:03</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>Novelty, routine and the longevity paradox</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4588.083" data-time="4588.083"><span class="timestamp">1:16:28</span><span><small>Apr 2026  ·  Ádám &amp; Lucas Ontivero</small>“It was really nice to receive an email from you.”</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4598.578" data-time="4598.578"><span class="timestamp">1:16:38</span><span>In December 2026, Ádám went through his old Wasabi archives and made a video. At the top of the description, he put the message from the wallet. Awaiting other participants.</span></a></li>
+          <li><a href="audio/awaiting-other-participants.mp3#t=4612.998" data-time="4612.998"><span class="timestamp">1:16:52</span><span>He explained that it meant waiting for enough people to start a transaction. Then he wrote, “Watching this now, I just miss the people.”</span></a></li>
+        </ol></details>
+      </details>
+
+      <section class="downloads" id="downloads">
+        <img src="cover.jpg" alt="Cover of Awaiting Other Participants" width="830" height="830" loading="lazy">
+        <div class="download-content">
+          <h2>Listen offline</h2>
+          <p>Both downloads include all six chapters and the cover.</p>
+          <div class="files">
+            <a download href="audio/awaiting-other-participants.mp3"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>MP3 <span>56 MB</span></a>
+            <a download href="audio/awaiting-other-participants.m4b"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>M4B <span>59 MB</span></a>
+          </div>
+          <p class="format">MP3 works in most players. Choose M4B for an audiobook app.</p>
+        </div>
+      </section>
+
+      <details class="guide credits" id="credits">
+        <summary>Voices, photographs and music</summary>
+        <p><cite>Awaiting Other Participants</cite> is an audio memoir by Ádám Ficsór, assembled from 31 recordings. The people in the interviews, talks and live events speak in their own voices. An AI-generated narrator connects the recordings and reads my closing words.</p>
+        <h3>Recordings</h3>
+        <p>With Lucas Ontivero, Dávid Molnár, Max Hillebrand, Gergely Hajdu, Bálint Harmat, Vlad Costea, Stephan Livera, Aviv Milner, Douglas Tuman, Siim Land, Klaus Townsend and many others. The listening guide identifies the speakers and programs throughout the memoir.</p>
+        <p>Andreas M. Antonopoulos, <a href="https://aantonop.com/worse-than-useless/"><cite>Worse Than Useless: Financial Surveillance</cite></a>, Baltic Honeybadger, Riga, 25 November 2017. Excerpts shortened, equalized, levelled and mixed with music under <a href="https://creativecommons.org/licenses/by/3.0/" rel="license">CC BY 3.0</a>.</p>
+        <h3>Photographs</h3>
+        <p>Images of the three founders come from Wasabi Wallet’s <cite>Interview with the Founders</cite>, published on 17 May 2022. The athlete photographs come from the <a href="https://longevityworldcup.com/media">Longevity World Cup press kit</a>.</p>
+        <h3>Music</h3>
+        <p>Excerpts from <cite>Anonymized</cite>, <cite>Wasabi Song V1</cite>, <cite>See You Later, Coordinator</cite> and <cite>Pump It Up</cite>. Four original instrumental pieces were made with Sound for this memoir.</p>
+      </details>
+    </div>
+  </main>
+  <footer class="wrap">
+    <a href="../">Ádám Ficsór</a>
+    <a href="#listen">Back to the player ↑</a>
+  </footer>
+</body>
+</html>
