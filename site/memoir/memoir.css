@@ -156,7 +156,10 @@ summary {cursor:pointer;line-height:1.25;list-style:none;display:flex;align-item
 summary::-webkit-details-marker {display:none}
 summary::after {content:"+";font:26px/1 Arial,sans-serif;color:var(--rust)}
 details[open]>summary::after {content:"−"}
-.guide>summary {font:normal 28px var(--serif);letter-spacing:-.02em;padding-block:24px}
+.guide>summary,.guide.records {font:normal 28px var(--serif);letter-spacing:-.02em;padding-block:24px}
+.guide.records {display:flex;align-items:center;justify-content:space-between;text-decoration:none;gap:.75rem}
+.guide.records span {font:22px/1 Arial,sans-serif;color:var(--rust)}
+.guide.records:hover {color:var(--rust)}
 .guide[open] {padding-bottom:28px}
 .guide p {color:var(--sub);max-width:74ch;margin:0 0 1em}
 .guide h3 {margin:1.1em 0 .4em;font-size:23px}
@@ -250,7 +253,7 @@ footer a:first-child {font:21px var(--serif)}
   .files {clear:both;gap:7px}.files a {gap:6px;font-size:15px;flex:1;justify-content:center;white-space:nowrap}
   .files svg {width:17px}.files a span {font-size:12px}
   .downloads .format {font-size:13px}
-  .guide>summary {font-size:24px}
+  .guide>summary,.guide.records {font-size:24px}
   .part li a {grid-template-columns:53px 1fr;gap:8px;font-size:18px}
   .part .timestamp,.part small {font-size:12px}
   .part summary {font-size:15px}
