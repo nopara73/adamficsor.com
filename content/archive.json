@@ -15,7 +15,7 @@
       "id": "wjDUJeo4Nu8",
       "date": "2017-11-21",
       "date_basis": "Upload, UTC",
-      "title": "Trustless Bitcoin Mixing With ZeroLink",
+      "title": "CoinJoin with ZeroLink",
       "recording": "https://www.youtube.com/watch?v=wjDUJeo4Nu8",
       "slides": null,
       "display_note": "Demonstration."
@@ -372,8 +372,8 @@
       "research_id": "wcn-large-amounts",
       "date": "2019-01-16",
       "date_basis": "Live broadcast, UTC",
-      "title": "Mixing Large Amounts with Wasabi Wallet with Nopara & Lucas",
-      "display_title": "Mixing large amounts with Wasabi Wallet",
+      "title": "CoinJoin for large amounts in Wasabi Wallet with nopara73 and Lucas Ontivero",
+      "display_title": "CoinJoin for large amounts in Wasabi Wallet",
       "publisher": "World Crypto Network",
       "url": "https://www.youtube.com/watch?v=3Ezru07J674",
       "source": "https://www.youtube.com/watch?v=3Ezru07J674",
@@ -385,7 +385,7 @@
         "Lucas Ontivero"
       ],
       "evidence": {
-        "summary": "The publisher names Nopara and Lucas as the guests of Max Hillebrand’s discussion about mixing larger amounts with Wasabi.",
+        "summary": "The publisher identifies nopara73 and Lucas Ontivero as Max Hillebrand’s guests for a discussion of large CoinJoin transactions in Wasabi Wallet.",
         "urls": [
           "https://www.youtube.com/watch?v=3Ezru07J674"
         ],
@@ -1537,8 +1537,8 @@
     {
       "date": "2018-08-20",
       "date_label": "20 August 2018",
-      "title": "Traditional Bitcoin Mixers",
-      "url": "https://nopara73.medium.com/traditional-bitcoin-mixers-6a092e59d8c2",
+      "title": "The risks of custodial Bitcoin privacy services",
+      "url": "https://medium.com/p/6a092e59d8c2",
       "category": "bitcoin",
       "description": ""
     },
@@ -1586,7 +1586,7 @@
       "date_label": "5 December 2017",
       "title": "JoinMarket vs ZeroLink",
       "url": "https://nopara73.medium.com/joinmarket-vs-zerolink-972f0ce5eb3c",
-      "description": "How long do you have to wait for other people to mix with you? What changes if you pay them to keep their wallets online?",
+      "description": "How long does it take to find enough people for a CoinJoin? What changes if you pay them to keep their wallets online?",
       "category": "bitcoin"
     },
     {

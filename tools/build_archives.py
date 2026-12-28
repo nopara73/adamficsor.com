@@ -1,8 +1,10 @@
 """Render the recording and writing archives as dependency-free HTML."""
 import json
+import re
 from datetime import date
-from html import escape
+from html import escape, unescape
 from pathlib import Path
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "content" / "archive.json").read_text(encoding="utf-8"))
@@ -244,8 +246,25 @@ pages = {
     'podcast.html': ('Podcasts and conversations', 'Podcasts and conversations with Ádám Ficsór: Immortal Combat, Pursuit of Value, Bitcoin privacy conversations, and Block Digest.', podcast_body),
     'writing.html': ('Writing', 'Writing by Ádám Ficsór on Bitcoin privacy, longevity, games, and his past software work.', writing_body),
 }
-for filename, args in pages.items():
-    (ROOT / 'site' / filename).write_text(page(filename, *args), encoding='utf-8', newline='\n')
+
+# Apply the same editorial rule to hand-written pages, generated pages and links.
+def check_terminology(path, text):
+    for number, line in enumerate(text.splitlines(), 1):
+        if re.search(r"\bmix(?:ed|es|ing|ers?)?\b", unquote(unescape(line)), re.IGNORECASE):
+            raise SystemExit(f"{path}:{number}: use CoinJoin or a precise description here.")
+
+
+site = ROOT / "site"
+rendered = {site / name: page(name, *args) for name, args in pages.items()}
+for path in (ROOT / "content").glob("*.json"):
+    check_terminology(path.relative_to(ROOT), path.read_text(encoding="utf-8"))
+for path in site.rglob("*"):
+    if path not in rendered and path.suffix.lower() in {".html", ".js", ".json", ".svg", ".xml", ".txt", ".csv"}:
+        check_terminology(path.relative_to(ROOT), path.read_text(encoding="utf-8"))
+for path, text in rendered.items():
+    check_terminology(path.relative_to(ROOT), text)
+for path, text in rendered.items():
+    path.write_text(text, encoding="utf-8", newline="\n")
 print(f'Rendered {len(pages)} archives: {len(DATA["talks"])} talks, {len(DATA["guest_interviews"])} guest interviews, '
       f'{len(DATA.get("written_interviews", []))} written interviews, {len(DATA.get("reported_interviews", []))} reported contributions, '
       f'{len(DATA["selected_hosted_episodes"])} hosted conversations, {len(DATA["writings"])} writings.')

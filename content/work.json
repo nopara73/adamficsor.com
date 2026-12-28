@@ -150,7 +150,7 @@
           "id": "zerolink",
           "title": "ZeroLink: The Bitcoin Fungibility Framework",
           "url": "https://github.com/nopara73/ZeroLink",
-          "description": "I created ZeroLink in 2017. Matthew Haywood and I built the first prototype in HiddenWallet. The framework covers both the mixing protocol used in the original Wasabi Wallet and what the wallet does before and after a mix. Spending the wrong coins together can undo the privacy you just gained.",
+          "description": "I created ZeroLink in 2017. Matthew Haywood and I built the first prototype in HiddenWallet. The framework describes the original Wasabi Wallet’s CoinJoin protocol and how the wallet handles coins before and after a CoinJoin. Spending the wrong coins together can undo the privacy you just gained.",
           "links": [
             {
               "url": "https://github.com/nopara73/ZeroLink/commit/0b57d6fe7c82a71594b7b4d03f90491867f346e4",
@@ -261,7 +261,7 @@
           "id": "dumplings",
           "title": "Dumplings and CoinJoin analysis",
           "url": "https://github.com/nopara73/Dumplings",
-          "description": "I built Dumplings in 2020 to study CoinJoin activity on the blockchain: new coins, repeat mixes, change, and coins later spent together. It continued my earlier comparisons of Wasabi and Whirlpool. Researchers later used and evaluated these methods in a study of CoinJoin adoption and privacy.",
+          "description": "I built Dumplings in 2020 to study CoinJoin activity on the blockchain. It tracks which coins enter a CoinJoin for the first time, which return for another round, and how people spend their outputs and change. It continued my earlier comparisons of Wasabi and Whirlpool. Researchers later used and evaluated these methods in a study of CoinJoin adoption and privacy.",
           "links": [
             {
               "url": "https://github.com/nopara73/WasabiCjEfficiency",
@@ -286,7 +286,7 @@
           "id": "wabisabi-volume",
           "title": "A month of WabiSabi",
           "url": "https://wabisator.com/",
-          "description": "How much is WabiSabi still used? In November 2026, one independent coordinator, Kruw, handled 2,613 CoinJoins. The inputs totaled 65,167 BTC, about $4.25 billion at daily closing prices. Several wallets use this coordinator. If you mix the same bitcoin twice, it counts twice.",
+          "description": "How much is WabiSabi still used? In November 2026, one independent coordinator, Kruw, handled 2,613 CoinJoins. The inputs totaled 65,167 BTC, about $4.25 billion at daily closing prices. The total covers several wallets and counts the same bitcoin each time it appears as an input in a CoinJoin.",
           "links": [
             {
               "url": "https://kruw.io/",
@@ -309,7 +309,7 @@
               "label": "Kruw in the memoir (55:37)"
             }
           ],
-          "inspected": "For each UTC day in November 2026, multiplied Wabisator’s Kruw input volume by the Coinbase Exchange BTC-USD closing price, then summed the daily values before rounding. Includes repeat mixes and all compatible clients. The CSV rounds each daily dollar figure to cents."
+          "inspected": "For each UTC day in November 2026, multiplied Wabisator’s Kruw input volume by the Coinbase Exchange BTC-USD closing price, then summed the daily values before rounding. The total includes repeated participation in CoinJoin transactions across all compatible clients. The CSV rounds each daily dollar figure to cents."
         },
         {
           "id": "sake",
@@ -330,7 +330,7 @@
               "label": "Privacy guarantees and amount decomposition"
             }
           ],
-          "inspected": "Sake denomination, mixer, analyzer and results code; first and later author history; earlier AmountOrganization branch; launch-log comparison. Sake has substantive work despite low stars. Do not claim exclusive authorship of team algorithms."
+          "inspected": "Reviewed Sake’s denomination selection, CoinJoin simulation, analysis and results code, early and later author history, the AmountOrganization branch and launch logs. Sake has substantive work despite low stars. Do not claim exclusive authorship of team algorithms."
         },
         {
           "id": "coinshuffle-review",
@@ -342,7 +342,7 @@
         },
         {
           "id": "sharelock",
-          "title": "ShareLock: Mixing for Cryptocurrencies from Multiparty ECDSA",
+          "title": "ShareLock",
           "url": "https://eprint.iacr.org/2019/563",
           "description": "Omer Shlomovits and István András Seres acknowledge discussions with me in their 2019 paper.",
           "links": [
