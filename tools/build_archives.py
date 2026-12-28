@@ -247,9 +247,11 @@ pages = {
     'writing.html': ('Writing', 'Writing by Ádám Ficsór on Bitcoin privacy, longevity, games, and his past software work.', writing_body),
 }
 
-# Medium's original article slug is allowed only in the link destination.
+# Preserve the original publishers' slugs only in their exact link destinations.
 MEDIUM_ARTICLE_URL = "https://nopara73.medium.com/traditional-bitcoin-mixers-6a092e59d8c2"
+DOJ_APRIL_2024_URL = "https://www.justice.gov/usao-sdny/pr/founders-and-ceo-cryptocurrency-mixing-service-arrested-and-charged-money-laundering"
 LINK_EXCEPTIONS = {
+    Path("site/memoir/read/index.html"): f'<a href="{DOJ_APRIL_2024_URL}">',
     Path("content/archive.json"): f'"url": "{MEDIUM_ARTICLE_URL}"',
     Path("site/writing.html"): f'<a href="{MEDIUM_ARTICLE_URL}">',
 }
