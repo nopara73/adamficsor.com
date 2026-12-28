@@ -21,7 +21,7 @@
           "id": "lwc",
           "title": "Longevity World Cup",
           "url": "https://longevityworldcup.com/",
-          "description": "I created and host this competition, where participants compete to lower their biological-age estimates from blood tests. I started building it in 2024 and launched it on 16 September 2025, after a public beta.",
+          "description": "As a kid I’d knock on doors until I had enough people for a game of football. Years later I wanted to see what would happen if we made longevity a sport. I created and host the Longevity World Cup, where we compete to lower our biological age as estimated from blood tests. I started building it in 2024 and launched it on 16 September 2025 after a public beta.",
           "links": [
             {
               "url": "https://github.com/nopara73/LongevityWorldCup",
@@ -29,14 +29,18 @@
             },
             {
               "url": "https://nopara73.medium.com/longevity-world-cup-launch-9ac5de9991df",
-              "label": "Launch essay"
+              "label": "How it started"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=ylMQ4yLfEkc",
+              "label": "Meet the first season’s medalists"
             },
             {
               "url": "https://nopara73.medium.com/longevity-world-cup-season-2-the-game-evolves-dcdf6b56f6ea",
               "label": "Season 2"
             }
           ],
-          "inspected": "First-person About and history, source history, launch and beta essays, live competition."
+          "inspected": "First-person About and history, source history, launch and beta essays, live competition. Childhood football story in the launch essay. First season medalists in the 17 March 2026 panel."
         },
         {
           "id": "immortal-combat",
@@ -61,11 +65,15 @@
           "id": "wasabi",
           "title": "Wasabi Wallet",
           "url": "https://wasabiwallet.io/",
-          "description": "I created this Bitcoin privacy wallet and led its early development. It grew out of HiddenWallet, combining CoinJoin, Tor, and ways to find transactions without sharing the wallet’s addresses with a server. Wasabi 1.0 launched on 31 October 2018; Wasabi 2.0 followed in June 2022 with the WabiSabi protocol.",
+          "description": "I created this Bitcoin privacy wallet and led its early development. It grew out of HiddenWallet, combining CoinJoin, Tor, and ways to find transactions without sharing the wallet’s addresses with a server. Wasabi 1.0 launched on 31 October 2018. Wasabi 2.0 followed in June 2022 with the WabiSabi protocol.",
           "links": [
             {
               "url": "https://github.com/WalletWasabi/WalletWasabi/releases/tag/v1.0",
               "label": "Version 1.0"
+            },
+            {
+              "url": "https://nopara73.medium.com/wasabi-1-stable-f8bc5e48289f",
+              "label": "Launch announcement"
             },
             {
               "url": "https://github.com/WalletWasabi/WalletWasabi",
@@ -82,11 +90,15 @@
           "id": "zksnacks",
           "title": "zkSNACKs",
           "url": null,
-          "description": "I co-founded zkSNACKs with Bálint Harmat and Gergely Hajdu in 2018 to develop Wasabi. I built the technical team and served as its early CTO, handing over that role in 2020 to focus on research. By the time I left in December 2023, the company had grown to 30 full-time contributors.",
+          "description": "I co-founded zkSNACKs with Bálint Harmat and Gergely Hajdu in 2018 to develop Wasabi. Lucas Ontivero was our first employee. I built the technical team and handed the CTO role to Dávid Molnár in 2020 to focus on research. By the time I left in December 2023, the company had grown to 30 full-time contributors.",
           "links": [
             {
               "url": "https://diyhpl.us/wiki/transcripts/building-on-bitcoin/2018/anonymous-bitcoin/",
               "label": "2018 talk"
+            },
+            {
+              "url": "memoir/#t=804.578",
+              "label": "Lucas on joining us (13:24)"
             },
             {
               "url": "https://github.com/zkSNACKs/zIPs/issues/68",
@@ -97,7 +109,28 @@
               "label": "Setting Sail from Wasabi"
             }
           ],
-          "inspected": "Read the 2018 talk, leadership-handover issue and December 2023 farewell; Forbes confirms co-founder and research-leader roles."
+          "inspected": "Read the 2018 talk, leadership-handover issue and December 2023 farewell; Forbes confirms co-founder and research-leader roles. Lucas Ontivero on joining the company in the 22 April 2026 conversation. Founders interview, May 2022."
+        },
+        {
+          "id": "wasabi-team",
+          "title": "The people behind Wasabi",
+          "url": "memoir/#photos",
+          "description": "Dávid Molnár was my boss when I was an intern. A few years later I called him to offer him a job. He tells his side of the story on Bitcoin Rehab. Max Hillebrand remembers finding bugs in the wallet, and Lucas Ontivero explains why he stayed after zkSNACKs shut down its coordinator.",
+          "links": [
+            {
+              "url": "https://open.spotify.com/episode/6X7aZZ0QOFnahL6zSu0Qys",
+              "label": "Dávid on switching roles"
+            },
+            {
+              "url": "https://bitcoin-takeover.com/s6-e6-max-hillebrand-on-bitcoin-privacy-advocacy-wasabi-wallet/",
+              "label": "Max on testing Wasabi"
+            },
+            {
+              "url": "https://bitcoin-takeover.com/s15-e45-lucas-ontivero-turbolay-wasabi-future/",
+              "label": "Lucas and Turbolay on keeping Wasabi running"
+            }
+          ],
+          "inspected": "Guest accounts on Bitcoin Rehab (27 February 2021) and Bitcoin Takeover S6 E6 (4 September 2020) and S15 E45 (6 July 2024). The hosts are Bitcoin Rehab and Vlad Costea. The site title links to the memoir photographs."
         }
       ],
       "after": {
@@ -117,7 +150,7 @@
           "id": "zerolink",
           "title": "ZeroLink: The Bitcoin Fungibility Framework",
           "url": "https://github.com/nopara73/ZeroLink",
-          "description": "I created ZeroLink in 2017. It describes the mixing protocol used in the original Wasabi Wallet and the wallet rules around it: coin selection, fees, and how coins are handled before and after a mix. Those rules help prevent later transactions from undoing the privacy gained by mixing.",
+          "description": "I created ZeroLink in 2017. Matthew Haywood and I built the first prototype in HiddenWallet. The framework covers both the mixing protocol used in the original Wasabi Wallet and what the wallet does before and after a mix. Spending the wrong coins together can undo the privacy you just gained.",
           "links": [
             {
               "url": "https://github.com/nopara73/ZeroLink/commit/0b57d6fe7c82a71594b7b4d03f90491867f346e4",
@@ -126,9 +159,13 @@
             {
               "url": "https://nopara73.medium.com/introducing-zerolink-the-bitcoin-fungibility-framework-dc5338086198",
               "label": "2017 announcement"
+            },
+            {
+              "url": "writing.html#zerolink-test",
+              "label": "December 2017 test"
             }
           ],
-          "inspected": "Independent full-Git genesis audit and original framework; user attribution correction is authoritative."
+          "inspected": "Independent full-Git genesis audit and original framework; user attribution correction is authoritative. Prototype and test dates from the original calls and test report, December 2017."
         },
         {
           "id": "tumblebit",
@@ -191,7 +228,7 @@
           "id": "research-club",
           "title": "Wasabi Research Club",
           "url": "https://github.com/nopara73/WasabiResearchExperience",
-          "description": "I helped start these public discussions of Bitcoin privacy research in 2020. We read papers and discussed them with their authors before moving on to our own WabiSabi research. The archive has agendas, recordings, notes, and slides.",
+          "description": "I helped start the club in 2020. We read Bitcoin privacy papers, sometimes with the authors, before turning to our own research on WabiSabi. In March we discussed Roger Dingledine and Nick Mathewson’s Anonymity Loves Company. If a privacy tool is hard to use, even the people who figure it out have a smaller crowd to hide in.",
           "links": [
             {
               "url": "https://www.youtube.com/playlist?list=PLPwc75tPMdsgTYlu9dJZlosCm0s7WmIpF",
@@ -200,9 +237,25 @@
             {
               "url": "https://btctranscripts.com/wasabi-research-club/coinshuffle-plusplus-part-1",
               "label": "CoinShuffle++ discussion"
+            },
+            {
+              "url": "https://www.freehaven.net/anonbib/cache/oreilly-usability.pdf",
+              "label": "Anonymity Loves Company (PDF)"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=tUWEoFJnuF0",
+              "label": "Club discussion"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=8v_apbGPKrI",
+              "label": "ZeroLink discussion"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=oTi0z1Sghp8",
+              "label": "Integrating WabiSabi"
             }
           ],
-          "inspected": "Repository genesis and 65-author-commit history, README and agendas, club transcript, first-person Wasabigeddon account. No assertion that the club ended in 2021 or that Adam presented every meeting."
+          "inspected": "Repository genesis and 65-author-commit history, README and agendas, club transcript, first-person Wasabigeddon account. No assertion that the club ended in 2021 or that Adam presented every meeting. Club agendas and recordings for 3 March and 6 April 2020 and 29 March 2021. Dingledine and Mathewson wrote Anonymity Loves Company."
         },
         {
           "id": "dumplings",
@@ -228,6 +281,35 @@
             }
           ],
           "inspected": "Scanner, Statista, Analysis, command handling, READMEs and authored history; read the academic paper’s methodology and software citations. Detection heuristics are not exact user counts. Adam is not an author of the cited study."
+        },
+        {
+          "id": "wabisabi-volume",
+          "title": "A month of WabiSabi",
+          "url": "https://wabisator.com/",
+          "description": "How much is WabiSabi still used? In November 2026, one independent coordinator, Kruw, handled 2,613 CoinJoins. The inputs totaled 65,167 BTC, about $4.25 billion at daily closing prices. Several wallets use this coordinator. If you mix the same bitcoin twice, it counts twice.",
+          "links": [
+            {
+              "url": "https://kruw.io/",
+              "label": "Kruw"
+            },
+            {
+              "url": "data/kruw-november-2026.csv",
+              "label": "Daily totals (CSV)"
+            },
+            {
+              "url": "https://wabisator.com/api.php?method=volume-history&params=%7B%22since%22%3A%222026-11-01%22%7D",
+              "label": "Wabisator volumes"
+            },
+            {
+              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-11-01T00%3A00%3A00Z&end=2026-12-01T00%3A00%3A00Z&granularity=86400",
+              "label": "Coinbase prices"
+            },
+            {
+              "url": "memoir/#t=3337.221",
+              "label": "Kruw in the memoir (55:37)"
+            }
+          ],
+          "inspected": "For each UTC day in November 2026, multiplied Wabisator’s Kruw input volume by the Coinbase Exchange BTC-USD closing price, then summed the daily values before rounding. Includes repeat mixes and all compatible clients. The CSV rounds each daily dollar figure to cents."
         },
         {
           "id": "sake",
@@ -283,6 +365,10 @@
           "url": "https://github.com/nopara73/DotNetWallet",
           "description": "I wrote DotNetWallet, a command-line wallet, for my 2016 tutorial Build a Bitcoin wallet in C#. It developed into HiddenWallet, the precursor to Wasabi. I also contributed to the Breeze TumbleBit wallet in 2017.",
           "links": [
+            {
+              "url": "https://medium.com/hackernoon/introducing-hiddenwallet-full-block-spv-tumblebit-wallet-testing-release-1054a15a9bb1",
+              "label": "HiddenWallet test release"
+            },
             {
               "url": "https://github.com/stratisproject/Breeze",
               "label": "Breeze"

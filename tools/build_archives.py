@@ -127,6 +127,7 @@ def interview(item):
     if item.get('source') and item['source'] != item['url']:
         label = item.get('source_label', 'Excerpt' if item['source'].startswith('https://www.youtube.com/') else 'Episode page')
         links.append(link(item['source'], label))
+    links.extend(link(source['url'], source['label']) for source in item.get('extra_links', []))
     return entry(link(item['url'], item.get('display_title', item['title'])), text, ' · '.join(links), item.get('research_id', ''))
 
 

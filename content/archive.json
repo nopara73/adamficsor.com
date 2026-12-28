@@ -260,7 +260,7 @@
       "publisher": "Cryptocurrency Virtual Summit",
       "url": "https://www.youtube.com/watch?v=eW_vgLeWBQs",
       "source": "https://www.youtube.com/watch?v=eW_vgLeWBQs",
-      "display_note": "",
+      "display_note": "I catch myself saying “we” and have to correct myself. At the time, HiddenWallet was just me.",
       "category": "spoken_interview",
       "language": "en",
       "interviewer": "Brian (surname not verified)",
@@ -275,7 +275,13 @@
       },
       "date_confidence": "high",
       "research_date_basis": "Publisher video publication, converted to UTC",
-      "research_notes": "Publisher timestamp is 26 May in Pacific time and 27 May in UTC. This predates the Wasabi branding."
+      "research_notes": "Publisher timestamp is 26 May in Pacific time and 27 May in UTC. This predates the Wasabi branding.",
+      "extra_links": [
+        {
+          "url": "memoir/#t=25.76",
+          "label": "In the memoir (0:25)"
+        }
+      ]
     },
     {
       "research_id": "block-digest-5",
@@ -590,9 +596,15 @@
       "publisher": "The Unhashed Podcast",
       "url": "https://www.spreaker.com/episode/wasabi-flavored-privacy-w-adam-ficsor--42314334",
       "source": "https://www.spreaker.com/show/3478708/episodes/feed",
-      "display_note": "",
+      "display_note": "Six people in a control room used the software I wrote at my old job. I explain why I wanted to work on Bitcoin instead.",
       "display_title": "Wasabi Flavored Privacy",
-      "source_label": "Podcast feed"
+      "source_label": "Podcast feed",
+      "extra_links": [
+        {
+          "url": "memoir/#t=82.183",
+          "label": "In the memoir (1:22)"
+        }
+      ]
     },
     {
       "date": "2021-02-13",
@@ -601,8 +613,14 @@
       "publisher": "Wasabi Wallet",
       "url": "https://www.youtube.com/watch?v=Q1i560q08JE",
       "source": "https://www.youtube.com/watch?v=Q1i560q08JE",
-      "display_note": "",
-      "display_title": "The History of Wasabi Wallet"
+      "display_note": "Max Hillebrand asks how I planned to get people to use a wallet that needed a crowd to work.",
+      "display_title": "The History of Wasabi Wallet",
+      "extra_links": [
+        {
+          "url": "memoir/#t=1263.673",
+          "label": "In the memoir (21:03)"
+        }
+      ]
     },
     {
       "research_id": "citadel-dispatch-15",
@@ -746,7 +764,7 @@
       "publisher": "Wasabi Wallet",
       "url": "https://www.youtube.com/watch?v=d8q_fiYSfxg",
       "source": "https://www.youtube.com/watch?v=d8q_fiYSfxg",
-      "display_note": "With Gergely Hajdu and Bálint Harmat.",
+      "display_note": "Gergely remembers the student who kept asking about Bitcoin in his corporate law class. That was me. With Gergely Hajdu and Bálint Harmat.",
       "category": "spoken_interview",
       "language": "en",
       "interviewer": null,
@@ -764,7 +782,13 @@
       },
       "date_confidence": "high",
       "research_date_basis": "Publisher video publication, converted to UTC",
-      "research_notes": "Official English transcript read and verified through the supported browser export. Interviewer’s personal name not established. One edited group interview, not separate entries for each founder."
+      "research_notes": "Official English transcript read and verified through the supported browser export. Interviewer’s personal name not established. One edited group interview, not separate entries for each founder.",
+      "extra_links": [
+        {
+          "url": "memoir/#t=897.008",
+          "label": "In the memoir (14:57)"
+        }
+      ]
     },
     {
       "date": "2022-08-26",
@@ -785,10 +809,20 @@
       "publisher": "Bitcoin Takeover",
       "url": "https://www.youtube.com/watch?v=1g04d39R6kU",
       "source": "https://bitcoin-takeover.com/audio/feed.xml",
-      "display_note": "Video published 7 February 2023.",
+      "display_note": "I tell Vlad Costea about the stranger at the Bitcoin ATM and why I’d wanted to build privacy tools for Samourai Wallet. Video published 7 February 2023.",
       "display_title": "The Past and Future of Wasabi Wallet",
       "date_note": "Original podcast release. The video was published 7 February 2023.",
-      "source_label": "Podcast feed"
+      "source_label": "Podcast feed",
+      "extra_links": [
+        {
+          "url": "memoir/#t=110.126",
+          "label": "ATM story in the memoir (1:50)"
+        },
+        {
+          "url": "memoir/#t=489.826",
+          "label": "Offer to Samourai (8:09)"
+        }
+      ]
     },
     {
       "date": "2023-03-20",
@@ -834,8 +868,14 @@
       "publisher": "Monero Talk",
       "url": "https://www.youtube.com/watch?v=zYq1IQxXrUM",
       "source": "https://www.youtube.com/watch?v=zYq1IQxXrUM",
-      "display_note": "",
-      "display_title": "The Fight for Anonymous Digital Cash"
+      "display_note": "Douglas Tuman asked why I’d left Wasabi. Nearly an hour later, I came back to his question with a second answer.",
+      "display_title": "The Fight for Anonymous Digital Cash",
+      "extra_links": [
+        {
+          "url": "memoir/#t=3136.117",
+          "label": "My second answer in the memoir (52:16)"
+        }
+      ]
     },
     {
       "research_id": "huszonegy-e09",
@@ -942,7 +982,13 @@
       "publisher": "CoinRock",
       "url": "https://www.youtube.com/watch?v=eb9Hp-RD_Y0",
       "source": "https://www.youtube.com/watch?v=eb9Hp-RD_Y0",
-      "display_note": ""
+      "display_note": "I tell Matthias Mazur how working on Bitcoin privacy affected my family and why I switched to longevity.",
+      "extra_links": [
+        {
+          "url": "memoir/#t=3531.092",
+          "label": "In the memoir (58:51)"
+        }
+      ]
     },
     {
       "date": "2025-08-05",
@@ -994,8 +1040,14 @@
       "publisher": "Longevity Unfiltered",
       "url": "https://www.youtube.com/watch?v=4LSSEAfCBsg",
       "source": "https://www.youtube.com/watch?v=4LSSEAfCBsg",
-      "display_note": "",
-      "display_title": "Turning Aging Into a Competitive Sport"
+      "display_note": "Zach Dancel asks what’s changed since I switched careers. My first answer is 25 kilos.",
+      "display_title": "Turning Aging Into a Competitive Sport",
+      "extra_links": [
+        {
+          "url": "memoir/#t=4050.784",
+          "label": "In the memoir (1:07:30)"
+        }
+      ]
     },
     {
       "research_id": "business-insider-limit",
@@ -1206,6 +1258,14 @@
       "description": "Plasma dilution and what biological-age clocks can tell us."
     },
     {
+      "date": "2026-07-08",
+      "guest": "Yan Lin",
+      "title": "Yan Lin, 14th Place, Longevity World Cup",
+      "url": "https://www.youtube.com/watch?v=E9Gg12gi33Y",
+      "role": "Host",
+      "description": "Yan walks me through a week of training at Fit RX, her family’s gym in Singapore."
+    },
+    {
       "date": "2026-07-04",
       "guest": "Liz Parrish",
       "title": "This CEO Became Her Own Science Experiment | Liz Parrish (BioViva)",
@@ -1238,6 +1298,14 @@
       "description": "Longevity escape velocity and mouse experiments."
     },
     {
+      "date": "2026-03-17",
+      "guest": "Michael Lustgarten, Zdenek Sipek and Wen Z",
+      "title": "Meet the Top 3 Longevity Athletes on Earth",
+      "url": "https://www.youtube.com/watch?v=ylMQ4yLfEkc",
+      "role": "Host",
+      "description": "I got the first three Longevity World Cup medalists together to compare how they eat, train, and track their blood tests."
+    },
+    {
       "date": "2026-02-07",
       "guest": "Klaus Townsend",
       "title": "Longevity as a Sport: From Rejuvenation Olympics to Longevity World Cup | Klaus Townsend",
@@ -1252,6 +1320,14 @@
       "url": "https://www.youtube.com/watch?v=gGtEOH5w9CY",
       "role": "Host",
       "description": "Supplement quality, biological-age testing, and funding longevity research."
+    },
+    {
+      "date": "2025-06-03",
+      "guest": "Paul Ingraham and three Longevity World Cup athletes",
+      "title": "Paul Ingraham vs Longevity World Cup Athletes",
+      "url": "https://www.youtube.com/watch?v=Su6fb0hGjQU",
+      "role": "Host",
+      "description": "Melody Chong, Philipp Schmeing and Keith Blondin join Paul to talk about training with knee pain."
     },
     {
       "date": "2024-09-22",
@@ -1270,6 +1346,14 @@
       "description": "Tracking biomarkers, testing changes, and interpreting published studies."
     },
     {
+      "date": "2024-07-17",
+      "guest": "Hannah Went",
+      "title": "Hannah Went, Organizer, Rejuvenation Olympics",
+      "url": "https://www.youtube.com/watch?v=XCT1WCYZOpM",
+      "role": "Host",
+      "description": "How Hannah helped organize the Rejuvenation Olympics, the competition that got me thinking about starting my own."
+    },
+    {
       "date": "2024-04-17",
       "guest": "Oliver Zolman",
       "title": "Oliver Zolman, Organizer, Rejuvenation Olympics",
@@ -1279,6 +1363,25 @@
     }
   ],
   "writings": [
+    {
+      "date": "2026-07-11",
+      "date_label": "11 July 2026",
+      "title": "Post-Mortem: What Happened Between Samourai Wallet and Me",
+      "url": "https://nopara73.medium.com/samourai-wallet-post-mortem-900fa541fde5",
+      "description": "Why I put two names on the ZeroLink paper, where we disagreed, and what I got wrong.",
+      "category": "bitcoin",
+      "id": "samourai",
+      "extra_links": [
+        {
+          "url": "https://github.com/nopara73/ScamouraiWallet/blob/master/POST_MORTEM.md",
+          "label": "Annotated version on GitHub"
+        },
+        {
+          "url": "https://github.com/nopara73/ScamouraiWallet/blob/master/README.md",
+          "label": "Source archive"
+        }
+      ]
+    },
     {
       "date": "2026-05-23",
       "date_label": "23 May 2026",
@@ -1320,6 +1423,14 @@
       "category": "longevity"
     },
     {
+      "date": "2025-08-10",
+      "date_label": "10 August 2025",
+      "title": "Why Isn’t Bryan Johnson Joining the Longevity World Cup?",
+      "url": "https://nopara73.medium.com/why-isnt-bryan-johnson-joining-the-longevity-world-cup-521758472a97",
+      "description": "I put Bryan’s public blood test results into our scoring formula to see where he’d land on the leaderboard.",
+      "category": "longevity"
+    },
+    {
       "date": "2024-08-09",
       "date_label": "Written in 2021; republished 9 August 2024",
       "title": "Privacy Guarantees Of Wasabi Wallet",
@@ -1341,6 +1452,14 @@
       "title": "Setting Sail from Wasabi",
       "url": "https://nopara73.medium.com/goodbye-wasabi-c8116c88fb8c",
       "description": "Creating Wasabi, building zkSNACKs, and leaving in December 2023.",
+      "category": "bitcoin"
+    },
+    {
+      "date": "2023-08-07",
+      "date_label": "7 August 2023",
+      "title": "Chris Belcher and Long COVID",
+      "url": "https://nopara73.medium.com/chris-belcher-long-covid-9d2a6940c088",
+      "description": "By 2023, my friend Chris Belcher, one of the creators of JoinMarket, was too ill to write code. I wanted his story to reach someone who could help.",
       "category": "bitcoin"
     },
     {
@@ -1392,6 +1511,22 @@
       "description": ""
     },
     {
+      "date": "2019-03-01",
+      "date_label": "1 March 2019",
+      "title": "PC vs Mac vs Linux Users",
+      "url": "https://nopara73.medium.com/pc-vs-mac-vs-linux-users-impressions-of-the-developer-2ba4930d001f",
+      "description": "What I learned from handling support requests for the same wallet on three operating systems.",
+      "category": "software"
+    },
+    {
+      "date": "2018-10-31",
+      "date_label": "31 October 2018",
+      "title": "Wasabi Wallet 1.0 Is Released",
+      "url": "https://nopara73.medium.com/wasabi-1-stable-f8bc5e48289f",
+      "description": "We shipped the first stable version of Wasabi on the tenth anniversary of the Bitcoin white paper.",
+      "category": "bitcoin"
+    },
+    {
       "date": "2018-10",
       "date_label": "2018",
       "title": "Rating Bitcoin Wallets",
@@ -1432,6 +1567,29 @@
       "description": ""
     },
     {
+      "date": "2017-12-20",
+      "date_label": "20 December 2017",
+      "title": "ZeroLink Test Aftermath",
+      "url": "https://nopara73.medium.com/zerolink-test-aftermath-best-anonymity-set-successfully-achieved-26-general-evaluation-2763fe735c30",
+      "description": "We aimed for an anonymity set of 100 and got to 26. Some wallets told their users the server had gone offline when it was the wallets themselves that had lost the connection.",
+      "category": "bitcoin",
+      "id": "zerolink-test",
+      "extra_links": [
+        {
+          "url": "https://nopara73.medium.com/zerolink-massive-scale-coinjoin-is-about-to-be-deployed-participate-in-the-final-test-and-earn-6225939d15fb",
+          "label": "Original call for volunteers, 16 December 2017"
+        }
+      ]
+    },
+    {
+      "date": "2017-12-05",
+      "date_label": "5 December 2017",
+      "title": "JoinMarket vs ZeroLink",
+      "url": "https://nopara73.medium.com/joinmarket-vs-zerolink-972f0ce5eb3c",
+      "description": "How long do you have to wait for other people to mix with you? What changes if you pay them to keep their wallets online?",
+      "category": "bitcoin"
+    },
+    {
       "date": "2017-11-29",
       "date_label": "29 November 2017; updated 6 March 2019",
       "title": "Coin Control Is Must Learn If You Care About Your Privacy In Bitcoin",
@@ -1454,6 +1612,15 @@
       "url": "https://nopara73.medium.com/tumblebit-vs-coinjoin-15e5a7d58e3",
       "category": "bitcoin",
       "description": ""
+    },
+    {
+      "date": "2017-05-14",
+      "date_label": "14 May 2017",
+      "title": "Introducing HiddenWallet",
+      "url": "https://medium.com/hackernoon/introducing-hiddenwallet-full-block-spv-tumblebit-wallet-testing-release-1054a15a9bb1",
+      "description": "An early version of what became Wasabi. It downloaded whole blocks so the wallet could look for my transactions on my own computer.",
+      "category": "bitcoin",
+      "id": "hiddenwallet"
     },
     {
       "date": "2017-03-26",
@@ -1505,14 +1672,6 @@
       "url": "https://github.com/nopara73/ForeverAloneProgramming",
       "category": "software",
       "description": "My guide to building and maintaining software as a solo programmer or a small team."
-    },
-    {
-      "date": "",
-      "date_label": "Essay and source notes",
-      "title": "Samourai Wallet post-mortem",
-      "url": "https://github.com/nopara73/ScamouraiWallet/blob/master/POST_MORTEM.md",
-      "description": "",
-      "category": "bitcoin"
     }
   ],
   "value_series": [
@@ -1591,12 +1750,28 @@
       "description": "We talk about radical life extension, replacing organs and what it would mean to replace parts of the brain."
     },
     {
+      "date": "2026-12-06",
+      "guest": "James Tran",
+      "title": "Somni | building Vietnam's first social wellness club | James Tran",
+      "url": "https://www.youtube.com/watch?v=PpQFHmdKLeE",
+      "role": "Host",
+      "description": "James is building a social club in Vietnam. I tell him about the dozen pubs in my Hungarian village and what happened when most of them closed."
+    },
+    {
       "date": "2026-08-03",
       "guest": "Three days in Singapore",
       "title": "80 year-old grandma and her family bullies me",
       "url": "https://www.youtube.com/watch?v=O3BucUuWsrY",
       "role": "Presenter",
       "description": "I join the Lim family for a workout and meet Charlotte, better known as Pull-up Grandma. All three episodes in one video."
+    },
+    {
+      "date": "2026-07-11",
+      "guest": "Tony Ruggia",
+      "title": "Tony Ruggia vs Biological Aging Clocks",
+      "url": "https://www.youtube.com/watch?v=eTD4OTO9kmI",
+      "role": "Host",
+      "description": "Tony and I disagree about how much a blood test can tell you about aging. He makes the case for testing what your muscles can still do."
     },
     {
       "date": "2026-05-07",
@@ -1623,6 +1798,22 @@
       "url": "https://www.youtube.com/watch?v=1GlbGJuKMgo",
       "role": "Host",
       "display_guest": "Dave Pascoe"
+    },
+    {
+      "date": "2026-04-04",
+      "guest": "rockstardev",
+      "title": "Catching up on Bitcoin w/ rockstardev",
+      "url": "https://www.youtube.com/watch?v=ijSAGYHGhec",
+      "role": "Host",
+      "description": "How much of your life can you keep to yourself when everybody knows your pseudonym?"
+    },
+    {
+      "date": "2025-12-20",
+      "guest": "Rand Hindi",
+      "title": "Rand Hindi, Founder & CEO of ZAMA, on the Current State of Privacy",
+      "url": "https://www.youtube.com/watch?v=YCtqOHsZlGc",
+      "role": "Host",
+      "description": "Who gets to use a privacy tool? I tell Rand how I decided to turn certain coins away from our coordinator."
     },
     {
       "date": "2025-12-06",
@@ -1655,6 +1846,14 @@
       "description": "Jameson wrote about going from fat to fit. I wanted to know how he did it and whether he kept the weight off.",
       "url": "https://www.youtube.com/watch?v=eEt_StIR-nw",
       "role": "Host"
+    },
+    {
+      "date": "2024-06-12",
+      "guest": "Enrique Berrios",
+      "title": "Enrique Berrios, El Salvador's Bitcoin Dentist",
+      "url": "https://www.youtube.com/watch?v=XtjLUnEgcbE",
+      "role": "Host",
+      "description": "A dentist in El Zonte explains how Bitcoin donations paid for dental care in rural El Salvador."
     },
     {
       "date": "2021-06-14",
