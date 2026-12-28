@@ -247,9 +247,19 @@ pages = {
     'writing.html': ('Writing', 'Writing by Ádám Ficsór on Bitcoin privacy, longevity, games, and his past software work.', writing_body),
 }
 
-# Apply the same editorial rule to hand-written pages, generated pages and links.
+# Medium's original article slug is allowed only in the link destination.
+MEDIUM_ARTICLE_URL = "https://nopara73.medium.com/traditional-bitcoin-mixers-6a092e59d8c2"
+LINK_EXCEPTIONS = {
+    Path("content/archive.json"): f'"url": "{MEDIUM_ARTICLE_URL}"',
+    Path("site/writing.html"): f'<a href="{MEDIUM_ARTICLE_URL}">',
+}
+
+
 def check_terminology(path, text):
+    allowed_link = LINK_EXCEPTIONS.get(path)
     for number, line in enumerate(text.splitlines(), 1):
+        if allowed_link:
+            line = line.replace(allowed_link, "")
         if re.search(r"\bmix(?:ed|es|ing|ers?)?\b", unquote(unescape(line)), re.IGNORECASE):
             raise SystemExit(f"{path}:{number}: use CoinJoin or a precise description here.")
 
