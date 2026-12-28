@@ -20,7 +20,7 @@ For a local preview, run `python -m http.server 8271 --bind 127.0.0.1 --director
 
 ## Audio memoir
 
-The first paragraph on the homepage links to /memoir/. The memoir is a static
+The biography and the Memoirs menu link to /memoir/. The memoir is a static
 page, independent of the archive generator. Its MP3 is both the stream and the
 MP3 download. The M4B is the audiobook download. The player waits for the
 listener to press Play. Chapter links work with the browser's own player when
