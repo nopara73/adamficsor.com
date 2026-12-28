@@ -281,27 +281,40 @@
     obs.observe(document.querySelector('.intro'));
   }
 
-  const pictures = Array.from(document.querySelectorAll('.gallery figure'));
-  const thumbs = Array.from(document.querySelectorAll('.thumbnails button'));
+  // The photograph links still open the originals without dialog support.
+  const viewer = $('viewer');
+  if (!viewer || !viewer.showModal) return;
+  const frames = Array.from(document.querySelectorAll('.gallery .frame'));
+  const full = document.createElement('img');
+  full.id = 'full-photo';
+  viewer.prepend(full);
   let active = 0;
   function show(index) {
-    active = (index + pictures.length) % pictures.length;
-    pictures.forEach((photo,i) => {
-      photo.hidden = i !== active;
-      thumbs[i].setAttribute('aria-pressed', String(i === active));
-    });
-    $('counter').textContent = (active + 1) + ' / ' + pictures.length;
+    active = (index + frames.length) % frames.length;
+    const link = frames[active];
+    const photo = link.querySelector('img');
+    full.alt = photo.alt;
+    full.src = link.href;
+    $('photo-title').textContent = link.dataset.title || link.closest('figure').querySelector('h3').textContent;
   }
+  frames.forEach((link,i) => {
+    link.setAttribute('aria-haspopup','dialog');
+    link.addEventListener('click', e => {
+      if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      show(i);
+      viewer.showModal();
+    });
+  });
+  $('close-photo').addEventListener('click', () => viewer.close());
   $('next').addEventListener('click', () => show(active + 1));
   $('previous').addEventListener('click', () => show(active - 1));
-  thumbs.forEach((button,i) => button.addEventListener('click', () => show(i)));
-  $('photos').addEventListener('keydown', event => {
-    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
-    event.preventDefault();
-    show(active + (event.key === 'ArrowRight' ? 1 : -1));
-    if (thumbs.includes(event.target)) thumbs[active].focus();
+  viewer.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    e.preventDefault();
+    show(active + (e.key === 'ArrowRight' ? 1 : -1));
   });
-  show(0);
-  $('photos').classList.add('gallery-ready');
-  $('photo-controls').hidden = $('thumbnails').hidden = false;
+  viewer.addEventListener('click', e => {
+    if (e.target === viewer) viewer.close();
+  });
 })();

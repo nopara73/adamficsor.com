@@ -34,8 +34,8 @@ button,a,summary,select,input {touch-action:manipulation;-webkit-tap-highlight-c
 .skip:focus {top:12px}
 .wrap {width:min(var(--width),90%); margin-inline:auto}
 .mast,.intro,.player {color:var(--white);background:var(--night)}
-.mast .wrap,.home,nav,.track,.transport,.actions,.speed,.chapter,.photo-link,.files,.files a,footer,.gallery-heading,#photo-controls {display:flex;align-items:center}
-.mast .wrap,.track,footer,.gallery-heading {justify-content:space-between}
+.mast .wrap,.home,nav,.track,.transport,.actions,.speed,.chapter,.photo-link,.files,.files a,footer {display:flex;align-items:center}
+.mast .wrap,.track,footer {justify-content:space-between}
 svg:not(#play svg):not(.photo-link svg) {fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .mast .wrap {height:72px;border-bottom:1px solid #ffffff30}
 .mast a,.track a,footer a {text-decoration:none}
@@ -52,7 +52,7 @@ nav {gap:34px;font-size:.94rem}
 }
 .hero::before {content:"";position:absolute;bottom:0;right:0;z-index:-1;width:60%;height:22%;background:url("cover-lines.svg") center/100% 100% no-repeat;mask-image:linear-gradient(90deg,transparent,#000 30%);opacity:.6}
 .title {max-width:61%}
-.kicker,figcaption small,.index {font-size:12px;line-height:1.4;text-transform:uppercase;letter-spacing:.155em;font-weight:600}
+.kicker,.index {font-size:12px;line-height:1.4;text-transform:uppercase;letter-spacing:.155em;font-weight:600}
 .kicker {color:var(--jade);margin-bottom:19px}
 .kicker span {margin:0 6px;color:var(--white)}
 h1,h2,h3,strong {font-family:var(--serif);font-weight:normal}
@@ -66,7 +66,7 @@ h1 em {font-weight:normal;color:var(--fire)}
 audio {width:100%;display:block;margin:14px auto}
 .controls {display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:32px;min-height:var(--bar);padding-block:18px}
 .transport {gap:4px}
-#play,.jump,.actions button,#photo-controls button {display:grid;place-items:center;position:relative;width:44px;height:44px;border-radius:50%}
+#play,.jump,.actions button {display:grid;place-items:center;position:relative;width:44px;height:44px;border-radius:50%}
 #play {background:var(--fire);color:var(--night);width:64px;height:64px;margin-right:12px}
 #play:hover {background:#ffac80}
 #play:active {transform:scale(.96)}
@@ -85,7 +85,7 @@ option {color:var(--ink);background:var(--paper)}
 .position {min-width:0}
 .track {gap:12px;min-height:25px;margin-bottom:2px}
 #now {white-space:nowrap;text-overflow:ellipsis;overflow:hidden;font-size:15px;font-weight:600}
-.clock,.timestamp,.photo-link,#counter,.feedback {font-variant-numeric:tabular-nums}
+.clock,.timestamp,.photo-link,.feedback {font-variant-numeric:tabular-nums}
 .clock {font-size:14px;color:#c4ddda;white-space:nowrap}
 #elapsed {color:var(--white)}
 .sep {opacity:.7;margin-inline:2px}
@@ -101,13 +101,13 @@ option {color:var(--ink);background:var(--paper)}
 #share-url {width:100%;background:var(--paper);color:var(--ink);padding:6px}
 #problem {font-size:15px;color:var(--white);padding-bottom:15px}
 .paper {padding-block:46px 0}
-.columns {display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(38px,7vw,92px);margin-bottom:47px}
 h2 {font-size:clamp(34px,3.2vw,43px);line-height:1.15;letter-spacing:-.04em}
-#chapters h2,.gallery-heading {margin-bottom:18px}
+#chapters h2,#photos h2 {margin-bottom:18px}
 ol {list-style:none;padding:0}
-.chapters {border-top:1px solid var(--faint)}
+.chapters {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(36px,5vw,72px)}
+.chapters li:nth-child(-n+2) {border-top:1px solid var(--faint)}
 .chapters li {border-bottom:1px solid var(--faint);scroll-margin-top:12px}
-.chapter {position:relative;gap:17px;align-items:baseline;text-decoration:none;padding:18px 0}
+.chapter {position:relative;height:100%;gap:14px;align-items:baseline;text-decoration:none;padding:18px 0}
 .chapter-copy {flex:1}
 .chapter-copy strong {display:block;font-size:clamp(22px,1.9vw,26px);line-height:1.19;letter-spacing:-.025em}
 .chapter-copy span {display:block;margin-top:6px;font-size:15.5px;line-height:1.45;color:var(--sub);text-wrap:pretty}
@@ -116,28 +116,41 @@ ol {list-style:none;padding:0}
 .chapter[aria-current],.chapter[aria-current] .index,.chapter[aria-current] .timestamp,.chapter:hover,.part li a:hover,.part li a[aria-current] {color:var(--rust)}
 .chapter:hover strong,.photo-link:hover,.part li a:hover .timestamp {text-decoration:underline;text-underline-offset:4px}
 .chapter[aria-current]::before {content:"";position:absolute;left:-15px;top:20px;bottom:20px;width:3px;background:var(--rust)}
-.gallery-heading {gap:10px}
-#photo-controls {gap:2px;margin-right:-7px}
-#photo-controls button {width:38px;height:38px}
-#photo-controls button:hover {color:var(--rust);background:#ebe6d9}
-#counter {font-size:13px;letter-spacing:.04em;color:var(--sub)}
-.photos {min-width:0}
-figure+figure {margin-top:28px}
-.gallery-ready figure {margin:0}
-.frame,.pair {display:flex;overflow:hidden;aspect-ratio:1.475;background:#eae3d7}
-.frame img,.thumbnails img {width:100%;height:100%;object-fit:cover}
-.frame.pair {gap:3px}
-.pair img {width:calc(50% - 1.5px);object-position:50% 48%}
-figcaption {margin:19px 0}
-figcaption small {display:block;letter-spacing:.11em;color:var(--rust);font-size:11px}
-figcaption strong {font-size:28px;line-height:1.22;display:block;margin:7px 0}
-figcaption p {font-size:16px;color:var(--sub);margin-bottom:12px;text-wrap:pretty}
-.photo-link {display:inline-flex;color:var(--rust);gap:6px;font-size:14px;font-weight:600;text-decoration:none}
-.thumbnails {display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
-.thumbnails button {aspect-ratio:1.15;overflow:hidden;position:relative}
-.thumbnails button[aria-pressed=true] {outline:2px solid var(--rust);outline-offset:2px}
-.thumbnails button:not([aria-pressed=true]) img {opacity:.75}
-.thumbnails button:hover img {opacity:1}
+#photos {--gap:clamp(20px,2.6vw,34px);margin:48px 0 46px}
+.gallery {display:grid;row-gap:38px}
+.team,.developers,.athletes {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.team {align-items:center}
+.developers {grid-template-columns:minmax(0,1fr) min(calc((100% - var(--gap))/2),503px)}
+.frame {display:block;position:relative;aspect-ratio:1;overflow:hidden;cursor:zoom-in;background:#eae3d7}
+.frame img {width:100%;height:100%;object-fit:cover}
+.frame::after {content:"";position:absolute;right:10px;bottom:10px;width:30px;height:30px;border-radius:50%;background:#0c262ac7 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff7e5' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M5 10V5h5m4 0h5v5m0 4v5h-5m-4 0H5v-5'/%3E%3C/svg%3E") center/19px no-repeat}
+.frame:hover::after,.frame:focus-visible::after {background-color:var(--rust)}
+.team .frame {grid-column:span 2;aspect-ratio:1906/800}
+.developers .frame {width:100%;aspect-ratio:503/457;max-height:457px}
+.developers img {object-position:50% 25%}
+.pair {display:grid;grid-template-columns:1fr 1fr;gap:4px;aspect-ratio:1}
+.pair .frame {aspect-ratio:auto;min-height:0}
+.pair img {position:absolute;inset:0}
+figcaption {margin-top:15px}
+figcaption h3 {font-size:clamp(24px,2.25vw,30px);line-height:1.16;letter-spacing:-.03em}
+figcaption p {max-width:55ch;margin-top:7px;font-size:16px;color:var(--sub);text-wrap:pretty}
+.photo-link {display:inline-flex;color:var(--rust);gap:7px;min-height:42px;font-size:14px;font-weight:600;text-decoration:none}
+.photo-link svg {flex:none}
+.siblings {display:flex;flex-wrap:wrap;gap:0 18px}
+.team figcaption {margin:0}
+.team figcaption p {margin:6px 0 12px}
+.team .photo-link {display:flex;gap:10px;border-top:1px solid var(--faint);font:normal clamp(17px,1.6vw,21px)/1.3 var(--serif);min-height:46px}
+.team .timestamp {font:14px Arial,sans-serif;font-variant-numeric:tabular-nums;margin-left:auto}
+.team .photo-link:hover {text-decoration:none}
+.team .photo-link:hover span:first-of-type {text-decoration:underline;text-underline-offset:4px}
+#viewer {border:0;padding:0;background:var(--night);color:var(--white);max-width:95vw;max-height:96vh}
+#viewer::backdrop {background:rgba(4,16,18,.92)}
+#full-photo {margin:auto;max-width:95vw;max-height:calc(92vh - 84px);max-height:calc(92dvh - 84px);width:auto;height:auto;object-fit:contain}
+.photo-bar {display:grid;grid-template-columns:44px minmax(0,1fr) 44px 44px;align-items:center;padding:6px}
+.photo-bar button {width:44px;height:44px;display:grid;place-items:center}
+.photo-bar button:hover {color:var(--fire)}
+#photo-title {font:19px/1.22 var(--serif);text-align:center}
+html:has(#viewer[open]) {overflow:hidden}
 .guide,.downloads,footer {border-top:1px solid var(--faint)}
 summary {cursor:pointer;line-height:1.25;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:.75rem}
 summary::-webkit-details-marker {display:none}
@@ -167,24 +180,36 @@ details[open]>summary::after {content:"−"}
 footer {padding:24px 0 34px;font-size:15px;gap:20px}
 footer a:first-child {font:21px var(--serif)}
 @media(max-width:970px){
+  .team .photo-link {min-height:40px;gap:6px}
+  .team .timestamp {font-size:12px}
+  .team figcaption p {margin:4px 0 8px;font-size:15px}
+  figcaption p {font-size:15px}
+  .gallery {row-gap:30px}
   .controls {column-gap:20px}.transport {gap:0}
   #play {height:57px;width:57px;margin-right:7px}
-  .columns {grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:35px}
   .chapter {gap:10px}.chapter-copy span {font-size:15px}
-  .gallery-heading h2 {font-size:32px}
   .lede {max-width:86%;font-size:19px}.title {max-width:62%}
   h1 {font-size:7.9vw}
 }
 @media(max-width:780px){
+  .chapters {grid-template-columns:1fr}
+  .chapters li:nth-child(2) {border-top:none}
+  #photos {margin:36px 0}
+  .team {display:block}
+  .team figcaption {margin-top:14px}
+  .team .photo-link {min-height:44px;font-size:19px}
+  .team .timestamp {font-size:14px}
+  .team figcaption p {margin:6px 0 10px}
+  .athletes {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .athletes figure:last-child {display:grid;grid-column:1/-1;grid-template-columns:1fr 1fr;align-items:center;gap:var(--gap)}
+  .athletes figure:last-child figcaption {margin:0}
   :root {--bar:137px}
   .controls {grid-template-columns:1fr auto;grid-template-rows:auto auto;column-gap:5px;padding-block:10px 11px;row-gap:4px}
   .position {grid-area:1/1/2/3}.wave {height:39px}
   #now {font-size:14px}.clock {font-size:13px}
   .transport {gap:3px}#play {width:50px;height:50px;margin-right:7px}
-  .actions {gap:2px}.columns {grid-template-columns:1fr;gap:39px;margin-bottom:34px}
+  .actions {gap:2px}
   .chapter {gap:14px}.chapter-copy strong {font-size:24px}
-  .frame {aspect-ratio:1.65}
-  .gallery-heading h2 {font-size:34px}
   .hero {padding-top:29px;padding-bottom:32px}.lede {font-size:18px;max-width:89%}
   .kicker {font-size:11px;letter-spacing:.1em;margin-bottom:14px}
   .mast .wrap {height:62px}nav {gap:20px;font-size:14px}
@@ -195,8 +220,8 @@ footer a:first-child {font:21px var(--serif)}
 @media(max-width:600px){
   :root {--bar:137px}
   .wrap {width:calc(100% - 40px)}
-  .mast .wrap {height:55px}nav {gap:15px}
-  nav a[href="#photos"] {display:none}
+  .mast .wrap {height:55px}nav {gap:13px;font-size:13px}
+  #photo-title {font-size:16px}
   .home {font-size:19px;gap:6px}.home svg {width:16px}
   .hero {padding-block:30px 24px}
   .title {max-width:100%}
@@ -212,16 +237,12 @@ footer a:first-child {font:21px var(--serif)}
   #play {margin-right:4px}
   .track {gap:5px}.sep {margin-inline:0}
   .kicker {color:#9be1d0;text-shadow:0 1px 3px var(--night)}
-  #chapters h2,.gallery-heading {margin-bottom:14px}
+  #chapters h2,#photos h2 {margin-bottom:14px}
   .chapter {padding-block:16px;gap:8px}
   .chapter[aria-current]::before {left:-10px;top:17px;bottom:17px;width:2px}
   .chapter-copy strong {font-size:22px}
   .index,.timestamp {font-size:12px}
   .chapter-copy span {font-size:15px}
-  #photo-controls button {width:42px;height:42px}
-  .frame {aspect-ratio:1.42}
-  .thumbnails {gap:6px}
-  .thumbnails button {aspect-ratio:1}
   .downloads {align-items:flex-start;display:block;padding-block:28px}
   .downloads img {float:right;width:82px;margin:0 0 14px 12px}
   .downloads p {font-size:15px}
@@ -234,8 +255,16 @@ footer a:first-child {font:21px var(--serif)}
   .part .timestamp,.part small {font-size:12px}
   .part summary {font-size:15px}
 }
+@media(max-width:543px){
+  .developers,.athletes,.athletes figure:last-child {display:block}
+  .gallery figure+figure {margin-top:28px}
+  figcaption,.athletes figure:last-child figcaption {margin-top:14px}
+  figcaption h3 {font-size:27px}
+  figcaption p {font-size:16px}
+}
 @media(max-width:375px){
-  nav a[href="#chapters"] {display:none}
+  .home {font-size:17px;gap:4px}
+  nav {gap:10px;font-size:12px}
   .wrap {width:calc(100% - 32px)}
   #now {font-size:13px}.clock {font-size:12px}
   .portrait {right:-16px}
@@ -244,9 +273,8 @@ footer a:first-child {font:21px var(--serif)}
   #play {width:45px;height:45px;margin-right:0}
   .jump {width:39px}
   .files a {padding-inline:7px}
-  #photo-controls button {width:34px}
-  .thumbnails button {min-height:35px}
 }
+@media(max-width:345px){ .home svg {display:none} }
 @media(max-height:520px) { .player {position:relative} :root {--bar:0px} }
 @media(prefers-reduced-motion:reduce){#play.loading::after {animation:none}}
 @media(forced-colors:active){
