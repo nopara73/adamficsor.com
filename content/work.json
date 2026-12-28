@@ -134,11 +134,12 @@
         }
       ],
       "after": {
-        "url": "https://www.forbes.hu/extra/forbes30-2020/ficsor-adam-29/",
+        "url": "https://www.forbes.hu/print/75-eves-onkentesunk-is-van-2-3/",
+        "original_profile_url": "https://www.forbes.hu/extra/forbes30-2020/ficsor-adam-29/",
         "prefix": "In 2020, I was named to ",
         "label": "Forbes Hungary’s 30 Under 30",
         "suffix": ".",
-        "inspected": "On 8 October 2026, Ádám explicitly selected this original profile URL and asked to retain it despite knowing it is gone. Forbes's May 2020 30/30 article separately confirms his inclusion and identifies Ficsór Ádám (29) as co-founder and research leader at zkSNACKs."
+        "inspected": "Ádám selected the original profile URL on 8 October 2026. During the link review on 28 December 2026, the profile and both archived copies opened blank. The public link now goes to the 4 May 2020 Forbes Hungary 30/30 list, which identifies Ficsór Ádám (29) as co-founder and research leader at zkSNACKs. Forbes shows a preview to signed-out readers."
       },
       "description": "Bitcoin’s transaction history is public. CoinJoin combines several people’s coins in one transaction to make ownership harder to trace."
     },
