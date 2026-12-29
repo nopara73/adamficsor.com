@@ -28,12 +28,13 @@
     return ch ? chapterTime(Number(ch[1]) - 1) : null;
   };
 
-  // A timestamp shared by a friend takes precedence over the saved position on this device.
+  // Only a visit to the dedicated audio player resumes an earlier listening session.
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(key)) || {}; } catch {}
   if (Array.from(speed.options).some(o => o.value === saved.rate)) speed.value = saved.rate;
   const linkTime = queryTime();
-  const resume = Number.isFinite(saved.time) && saved.time > 4 && saved.time < duration - 2;
+  const resume = location.hash === '#listen' && Number.isFinite(saved.time) &&
+    saved.time > 4 && saved.time < duration - 2;
   let position = linkTime ?? (resume ? saved.time : 0);
   let pending = position || null;
   let current = -1;
@@ -272,7 +273,6 @@
   const movie = $('watch'), poster = $('play-film'), screen = $('projection');
   const headphones = $('choose-audio'), watchLink = $('youtube');
   const filmId = 'oYGd-CCFv9g';
-  const filmKey = 'aop.film.1';
   const chapterLinks = document.querySelectorAll('a[data-time]');
   let video = null, movieMode = true, movieTime = 0, videoReady = false;
   let videoPoll, movieMessage, videoTimeout, started = false;
@@ -295,16 +295,11 @@
     $('film-cta').textContent = movieTime >= 2 ? 'Watch from ' + stamp(movieTime) : 'Watch the film';
     if (movieMode) draw(movieTime);
   }
-  function rememberVideo() {
-    if (!movieMode || !started) return;
-    try { localStorage.setItem(filmKey, String(movieTime >= duration - 2 ? 0 : movieTime)); } catch {}
-  }
   function trackMovie() {
     if (!videoReady || !movieMode || !started) return;
     const currentTime = video.getCurrentTime();
     if (!Number.isFinite(currentTime)) return;
     markTime(currentTime);
-    rememberVideo();
   }
   function clearVideo() {
     clearInterval(videoPoll);
@@ -337,7 +332,6 @@
   }
   function showAudio(time, run) {
     if (movieMode) {
-      rememberVideo();
       clearVideo();
       chooseMode(false);
     }
@@ -372,7 +366,6 @@
           trackMovie();
         } else if (event.data === 0) {
           markTime(0);
-          rememberVideo();
           started = false;
         }
       },
@@ -463,7 +456,6 @@
     }
   });
   $('url-film').addEventListener('blur', () => { $('url-film').hidden = true; });
-  window.addEventListener('pagehide', rememberVideo);
   function movieRoute(initial) {
     const t = readMovieTime();
     if (location.hash === '#watch' && !initial && movieMode) return;
@@ -481,10 +473,9 @@
         showAudio(queryTime() ?? (movieMode ? movieTime : position), false);
       }
     } else if (initial) {
-      let resumeAt = 0;
-      try { resumeAt = Number(localStorage.getItem(filmKey)); } catch {}
+      // Only an explicit time or chapter in the URL can start the film partway through.
       chooseMode(true);
-      markTime(linkTime ?? (Number.isFinite(resumeAt) && resumeAt < duration - 2 ? resumeAt : 0));
+      markTime(linkTime ?? 0);
     } else if (queryTime() !== null) {
       if (movieMode) playFilm(queryTime());
       else showAudio(queryTime(), false);
