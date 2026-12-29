@@ -47,7 +47,7 @@
   let hasPlayed = false;
   $('restart').hidden = position < 2;
   const store = () => {
-    if (!hasPlayed && linkTime !== null) return;
+    if (movieMode || (!hasPlayed && linkTime !== null)) return;
     lastSaved = position;
     const time = position >= duration - 1 ? 0 : position;
     try { localStorage.setItem(key, JSON.stringify({ time, rate: speed.value })); } catch {}
@@ -72,6 +72,7 @@
   }
   function draw(t) {
     position = clamp(t);
+    if (!movieMode) markTime(position);
     if (!scrubbing) seek.value = position;
     const time = stamp(position);
     $('elapsed').textContent = time;
@@ -159,6 +160,7 @@
   audio.addEventListener('error', fail);
   audio.addEventListener('ended', () => { draw(duration); state(); store(); });
   audio.addEventListener('timeupdate', () => {
+    if (movieMode) return;
     if (!scrubbing && pending === null && !audio.seeking) {
       // WebKit can emit a late event at the old position or at zero after a seek.
       // Keep the selected chapter visible while the new range starts buffering.
@@ -218,6 +220,7 @@
     link.addEventListener('click', event => {
       if (event.button || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
       event.preventDefault();
+      if (movieMode) { playFilm(Number(link.dataset.time)); return; }
       moveTo(Number(link.dataset.time));
       start();
     });
@@ -228,14 +231,6 @@
     e.preventDefault();
     chapters[current].scrollIntoView({block:'center'});
     chapters[current].focus({preventScroll:true});
-  });
-  window.addEventListener('hashchange', () => {
-    const t = queryTime();
-    if (t !== null) {
-      moveTo(t);
-      if (audio.paused) $('restart').hidden = t < 2;
-      if (location.hash.startsWith('#t=')) $('listen').scrollIntoView({ block:'nearest' });
-    }
   });
   window.addEventListener('pagehide', store);
   document.addEventListener('visibilitychange', () => { if (document.hidden) store(); });
@@ -272,6 +267,231 @@
       try { session.setActionHandler(name,fn); } catch {}
     }
   }
+  // The film and audio follow the same clock. Links already sent to listeners
+  // (#t=...) always open audio. New film links carry #watch=... instead.
+  const movie = $('watch'), poster = $('play-film'), screen = $('projection');
+  const headphones = $('choose-audio'), watchLink = $('youtube');
+  const filmId = 'oYGd-CCFv9g';
+  const filmKey = 'aop.film.1';
+  const chapterLinks = document.querySelectorAll('a[data-time]');
+  let video = null, movieMode = true, movieTime = 0, videoReady = false;
+  let videoPoll, movieMessage, videoTimeout, started = false;
+  const readMovieTime = () => {
+    const match = location.hash.match(/^#watch=(\d+(?:\.\d+)?)$/);
+    return match ? clamp(Number(match[1])) : null;
+  };
+  const direct = () => 'https://youtu.be/' + filmId +
+    (movieTime >= 1 ? '?t=' + Math.floor(movieTime) : '');
+  const movieURL = time => '#watch=' + Math.floor(time * 1000) / 1000;
+  const plainClick = e => !(e.button || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey);
+  function notice(message) {
+    $('cinema-note').textContent = message;
+    $('cinema-note').hidden = !message;
+  }
+  function markTime(time) {
+    movieTime = clamp(time);
+    watchLink.href = poster.href = direct();
+    $('rewind-film').hidden = !movieMode || movieTime < 2;
+    $('film-cta').textContent = movieTime >= 2 ? 'Watch from ' + stamp(movieTime) : 'Watch the film';
+    if (movieMode) draw(movieTime);
+  }
+  function rememberVideo() {
+    if (!movieMode || !started) return;
+    try { localStorage.setItem(filmKey, String(movieTime >= duration - 2 ? 0 : movieTime)); } catch {}
+  }
+  function trackMovie() {
+    if (!videoReady || !movieMode || !started) return;
+    const currentTime = video.getCurrentTime();
+    if (!Number.isFinite(currentTime)) return;
+    markTime(currentTime);
+    rememberVideo();
+  }
+  function clearVideo() {
+    clearInterval(videoPoll);
+    clearTimeout(videoTimeout);
+    if (video?.destroy) video.destroy();
+    video = null;
+    videoReady = started = false;
+    screen.replaceChildren();
+    screen.hidden = true;
+    poster.hidden = false;
+    document.body.classList.remove('movie-open');
+  }
+  function chooseMode(film) {
+    movieMode = film;
+    $('listen').hidden = film;
+    $('back-to-player').href = film ? '#watch' : '#listen';
+    document.documentElement.classList.toggle('film-mode', film);
+    $('link-film').hidden = !film;
+    $('rewind-film').hidden = !film || movieTime < 2;
+    headphones.querySelector('span').textContent = film ? 'Listen instead' : 'Audio player';
+    for (const a of chapterLinks) {
+      a.href = (film ? '#watch=' : '#t=') + a.dataset.time;
+      if (a.classList.contains('photo-link')) {
+        const label = a.getAttribute('aria-label').replace(/^(Listen to|Watch) /,'');
+        a.setAttribute('aria-label', (film ? 'Watch ' : 'Listen to ') + label);
+      }
+    }
+    notice('');
+    $('url-film').hidden = true;
+  }
+  function showAudio(time, run) {
+    if (movieMode) {
+      rememberVideo();
+      clearVideo();
+      chooseMode(false);
+    }
+    moveTo(time);
+    markTime(time);
+    $('restart').hidden = time < 2;
+    if (run) start();
+    $('listen').scrollIntoView({ block:'nearest' });
+  }
+  function fallbackMovie() {
+    clearVideo();
+    notice('If the film won’t load here, open it on YouTube or listen to the audio.');
+  }
+  function bindPlayer() {
+    const frame = $('film-frame');
+    if (!frame || video || !window.YT?.Player) return;
+    video = new window.YT.Player(frame, { events:{
+      onReady: event => {
+        if (event.target !== video) return;
+        clearTimeout(videoTimeout);
+        videoReady = true;
+        notice('');
+      },
+      onStateChange: event => {
+        if (event.target !== video) return;
+        clearInterval(videoPoll);
+        if (event.data === 1) {
+          started = true;
+          notice('');
+          videoPoll = setInterval(trackMovie, 750);
+        } else if (event.data === 2) {
+          trackMovie();
+        } else if (event.data === 0) {
+          markTime(0);
+          rememberVideo();
+          started = false;
+        }
+      },
+      onError: event => { if (event.target === video) fallbackMovie(); }
+    }});
+  }
+  function playFilm(time) {
+    if (!movieMode) {
+      pause();
+      chooseMode(true);
+    }
+    markTime(time);
+    notice('');
+    if (videoReady) {
+      started = false;
+      clearInterval(videoPoll);
+      video.seekTo(movieTime, true);
+      video.playVideo();
+      // Some browsers keep state PLAYING during a seek.
+      clearInterval(videoPoll);
+      videoPoll = setInterval(() => {
+        if (video?.getPlayerState() === 1) { started = true; trackMovie(); }
+      }, 750);
+    } else {
+      clearVideo();
+      const frame = document.createElement('iframe');
+      frame.id = 'film-frame';
+      frame.title = 'Awaiting Other Participants — Ádám Ficsór';
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      const params = new URLSearchParams({
+        autoplay:'1', playsinline:'1', enablejsapi:'1', origin:location.origin,
+        start:String(Math.floor(movieTime)), rel:'0'
+      });
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + filmId + '?' + params;
+      poster.hidden = true;
+      screen.hidden = false;
+      screen.replaceChildren(frame);
+      document.body.classList.add('movie-open');
+      if (window.YT?.Player) bindPlayer();
+      else if (!$('video-api')) {
+        window.onYouTubeIframeAPIReady = bindPlayer;
+        const script = document.createElement('script');
+        script.id = 'video-api';
+        script.src = 'https://www.youtube.com/iframe_api';
+        script.onerror = () => script.remove();
+        document.head.append(script);
+      }
+      videoTimeout = setTimeout(() => {
+        if (!videoReady && movieMode) notice('You can also open the film on YouTube or switch to audio.');
+      }, 12000);
+    }
+    screen.scrollIntoView({block:'start'});
+  }
+  poster.addEventListener('click', e => {
+    if (!plainClick(e)) return;
+    e.preventDefault();
+    playFilm(movieMode ? movieTime : position);
+  });
+  headphones.addEventListener('click', e => {
+    if (!plainClick(e)) return;
+    e.preventDefault();
+    if (movieMode) {
+      trackMovie();
+      showAudio(movieTime, true);
+    } else {
+      $('listen').scrollIntoView({block:'nearest'});
+      if (audio.paused) start();
+    }
+  });
+  $('rewind-film').addEventListener('click', () => playFilm(0));
+  $('link-film').addEventListener('click', async () => {
+    trackMovie();
+    const url = new URL(movieURL(movieTime), location.href);
+    url.search = '';
+    try {
+      await navigator.clipboard.writeText(url.href);
+      clearTimeout(movieMessage);
+      $('link-film').textContent = 'Copied · ' + stamp(movieTime);
+      movieMessage = setTimeout(() => { $('link-film').textContent = 'Copy link'; }, 2400);
+    } catch {
+      const input = $('url-film');
+      input.value = url.href;
+      input.hidden = false;
+      input.focus();
+      input.select();
+    }
+  });
+  $('url-film').addEventListener('blur', () => { $('url-film').hidden = true; });
+  window.addEventListener('pagehide', rememberVideo);
+  function movieRoute(initial) {
+    const t = readMovieTime();
+    if (location.hash === '#watch' && !initial && movieMode) return;
+    if (t !== null || location.hash === '#watch') {
+      if (!initial && videoReady) { playFilm(t ?? 0); return; }
+      if (!movieMode) pause();
+      chooseMode(true);
+      markTime(t ?? 0);
+      if (!initial) movie.scrollIntoView({block:'start'});
+    } else if (location.hash.startsWith('#t=') || location.hash === '#listen') {
+      if (initial) {
+        chooseMode(false);
+        markTime(position);
+      } else {
+        showAudio(queryTime() ?? (movieMode ? movieTime : position), false);
+      }
+    } else if (initial) {
+      let resumeAt = 0;
+      try { resumeAt = Number(localStorage.getItem(filmKey)); } catch {}
+      chooseMode(true);
+      markTime(linkTime ?? (Number.isFinite(resumeAt) && resumeAt < duration - 2 ? resumeAt : 0));
+    } else if (queryTime() !== null) {
+      if (movieMode) playFilm(queryTime());
+      else showAudio(queryTime(), false);
+    }
+  }
+  movieRoute(true);
+  window.addEventListener('hashchange', () => movieRoute(false));
   draw(position);
   state();
   audio.hidden = true;

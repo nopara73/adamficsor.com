@@ -1,0 +1,74 @@
+/* The still is local. The YouTube frame only loads after the viewer presses play. */
+html.film-mode {scroll-padding-top:18px}
+.hero {
+  display:grid;
+  grid-template-columns:41fr 59fr;
+  grid-template-areas:"heading screen" "quote screen" "formats tools" "message message";
+  column-gap:4%;
+  padding-block:clamp(30px,4vw,52px) 30px;
+}
+.hero::before {display:none}
+.heading {grid-area:heading;align-self:end}
+.hero h1 {font-size:clamp(2.65rem,5.56vw,4.4rem);line-height:.99;letter-spacing:-.052em;width:auto}
+.hero .kicker {margin-bottom:18px}
+.hero .lede {grid-area:quote;max-width:100%;align-self:start;margin:22px 0 0;font-size:clamp(18px,1.61vw,21px)}
+.screen {grid-area:screen;align-self:center;position:relative;aspect-ratio:16/9;width:100%;overflow:hidden;background:#071416}
+#play-film,#projection,#projection iframe {display:block;width:100%;height:100%;border:0;position:absolute;inset:0}
+#play-film {color:var(--white);text-decoration:none}
+#play-film img {width:100%;height:100%;object-fit:cover}
+#play-film::after {content:"";position:absolute;inset:0;background:linear-gradient(to top,#06171bea,transparent 42%)}
+.film-label {position:absolute;inset:auto 5% 8%;z-index:1;display:flex;align-items:center;gap:.82rem;font:normal clamp(20px,2vw,26px)/1 var(--serif)}
+.film-label svg {flex:none;transition:transform .15s ease-out}
+.film-label svg circle {fill:var(--fire);stroke:none}
+.film-label svg path {fill:var(--night);stroke:none}
+#play-film:hover svg {transform:scale(1.09)}
+#play-film:focus-visible {outline-offset:-4px;outline-color:var(--fire)}
+.film-time {margin-left:auto;font:500 15px/1 Arial,sans-serif;font-variant-numeric:tabular-nums}
+.formats,.film-tools {display:flex;align-items:center;flex-wrap:wrap;gap:clamp(12px,1.6vw,22px);margin-top:19px}
+.formats {grid-area:formats}
+.film-tools {grid-area:tools;justify-content:flex-end}
+.formats a,.film-tools a,.film-tools button {display:inline-flex;align-items:center;gap:.4em;color:var(--jade);font-size:15px;min-height:38px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#83d9c76e}
+.formats a:hover,.film-tools :is(a,button):hover {text-decoration-color:currentColor}
+.film-tools a,.film-tools button {color:#e0e5dc;font-size:14px;text-decoration-color:#e0e5dc66}
+#cinema-note,#url-film {grid-area:message;margin-top:8px;font-size:15px}
+#url-film {width:100%;color:var(--night)}
+.movie-open .hero {display:flex;flex-direction:column;width:min(100%,var(--width),150vh);padding:0 0 15px}
+.movie-open .heading,.movie-open .lede {position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.movie-open .screen {width:100%}
+.movie-open .formats,.movie-open .film-tools {margin:8px 18px 0;justify-content:center}
+.movie-open #cinema-note {margin:8px 18px;text-align:center}
+@media(min-width:801px){
+  .movie-open .hero {display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"screen screen" "formats tools" "message message";column-gap:0}
+  .movie-open .film-tools {justify-content:end}
+  .movie-open .formats {justify-content:start}
+}
+@media(max-width:850px) {
+  .hero {grid-template-columns:42fr 58fr;column-gap:3%}
+  .formats,.film-tools {gap:14px}
+  .formats a {font-size:14px}
+  .hero .kicker {letter-spacing:.09em}
+}
+@media(max-width:760px) {
+  .hero {display:flex;flex-direction:column;padding-block:26px 21px}
+  .hero .heading,.hero .lede {align-self:stretch}
+  .hero .kicker {margin-bottom:12px;font-size:11px}
+  .hero h1 {font-size:clamp(38px,11vw,60px);width:auto;letter-spacing:-.045em}
+  .screen {margin-top:22px}
+  .hero .lede {margin-top:18px;line-height:1.4;font-size:19px}
+  .hero .lede br {display:none}
+  .film-label {gap:10px;left:4%;right:4%}
+  .film-label svg {width:36px;height:36px}
+  .film-time {font-size:13px}
+  .formats,.film-tools {margin-top:10px;gap:18px}
+  .film-tools {justify-content:flex-start;margin-top:0}
+  .movie-open .screen {margin-top:0}
+  .movie-open .formats,.movie-open .film-tools {margin-inline:10px}
+  .movie-open .film-tools {margin-top:0}
+}
+@media(max-width:365px){
+  .formats,.film-tools {gap:12px}
+  .film-label {font-size:18px;gap:8px}
+  .film-label svg {width:31px;height:31px}
+  .film-time,.film-tools a,.film-tools button {font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.film-label svg {transition:none}}

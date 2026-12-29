@@ -4,24 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c262a">
-  <title>Awaiting Other Participants — An audio memoir by Ádám Ficsór</title>
-  <meta name="description" content="From Wasabi Wallet to the Longevity World Cup. Listen to Ádám Ficsór’s audio memoir in six chapters, with interviews, live recordings and photographs.">
+  <title>Awaiting Other Participants — A memoir by Ádám Ficsór</title>
+  <meta name="description" content="Watch Ádám Ficsór’s memoir of Wasabi Wallet and the Longevity World Cup, told through 31 recordings. Also available as an audiobook and an EPUB.">
   <link rel="canonical" href="https://adamficsor.com/memoir/">
   <link rel="alternate" type="application/rss+xml" title="Awaiting Other Participants" href="podcast/feed.xml">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="video.movie">
   <meta property="og:url" content="https://adamficsor.com/memoir/">
   <meta property="og:title" content="Awaiting Other Participants">
-  <meta property="og:description" content="An audio memoir by Ádám Ficsór. From Wasabi Wallet to the Longevity World Cup, told in six chapters and 31 recordings.">
-  <meta property="og:image" content="https://adamficsor.com/memoir/cover.jpg">
-  <meta property="og:image:alt" content="Awaiting Other Participants, an audio memoir by Ádám Ficsór">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:description" content="Watch Ádám Ficsór’s memoir of Wasabi Wallet and the Longevity World Cup, told through 31 recordings. Also available as an audiobook and an EPUB.">
+  <meta property="og:image" content="https://adamficsor.com/memoir/film.jpg">
+  <meta property="og:image:alt" content="Max Hillebrand and Ádám Ficsór in March 2022">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@nopara73">
   <link rel="icon" href="cover.jpg" type="image/jpeg">
   <link rel="stylesheet" href="memoir.css?v=3">
-  <script defer src="player.js?v=2"></script>
+  <link rel="stylesheet" href="film.css?v=1">
+  <script defer src="player.js?v=3"></script>
 </head>
 <body>
-  <a class="skip" href="#listen">Skip to the player</a>
+  <a class="skip" href="#play-film">Skip to the film</a>
   <header class="mast">
     <div class="wrap">
       <a href="../" class="home"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>Ádám Ficsór</a>
@@ -29,14 +30,32 @@
     </div>
   </header>
   <main>
-    <div class="intro">
+    <div class="intro" id="watch">
       <div class="hero wrap">
-        <div class="portrait"><img src="photos/adam.jpg" width="854" height="480" alt="Ádám Ficsór during the Wasabi founders’ interview in 2022" fetchpriority="high"></div>
-        <div class="title">
-          <p class="kicker">An audio memoir <span>·</span> 77 minutes</p>
+        <div class="heading">
+          <p class="kicker">A memoir by Ádám Ficsór</p>
           <h1>Awaiting <em>Other</em><br>Participants</h1>
-          <p class="lede">“The future is bright. <br>We just have a lot of work to do.”</p>
         </div>
+        <div class="screen">
+          <a href="https://youtu.be/oYGd-CCFv9g" id="play-film">
+            <img src="film.jpg" width="1280" height="720" alt="Max Hillebrand and Ádám Ficsór laughing together in March 2022" fetchpriority="high">
+            <span class="film-label"><svg viewBox="0 0 44 44" width="44" height="44" aria-hidden="true"><circle cx="22" cy="22" r="22"/><path d="M18 13v18l14-9z"/></svg><span id="film-cta">Watch the film</span><span class="film-time">1:17:05</span></span>
+          </a>
+          <div id="projection" hidden></div>
+        </div>
+        <p class="lede">“The future is bright. <br>We just have a lot of work to do.”</p>
+        <div class="formats">
+          <a id="choose-audio" href="#listen"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 16a3 3 0 0 0 3 3h2v-7H6a3 3 0 0 0-3 3zm18 0a3 3 0 0 1-3 3h-2v-7h2a3 3 0 0 1 3 3z"/></svg><span>Listen instead</span></a>
+          <a href="read/">Read</a>
+          <a href="credits/">Credits</a>
+        </div>
+        <div class="film-tools">
+          <a id="youtube" href="https://youtu.be/oYGd-CCFv9g" target="_blank" rel="noopener">YouTube <span aria-hidden="true">↗</span></a>
+          <button type="button" id="link-film" hidden>Copy link</button>
+          <button type="button" id="rewind-film" hidden>Start over</button>
+        </div>
+        <p id="cinema-note" role="status" hidden></p>
+        <input id="url-film" aria-label="Film link" readonly hidden>
       </div>
     </div>
 
@@ -219,6 +238,7 @@
         </div>
       </section>
 
+      <a class="guide records" href="credits/">Film credits and original footage<span aria-hidden="true">↗</span></a>
       <a class="guide records" href="read/">Reading edition and EPUB<span aria-hidden="true">↗</span></a>
       <a class="guide records" href="podcast/">Podcast episode · Wasabi’s first employee<span aria-hidden="true">↗</span></a>
       <details class="guide" id="excerpts">
@@ -246,8 +266,8 @@
       <a href="timeline/" class="guide records">Timeline and sources<span aria-hidden="true">↗</span></a>
 
       <details class="guide" id="guide">
-        <summary>Listening guide</summary>
-        <p>The narration appears in full. The other entries describe the recordings and identify the speakers. Select any passage to listen from there.</p>
+        <summary>Scene guide</summary>
+        <p>The narration appears in full. The other entries describe the recordings and identify the speakers. Choose a passage to start there.</p>
         <details class="part"><summary>01 &nbsp; The guy at the Bitcoin ATM</summary><ol>
           <li><a href="audio/awaiting-other-participants.mp3#t=0.25" data-time="0.25"><span class="timestamp">0:00</span><span><small>Nov 2017  ·  Andreas M. Antonopoulos in Riga</small>What will we do with this technology?</span></a></li>
           <li><a href="audio/awaiting-other-participants.mp3#t=13.02" data-time="13.02"><span class="timestamp">0:13</span><span>In November of 2017, Andreas Antonopoulos was in Riga, in Latvia.</span></a></li>
@@ -527,7 +547,7 @@
 
       <details class="guide credits" id="credits">
         <summary>Voices, photographs and music</summary>
-        <p><cite>Awaiting Other Participants</cite> is an audio memoir by Ádám Ficsór, assembled from 31 recordings. The people in the interviews, talks and live events speak in their own voices. An AI-generated narrator connects the recordings and reads my closing words.</p>
+        <p><cite>Awaiting Other Participants</cite> is a memoir by Ádám Ficsór, assembled from 31 recordings. See the <a href="credits/">film credits</a> for the people, interviews, music and archive material in the film. The people in the interviews, talks and live events speak in their own voices. An AI-generated narrator connects the recordings and reads my closing words.</p>
         <h3>Recordings</h3>
         <p>With Lucas Ontivero, Dávid Molnár, Max Hillebrand, Gergely Hajdu, Bálint Harmat, Vlad Costea, Karo Zagorus, Stephan Livera, John Vallis, Aviv Milner, Douglas Tuman, Kyle Hulbert, Siim Land, Klaus Townsend and many others. The listening guide identifies the speakers and programs throughout the memoir.</p>
         <p>On <cite>Bitcoin Takeover</cite>, Vlad Costea spoke with <a href="https://www.youtube.com/watch?v=1g04d39R6kU">me</a>, <a href="https://bitcoin-takeover.com/transcripts/s6-e6-max-hillebrand-on-bitcoin-privacy-advocacy-wasabi-wallet/">Max Hillebrand</a>, <a href="https://bitcoin-takeover.com/transcripts/s10-e5-lucas-ontivero-on-wasabi-wallet-wabisabi-bitcoin-privacy/">Lucas Ontivero in 2022</a>, <a href="https://bitcoin-takeover.com/s15-e45-lucas-ontivero-turbolay-wasabi-future/">Lucas and Turbolay in 2024</a> and <a href="https://bitcoin-takeover.com/s15-e54-kruw-wasabi-coordinator-blockchain-analysis-privacy/">Kruw</a>.</p>
@@ -544,7 +564,7 @@
         <p>Portrait of Dávid Molnár from <a href="https://davidmolnar.dev/">David Molnar</a>, reproduced unchanged under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>. Photograph of Max Hillebrand from <a href="https://soundmoneysolutions.io/media">Sound Money Solutions</a>.</p>
         <p>Michael Lustgarten and Charlotte Wong appear in their <a href="https://longevityworldcup.com/">Longevity World Cup</a> athlete portraits. Photographs of Tiat Lim and Yan Lin come from the <a href="https://longevityworldcup.com/media">World Cup press kit</a>.</p>
         <h3>Music</h3>
-        <p>Excerpts from <cite>Anonymized</cite>, <cite>Wasabi Song V1</cite>, <cite>See You Later, Coordinator</cite> and <cite>Pump It Up</cite>. Four original instrumental pieces were made with Sound for this memoir.</p>
+        <p>The audio edition includes excerpts from <cite>Anonymized</cite>, <cite>Wasabi Song V1</cite>, <cite>See You Later, Coordinator</cite> and <cite>Pump It Up</cite>. Four original instrumental pieces were made with Sound for this memoir.</p>
       </details>
     </div>
   </main>
@@ -558,7 +578,7 @@
   </dialog>
   <footer class="wrap">
     <a href="../">Ádám Ficsór</a>
-    <a href="#listen">Back to the player ↑</a>
+    <a id="back-to-player" href="#watch">Back to the player ↑</a>
   </footer>
 </body>
 </html>
