@@ -18,6 +18,15 @@ also renders the archives before uploading. No third-party build or runtime
 dependencies are required.
 For a local preview, run `python -m http.server 8271 --bind 127.0.0.1 --directory site`.
 
+## Longevity World Cup documentary
+
+`site/longevity-world-cup/` is a standalone film page. Its poster and 21 chapter
+stills load locally. The poster and chapter links go straight to the LWC YouTube
+upload when JavaScript is off. With JavaScript on, choosing a link loads the
+privacy-enhanced player at the requested time. The social preview uses the
+YouTube cover. The homepage link lives in `site/index.html` and the Work entry
+in `content/work.json`.
+
 ## Audio memoir
 
 The biography and the Memoirs menu link to /memoir/. The memoir is a static
@@ -62,7 +71,8 @@ the biography; a historical contributor list is not a list of co-creators.
 He no longer identifies as a software developer. Street Workout is a minor side
 project, not a main project alongside Wasabi and Longevity World Cup.
 
-There are no analytics, cookies, remote fonts, or third-party scripts.
+The site uses no analytics or remote fonts. Both film pages wait for the
+viewer to start playback before loading YouTube.
 
 The October 2026 update applies a curated primary-source audit. The work data
 records what was inspected and why entries were selected or excluded; repository
