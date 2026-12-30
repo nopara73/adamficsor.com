@@ -29,7 +29,8 @@ in `content/work.json`.
 
 ## Audio memoir
 
-The biography and the Memoirs menu link to /memoir/. The memoir is a static
+The homepage cover plays the film on demand via `site/memoir-preview.js`.
+The title and the Memoar menu link to /memoir/. The memoir is a static
 page, independent of the archive generator. Its MP3 is both the stream and the
 MP3 download. The M4B is the audiobook download. The player waits for the
 listener to press Play. Chapter links work with the browser's own player when

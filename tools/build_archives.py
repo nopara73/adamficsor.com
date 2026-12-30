@@ -9,7 +9,7 @@ from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "content" / "archive.json").read_text(encoding="utf-8"))
 WORK = json.loads((ROOT / "content" / "work.json").read_text(encoding="utf-8"))
-NAV = [("index.html", "Main"), ("memoir/", "Memoirs"), ("work.html", "Work"), ("podcast.html", "Podcast"),
+NAV = [("index.html", "Main"), ("memoir/", "Memoar"), ("work.html", "Work"), ("podcast.html", "Podcast"),
        ("talks.html", "Public speaking"), ("interviews.html", "Interviews"), ("writing.html", "Writing")]
 
 

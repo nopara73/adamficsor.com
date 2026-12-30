@@ -13,7 +13,7 @@ nav span { padding: 0 0.12rem; }
 h2 { font-size: 1rem; line-height: 1.4; margin: 0 0 1rem; text-decoration: underline; text-underline-offset: 0.12em; }
 section + section { margin-top: 1.65rem; }
 p { margin: 0 0 1.05rem; }
-.memoir-title, #lwc-documentary dt a { display: inline-block; max-width: 100%; }
+.aside, #lwc-documentary dt a { display: inline-block; max-width: 100%; }
 .section-content, .entries, .writing-list { margin-left: 2.15rem; }
 .entries { margin-top: 0; margin-bottom: 0; }
 .entries > div { margin: 0 0 1.15rem; }
@@ -26,6 +26,38 @@ footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #bdbdbd; fon
 time { color: #555; font-size: 0.92rem; }
 .record-meta { color: #555; font-size: 0.92rem; }
 .archive { margin-top: 1rem; }
+.memoir {
+  display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 1.25rem;
+  margin-block: 0; margin-right: 0;
+}
+.memoir strong { display: block; margin-bottom: .35rem; }
+.poster { display: block; position: relative; background: #111; }
+.poster img { display: block; width: 100%; height: auto; }
+.poster time {
+  position: absolute; bottom: 4%; right: 2.25%; padding: .16rem .43rem;
+  display: flex; align-items: center; gap: .42rem;
+  color: white; background: #000c; border-radius: 3px;
+  font: bold .75rem/1.5 Arial, sans-serif; font-variant-numeric: tabular-nums;
+}
+.poster time::before {
+  content: ""; border: .42em solid transparent;
+  border-left: .7em solid currentColor; border-right: 0;
+}
+.poster:is(:hover, :focus-visible) time { background: white; color: #111; }
+#cinema { width: min(94vw, 60rem, 144dvh); padding: 0; border: 0; color: white; background: #101010; }
+#cinema::backdrop { background: #000c; }
+#cinema iframe { display: block; width: 100%; height: auto; min-height: 200px; aspect-ratio: 16/9; border: 0; }
+.film-bar { display: flex; gap: .75rem; align-items: center; padding-left: 1rem; font-size: .9rem; line-height: 1.25; }
+.film-bar a { margin-left: auto; white-space: nowrap; font-size: .85rem; }
+.film-bar a, .film-bar button { color: inherit; }
+.film-bar button { font-size: 1.7rem; width: 2.75rem; height: 2.75rem; border: 0; background: transparent; cursor: pointer; }
+.film-bar button:hover { background: #333; }
+.film-bar :focus-visible { outline: 2px solid white; outline-offset: -2px; }
+@media (max-width: 680px) {
+  .memoir { grid-template-columns: 1fr; gap: .65rem; }
+  #cinema { width: min(100%, 144dvh); max-width: 100%; }
+  .film-bar { gap: .45rem; padding-left: .65rem; }
+}
 [id] { scroll-margin-top: 1rem; }
 .skip-link { position: absolute; top: -5rem; left: 1rem; background: #fff; padding: 0.4rem 0.6rem; }
 .skip-link:focus { top: 0.4rem; }
