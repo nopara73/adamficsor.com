@@ -57,6 +57,7 @@ em { color: var(--teal); font-style: normal; }
   filter: drop-shadow(0 3px 10px #0006);
 }
 #play path { fill: #081116; }
+.follow-up { display: inline-block; margin-top: 1em; color: var(--teal); text-wrap: balance; }
 .info { grid-area: info; font-size: .9rem; }
 .info > span, footer, nav { color: var(--muted); }
 .info time { font-size: inherit; }
